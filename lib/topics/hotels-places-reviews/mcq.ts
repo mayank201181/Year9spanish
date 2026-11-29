@@ -298,7 +298,7 @@ export const mcqPapers: Paper[] = [
           "Lo recomiendo y volverá sin duda.",
           "La recomiendo y volveré sin duda.",
           "La recomiendo y volví sin duda.",
-          "Lo recomiendo y volveré sin duda.",
+          "La recomiendo y volverá sin duda.",
         ],
         answerIndex: 1,
         hints: [
@@ -1755,7 +1755,7 @@ export const mcqPapers: Paper[] = [
           "Check whether *quisiera + infinitive*, *una habitación* and *¿Tiene…?* are already correct.",
         ],
         explanation:
-          "Booking duration ALWAYS uses **para** (**para cinco noches**), whereas *por* is reserved for price (*por noche*). Changing *reservar* to *reservo* or *una* to *un* would introduce errors into already accurate Spanish.",
+          "The course rule is **para** for the length of stay (**para cinco noches**) and *por* for the price (*por noche*). Changing *reservar* to *reservo* or *una* to *un* would introduce errors into already accurate Spanish.",
       },
       {
         id: "hotels-places-reviews-m4-q20",

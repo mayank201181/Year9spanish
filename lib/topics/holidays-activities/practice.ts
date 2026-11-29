@@ -897,7 +897,7 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 3,
           hints: [
-            "Inspect the three bold verbs: *vamos*, *hicimos / vimos*, and *iremos*.",
+            "Inspect the three verbs: *vamos*, *hicimos / vimos*, and *iremos*.",
             "Is *iremos* built with *ir + a + infinitive* or *infinitive + -emos*?",
           ],
           explanation:
@@ -1194,7 +1194,7 @@ export const practice: TopicPractice = {
       guideRef: "holiday-opinions-narratives",
       strategy: "Distinguish nuanced reading inference across tenses",
       question:
-        "Read Clara's email carefully:\n*«El año pasado mis padres eligieron un viaje organizado en autocar por Francia. Aunque visitamos castillos impresionantes y no llovió ni un solo día, lo pasé un poco aburrida porque pasamos demasiadas horas en la carretera. Por eso, el próximo verano convenceré a mi familia de ir en tren a la Costa Brava.»*\n\nWhat was the MAIN reason Clara felt bored last year?",
+        "Read Clara's email carefully:\n*«El año pasado mis padres eligieron un viaje organizado en autocar por Francia. Aunque visitamos castillos impresionantes y no llovió ni un solo día, me aburrí un poco porque pasamos demasiadas horas en la carretera. Por eso, el próximo verano convenceré a mi familia de ir en tren a la Costa Brava.»*\n\nWhat was the MAIN reason Clara felt bored last year?",
       options: [
         "The castles they visited were closed due to rain.",
         "They spent too many hours travelling on the road.",
@@ -1203,7 +1203,7 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 1,
       hints: [
-        "Look closely after the phrase *lo pasé un poco aburrida porque…*.",
+        "Look closely after the phrase *me aburrí un poco porque…*.",
         "Note that *no llovió ni un solo día* rules out bad weather.",
         "Translate *pasamos demasiadas horas en la carretera*.",
       ],

@@ -1546,7 +1546,7 @@ export const mcqPapers: Paper[] = [
           "Check the final vowel: *yo* takes **-é**, whereas *él/ella* takes **-ó**.",
         ],
         explanation:
-          "**navegué / crucé** applies *-gar → -gué* and *-zar → -cé* in *yo* preterite. Students often remember *-gué* on *navegué* but forget that Spanish never writes *ze* (*cruzé* must become **crucé**).",
+          "**navegué / crucé** applies *-gar → -gué* and *-zar → -cé* in *yo* preterite. Students often remember *-gué* on *navegué* but forget that a *-zar* verb never writes *-zé* (*cruzé* must become **crucé**).",
       },
       {
         id: "four-tenses-grammar-m4-q13",
@@ -1785,7 +1785,7 @@ export const mcqPapers: Paper[] = [
           "Keep both **a** and the unchanged infinitive *llevar*.",
         ],
         explanation:
-          "**Mañana no voy a llevar el uniforme escolar.** puts **no** directly before **voy** and keeps **a + infinitive**. Traps include splitting *voy a* with *no* (*voy a no llevar*), dropping *a* (*no voy llevar*), or conjugating *llevo*.",
+          "**Mañana no voy a llevar el uniforme escolar.** puts **no** directly before **voy** and keeps **a + infinitive**. Traps include *voy a no llevar*, which means 'I am going to NOT wear' (a deliberate choice) rather than the standard negative, dropping *a* (*no voy llevar*), or conjugating *llevo*.",
       },
       {
         id: "four-tenses-grammar-m5-q04",
@@ -2258,7 +2258,7 @@ export const mcqPapers: Paper[] = [
           "Look for the Spanish connective meaning *'therefore / that is why'*.",
         ],
         explanation:
-          "**por eso** (*therefore / that is why*) creates a logical bridge from a past cause (*ayer dormí solo cinco horas*) to a future action (*esta noche voy a acostarme*). *normalmente*, *anteayer*, and *desde hace* are time expressions that clash with *esta noche*.",
+          "**por eso** (*therefore / that is why*) creates a logical bridge from a past cause (*ayer dormí solo cinco horas*) to a future action (*esta noche voy a acostarme*). *normalmente*, *anteayer*, and *desde hace* are time expressions, not cause-and-effect connectives, so they cannot link the problem to its solution.",
       },
       {
         id: "four-tenses-grammar-m6-q06",

@@ -2273,7 +2273,7 @@ export const mcqPapers: Paper[] = [
           "In Spanish, any word stressed three or more syllables from the end ALWAYS needs a written accent!",
         ],
         explanation:
-          "Attaching two pronouns (**me + las**) extends *probar* to four syllables (*pro-BÁR-me-las*), so Spanish adds a written accent on **á** to keep the spoken stress on *BAR*. Forgetting this accent (*probarmelas*) is one of the most frequent Year 9 punctuation slips.",
+          "Attaching two pronouns (**me + las**) extends *probar* to four syllables (*pro-BÁR-me-las*), so Spanish adds a written accent on **á** to keep the spoken stress on *BAR*. Forgetting this accent (*probarmelas*) is one of the most frequent Year 9 spelling slips.",
       },
       {
         id: "clothes-uniform-shopping-m6-q13",

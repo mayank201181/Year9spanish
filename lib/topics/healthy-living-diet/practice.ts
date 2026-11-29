@@ -414,14 +414,14 @@ export const practice: TopicPractice = {
           question: "Translate into Spanish using *No se debe*: 'One must not skip breakfast.'",
           answer: {
             type: "text",
-            accept: ["No se debe saltarse el desayuno", "No se debe saltarse el desayuno.", "No se debe saltar el desayuno", "No se debe saltar el desayuno."],
-            display: "No se debe saltarse el desayuno.",
+            accept: ["No se debe saltar el desayuno", "No se debe saltar el desayuno."],
+            display: "No se debe saltar el desayuno.",
           },
           hints: [
             "Start with *No se debe*.",
-            "'To skip breakfast' = *saltarse el desayuno* (infinitive!).",
+            "'To skip breakfast' here = *saltar el desayuno* (infinitive, without a second *se*!).",
           ],
-          solution: ["**No se debe saltarse el desayuno.**"],
+          solution: ["**No se debe saltar el desayuno.**"],
         },
         {
           id: "healthy-living-diet-p1-q08",

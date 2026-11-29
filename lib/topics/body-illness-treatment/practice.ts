@@ -233,7 +233,7 @@ export const practice: TopicPractice = {
       question:
         "You are at a Spanish pharmacy. Write **2–3 short sentences in Spanish** telling the pharmacist: (1) one body part that hurts using *doler*, (2) how long it has hurt using *desde hace*, (3) one symptom using *tener* or *estar*, and (4) asking for a suitable remedy or advice.",
       modelAnswer:
-        "Buenos días. Me duele mucho la garganta desde hace tres días y tengo fiebre. ¿Tiene unas pastillas o un jarabe para la tos, por favor?",
+        "Buenos días. Me duele mucho la garganta desde hace tres días y tengo fiebre. ¿Tiene unas pastillas para la garganta, por favor?",
       markScheme: [
         {
           point: "Uses doler accurately with a body part",
@@ -568,7 +568,7 @@ export const practice: TopicPractice = {
           question:
             "Write a short note in Spanish (30–45 words) to your PE teacher explaining why you cannot do sport today. Include: (1) an apology or greeting and stating you cannot do sport, (2) a specific recent injury using *me he…*, (3) another symptom using *tener* or *estar*, and (4) a body part that hurts using *doler*.",
       modelAnswer:
-        "Hola profesor, lo siento pero hoy no puedo hacer deporte. Me he torcido el tobillo derecho y también tengo fiebre. Además, me duele mucho la espalda y necesito descansar.",
+        "Hola profesor, lo siento pero hoy no puedo hacer deporte. Me he torcido el tobillo derecho y también tengo fiebre. Además, me duele mucho la espalda y necesito descansar en casa.",
       markScheme: [
         {
           point: "Explains they cannot do sport today",
@@ -1173,7 +1173,7 @@ export const practice: TopicPractice = {
       question: "Spot the ONLY sentence with **zero** grammar, vocabulary or spelling errors.",
       options: [
         "Hace tres días que tengo fiebre y el médico me dió antibióticos.",
-        "Me duelen los oídos desde hace una semana y debo tomar estas gotas.",
+        "Me duelen los oídos desde hace una semana y debo ponerme estas gotas.",
         "Estoy muy constipado porque me he rompido la nariz jugando.",
         "A mis amigos le duelen los pies y necesitan ponerse una pomada.",
       ],
@@ -1184,7 +1184,7 @@ export const practice: TopicPractice = {
         "Verify whether *gotas* (*las gotas*) matches *estas* and whether *los oídos* matches *duelen*.",
       ],
       explanation:
-        "**Me duelen los oídos desde hace una semana y debo tomar estas gotas** is spotless. The other sentences fail on *dió* (no accent!), *rompido* (should be *roto*), and *le* (plural *mis amigos* needs *les*).",
+        "**Me duelen los oídos desde hace una semana y debo ponerme estas gotas** is spotless. The other sentences fail on *dió* (no accent!), *rompido* (should be *roto*), and *le* (plural *mis amigos* needs *les*).",
     },
     {
       id: "body-illness-treatment-ch-q04",

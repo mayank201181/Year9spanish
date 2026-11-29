@@ -331,7 +331,7 @@ export const morePapers: Paper[] = [
           "3. At least ONE **irregular Simple Future** verb (Drop-E, Add-D, or Short-2 stem)\n" +
           "4. At least ONE varied Spanish pivot or development connective",
         modelAnswer:
-          "Esta semana voy a repasar el vocabulario todos los días y el viernes vamos a practicar la conversación en clase. Sin embargo, el próximo verano viajaré a Granada con mi familia donde seremos muy independientes. Además, tendré la oportunidad de hablar con españoles y podré probar muchos platos típicos.",
+          "Esta semana voy a repasar el vocabulario todos los días. El viernes vamos a practicar la conversación en clase. Sin embargo, el próximo verano viajaré a Granada con mi familia donde seremos muy independientes. Además, tendré la oportunidad de hablar con españoles y podré probar muchos platos típicos.",
         markScheme: [
           {
             point: "Accurate Immediate Future (*voy a + inf.* and/or *vamos a + inf.*).",
@@ -755,7 +755,7 @@ export const morePapers: Paper[] = [
           "4. **Simple Future** with at least ONE irregular stem describing a longer-term fitness goal\n" +
           "5. A second grammatical person conjugated accurately alongside *yo*",
         modelAnswer:
-          "Practico natación desde hace cuatro años y normalmente duermo ocho horas cada noche. Sin embargo, la semana pasada estuve enfermo, tuve fiebre y el médico me dio un jarabe eficaz. Por eso, esta semana voy a descansar mucho y mis padres van a preparar sopas calientes y fruta fresca. En el futuro, haré ejercicio con regularidad y tendremos hábitos aún más saludables en casa.",
+          "Practico natación desde hace cuatro años y normalmente duermo ocho horas cada noche. Sin embargo, la semana pasada estuve enfermo, tuve mucha fiebre y el médico me dio un jarabe muy eficaz. Por eso, esta semana voy a descansar mucho y mis padres van a preparar sopas calientes y fruta fresca. En el futuro, haré ejercicio tres veces por semana y tendremos hábitos aún más saludables en casa.",
         markScheme: [
           {
             point: "Present tense routine or ongoing duration (*desde hace / duermo / hago / practico / juego / como / bebo / me duele*).",

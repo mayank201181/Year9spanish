@@ -42,7 +42,7 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 1,
       hints: ["*el cine* is masculine singular, and *delante* is followed by *de*."],
-      explanation: "**delante del cine** contracts *de + el* into **del**. Writing *de el* separately is always wrong in Spanish.",
+      explanation: "**delante del cine** contracts *de + el* into **del**. Writing *de el* separately before a common noun like *cine* is wrong.",
     },
     {
       id: "social-plans-films-quiz-q03",
@@ -170,7 +170,7 @@ export const practice: TopicPractice = {
       question: "Complete the film review sentence with TWO words meaning \"is about\": «La película ___ ___ una familia en México.»",
       answer: {
         type: "text",
-        accept: ["trata de"],
+        accept: ["trata de", "trata sobre"],
         display: "trata de",
       },
       traps: [
@@ -542,7 +542,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Day of the week expressed accurately (el sábado / el domingo)",
-              keywords: ["el sabado", "el domingo", "este sabado", "este domingo", "el viernes"],
+              keywords: ["el sabado", "el domingo", "este sabado", "este domingo"],
             },
             {
               point: "Specific clock time using a la / a las",
@@ -1272,7 +1272,7 @@ export const practice: TopicPractice = {
         },
         {
           point: "Direct-object recommendation (la/lo recomiendo) + Simple Future verb",
-          keywords: ["vere", "ire", "volvere", "elegire", "comprare"],
+          keywords: ["vere", "ire", "volvere", "elegire", "comprare", "la recomiendo", "lo recomiendo"],
         },
       ],
       commonError: "Forgetting to include a **simple future** verb (using only *voy a + inf.*) or dropping the accent on *veré / iré / volveré*.",

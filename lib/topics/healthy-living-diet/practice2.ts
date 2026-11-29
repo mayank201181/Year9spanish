@@ -111,7 +111,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "Impersonal necessity *hay que* (or *se debe*) + reflexive infinitive *hidratarse*",
-            keywords: ["hay que hidratarse", "se debe hidratarse", "hay que beber"],
+            keywords: ["hay que hidratarse", "se debe hidratar", "hay que beber"],
           },
           {
             point: "Absence of obligation using **no tienes que** + infinitive *entrenar*",
@@ -325,7 +325,7 @@ export const morePapers: Paper[] = [
           "Write a 65–85 word Spanish blog post as a school sports-team captain (*nosotros*) describing your squad's health makeover. Include:\n1. One bad habit your team had last month (Preterite)\n2. One positive routine your team follows now (Present *nosotros*)\n3. One near-term plan for this week (Immediate Future *vamos a*)\n4. Two *nosotros* Simple Future pledges (at least one irregular: *we will do / have / be able / go out / get fit*)\n5. One linking connective (*however / therefore / moreover*)",
         marks: 5,
         modelAnswer:
-          "El mes pasado comimos demasiada comida rápida y no hicimos suficiente entrenamiento físico. Sin embargo, ahora entrenamos tres veces a la semana y bebemos mucha agua mineral. Esta semana vamos a cocinar platos caseros con legumbres y pescado azul. Además, esta temporada haremos ejercicio todos los días, tendremos más energía y nos pondremos en forma para jugar mejor.",
+          "El mes pasado comimos demasiada comida rápida y no hicimos suficiente entrenamiento físico. Sin embargo, ahora entrenamos tres veces a la semana y bebemos mucha agua mineral. Esta semana vamos a cocinar platos caseros con legumbres y pescado azul. Además, esta temporada haremos ejercicio todos los días, tendremos más energía y nos pondremos en forma para jugar mejor. Por lo tanto, podremos ganar más partidos y disfrutar mucho más del deporte juntos.",
         markScheme: [
           {
             point: "Past team habit in Preterite (*comimos / bebimos / hicimos / dormimos / nos acostamos / llevamos / comió*)",

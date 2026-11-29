@@ -86,7 +86,7 @@ export const morePapers: Paper[] = [
         strategy: "Audit singular la ropa, masc. el vestido, accents, and Spain plural jerséis",
         marks: 4,
         question:
-          "Rewrite this faulty Spanish outfit paragraph correcting ALL FOUR grammar, gender, accent, or plural mistakes:\n\n*En invierno las ropas son muy caras, así que llevo una vestido azula marina, un chandal griso y unos jerseys rojos.*",
+          "Rewrite this faulty Spanish outfit paragraph correcting EVERY grammar, gender, accent and plural mistake (they occur in four phrases):\n\n*En invierno las ropas son muy caras, así que llevo una vestido azula marina, un chandal griso y unos jerseys rojos.*",
         modelAnswer:
           "En invierno la ropa es muy cara, así que llevo un vestido azul marino, un chándal gris y unos jerséis rojos.",
         markScheme: [
@@ -318,7 +318,7 @@ export const morePapers: Paper[] = [
         question:
           "Your Spanish penfriend Lucía emails you: *«En mi instituto en Sevilla no llevamos uniforme. ¿Cómo es vuestro uniforme en Tanglin, qué está prohibido llevar, y qué cambiarías si pudieras?»*\n\nReply to Lucía in Spanish (**55–75 words**), answering ALL THREE of her questions and adding one pro and one con of wearing uniform.",
         modelAnswer:
-          "Hola Lucía: En mi colegio tenemos que llevar una camisa azul claro, pantalones grises o una falda gris y zapatos negros. Además, está prohibido llevar maquillaje, joyas o gorras. Por un lado, el uniforme ahorra tiempo por la mañana e iguala a los alumnos. Sin embargo, hace demasiado calor en Singapur. Si pudiera cambiar mi uniforme, llevaría pantalones cortos cómodos y zapatillas blancas.",
+          "Hola Lucía: En mi colegio tenemos que llevar una camisa azul claro, pantalones grises o una falda gris y zapatos negros. Además, está prohibido llevar maquillaje, joyas o gorras. Por un lado, el uniforme ahorra tiempo por la mañana e iguala a los alumnos. Sin embargo, con el uniforme pasamos demasiado calor en Singapur. Si pudiera cambiar mi uniforme, llevaría pantalones cortos cómodos y zapatillas blancas.",
         markScheme: [
           {
             point:
@@ -738,7 +738,7 @@ export const morePapers: Paper[] = [
         question:
           "Write a customer review in Spanish (**60–75 words**) of a clothes shop you visited during the winter sales (*las rebajas de invierno*). Include:\n- when you went and what you looked for (*Preterite*)\n- one bargain you bought and its exact price (*costó / costaron*)\n- one item you tried on that did not fit (*me quedó / me quedaron*) and why\n- how you paid and your view on designer brands\n- whether you will return (*volveré / iré*) in the future (*Simple Future*).",
         modelAnswer:
-          "El sábado pasado fui de compras a una tienda de ropa en Madrid durante las rebajas de invierno y busqué ropa de abrigo. Encontré un jersey de lana verde que solo costó veinte euros; ¡fue una ganga increíble! También me probé esos pantalones grises, pero me quedaron demasiado cortos, así que no me los llevé. Al final pagué con tarjeta en la caja. Aunque no me importan las marcas caras, el mes próximo volveré a esta tienda y compraré unas botas de cuero.",
+          "El sábado pasado fui de compras a una tienda de ropa durante las rebajas de invierno y busqué ropa de abrigo. Encontré un jersey de lana verde que solo costó veinte euros; ¡fue una ganga! También me probé esos pantalones grises, pero me quedaron demasiado cortos, así que no me los llevé. Pagué con tarjeta. Aunque no me importan las marcas caras, el mes próximo volveré a esta tienda y compraré unas botas de cuero.",
         markScheme: [
           {
             point:
@@ -784,7 +784,7 @@ export const morePapers: Paper[] = [
         question:
           "Top-Band 4-Tense Fashion Profile (**85–105 words**): Write an entry for a Spanish youth magazine titled *Mi armario ayer, hoy y mañana*. You MUST cover all six points:\n1. What you normally wear at school vs at weekends (*Present* with colours and a material/pattern)\n2. Your justified opinion on designer brands (*marcas*) and comfortable vs smart style\n3. A recent shopping trip where you bought at least two items (*Preterite*, including *fui, busqué, pagué* or *costaron*)\n4. One item you had to return or exchange because of size or fit (*devolví / cambié*)\n5. What you are going to wear to an upcoming family celebration (*Immediate Future*)\n6. How your fashion habits will change in the future (*Simple Future*, including *me pondré* or *ahorraré*).",
         modelAnswer:
-          "De lunes a viernes tengo que llevar el uniforme escolar, pero los fines de semana suelo llevar camisetas lisas de algodón, vaqueros azules y zapatillas blancas. Prefiero la ropa deportiva y cómoda porque no me importan las marcas caras. El mes pasado fui de compras al centro comercial, busqué ofertas en las rebajas y compré dos jerséis de lana que solo costaron treinta euros; pagué en efectivo. Sin embargo, ayer devolví una chaqueta negra porque me quedaba demasiado estrecha. Para la cena familiar de este sábado voy a ponerme un vestido azul marino. En el futuro ahorraré más dinero y me pondré ropa más elegante para las ocasiones especiales.",
+          "De lunes a viernes tengo que llevar el uniforme, pero los fines de semana suelo llevar camisetas lisas de algodón, vaqueros azules y zapatillas blancas. Prefiero la ropa deportiva y cómoda porque no me importan las marcas caras. El mes pasado fui de compras al centro comercial, busqué ofertas en las rebajas y compré dos jerséis de lana que solo costaron treinta euros; pagué en efectivo. Sin embargo, ayer devolví una chaqueta negra porque me quedaba demasiado estrecha. Para la cena familiar de este sábado voy a ponerme un vestido azul marino. En el futuro ahorraré más dinero y me pondré ropa más elegante.",
         markScheme: [
           {
             point:

@@ -247,7 +247,7 @@ export const morePapers: Paper[] = [
           "Write a 4-line Spanish dialogue between a **vegan diner with a nut allergy** and a polite Spanish waiter. Include:\n1. The diner explaining their diet (no *un/una*!) and nut allergy (*tener alergia a*)\n2. The diner asking for a main-course recommendation using formal *usted*\n3. The waiter recommending a suitable dish\n4. The diner ordering that dish and a drink politely",
         marks: 4,
         modelAnswer:
-          "Cliente: Buenas tardes. Soy vegana y tengo alergia a los frutos secos.\nCliente: Perdone, ¿qué me recomienda de segundo plato?\nCamarero: Le recomiendo la ensalada mixta o las verduras a la plancha, que no llevan frutos secos.\nCliente: Perfecto. Para mí las verduras a la plancha, y para beber un zumo de naranja, por favor.",
+          "Cliente: Buenas tardes. Soy vegana y tengo alergia a los frutos secos.\nCliente: Perdone, ¿qué me recomienda de segundo plato?\nCamarero: Le recomiendo las verduras a la plancha, que no llevan productos animales ni frutos secos.\nCliente: Perfecto. Para mí las verduras a la plancha, y para beber un zumo de naranja, por favor.",
         markScheme: [
           {
             point: "Accurate dietary identity without *un/una* (*soy vegano / soy vegana*) + allergy (*tengo alergia a los frutos secos*)",

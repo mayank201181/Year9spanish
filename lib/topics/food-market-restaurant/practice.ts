@@ -988,7 +988,7 @@ export const practice: TopicPractice = {
           question: "Write a 45–60 word review in Spanish of a restaurant you visited last weekend. Include:\n1. Who you went with (Preterite)\n2. What you ordered and drank (Preterite)\n3. One positive detail and one problem you noticed\n4. Whether you recommend it or will return (Future)",
           marks: 4,
           modelAnswer:
-            "El fin de semana pasado fui a un restaurante mexicano con mi familia. De primer plato pedí ensalada, de segundo comí tacos picantes y bebí zumo de naranja. La comida fue deliciosa y el camarero fue muy simpático, pero la sopa estaba un poco fría. Sin embargo, lo recomiendo y volveré el mes que viene.",
+            "El fin de semana pasado fui a un restaurante mexicano con mi familia. De primer plato pedí ensalada, de segundo comí tacos picantes y bebí zumo de naranja. La comida fue deliciosa y el camarero fue muy simpático, pero los tacos estaban un poco fríos. Sin embargo, lo recomiendo y volveré el mes que viene.",
           markScheme: [
             { point: "Past visit with companion (*fui / fuimos* + *con*)", keywords: ["fui", "fuimos"] },
             { point: "Ordering / eating / drinking in Preterite (*pedí / comí / bebí / probé*)", keywords: ["pedi", "comi", "bebi", "probe", "pedimos", "comimos"] },
@@ -1011,7 +1011,7 @@ export const practice: TopicPractice = {
           question: "Write a 60–80 word Spanish paragraph about Hispanic food across **all four Year 9 tenses**. Include:\n1. What you usually eat during the week (Present)\n2. A traditional Hispanic dish you tried in the past (Preterite)\n3. What you are going to cook or eat this weekend (Immediate Future)\n4. A dish you will try on a future trip to Spain or Latin America (Simple Future)",
           marks: 4,
           modelAnswer:
-            "Durante la semana normalmente desayuno cereales y como pescado con verduras en casa. El verano pasado viajé a Valencia con mis padres donde probé paella auténtica y me encantó porque fue riquísima. Este sábado voy a cocinar una tortilla española con mi hermano. Además, el año que viene visitaré Andalucía y probaré el gazpacho tradicional.",
+            "Durante la semana normalmente desayuno cereales y como pescado con verduras en casa. El verano pasado viajé a Valencia con mis padres donde probé paella auténtica y me encantó porque fue riquísima. Este sábado voy a cocinar una tortilla española con mi hermano porque nos encanta la comida española y es muy fácil de preparar. Además, el año que viene visitaré Andalucía y probaré el gazpacho tradicional.",
           markScheme: [
             { point: "Present tense routine (*normalmente / desayuno / como / ceno / suelo*)", keywords: ["desayuno", "como", "ceno", "almuerzo", "suelo"] },
             { point: "Preterite past meal (*probé / comí / pedí / fui / viajé*)", keywords: ["probe", "comi", "pedi", "fui", "viaje"] },
@@ -1105,7 +1105,7 @@ export const practice: TopicPractice = {
       question: "Compare these two comments about a bowl of soup:\n1. *Esta sopa **es** muy rica.*\n2. *Esta sopa **está** muy rica.*\n\nWhat is the subtle difference in natural Spanish?",
       options: [
         "Both mean 'expensive'; *es* is polite while *está* is informal.",
-        "With *es* it means nutritious/rich in ingredients; with *está* it means it tastes delicious right now.",
+        "With *es* it describes the soup as a tasty dish in general; with *está* it means it tastes delicious right now.",
         "With *es* it means the soup is cold; with *está* it means the soup is freshly heated.",
         "With *es* it describes only desserts; with *está* it describes only meat dishes.",
       ],
@@ -1113,10 +1113,10 @@ export const practice: TopicPractice = {
       hints: [
         "Recall the *ser* (inherent quality) vs *estar* (immediate sensory impression/taste) distinction.",
         "Think about the exclamation *¡Qué rico está!* when you taste food.",
-        "*Ser rico* (for food/soil) refers to being rich/nutritious, whereas *estar rico* means 'to taste yummy/delicious'!",
+        "*Ser rico* states a general quality of the dish (it is a tasty soup), whereas *estar rico* reports how this bowl tastes right now!",
       ],
       explanation:
-        "With food, **estar rico/a** means 'to taste delicious' (sensory experience right now), whereas **ser rico/a** describes an inherent quality such as being rich in nutrients (or wealthy for a person).",
+        "With food, **estar rico/a** means 'to taste delicious' (sensory experience right now), whereas **ser rico/a** describes the dish's general, typical quality (a tasty kind of soup), not just this one bowl.",
     },
     {
       id: "food-market-restaurant-ch-q04",
@@ -1217,7 +1217,7 @@ export const practice: TopicPractice = {
       question: "Write a 60–80 word Spanish journal entry about preparing a Spanish feast for your family. Include:\n1. Two specialist shops you visited today (Preterite)\n2. At least three exact quantities/containers you bought (following the zero-article rule)\n3. How much you paid in total (Preterite of *pagar*)\n4. What dish you are going to cook tonight (Immediate Future) and why you think everyone will love it (Simple Future)",
       marks: 5,
       modelAnswer:
-        "Esta mañana fui a la frutería y a la pescadería en el mercado central. Compré un kilo de tomates, medio kilo de gambas y una botella de aceite de oliva. En total pagué dieciocho euros con cincuenta. Esta noche voy a cocinar una paella de mariscos para toda mi familia. Creo que les encantará y que cenaremos de maravilla.",
+        "Esta mañana fui a la frutería y a la pescadería en el mercado central. Compré un kilo de tomates, medio kilo de gambas y una botella de aceite de oliva. En total pagué dieciocho euros con cincuenta. Esta noche voy a cocinar una paella de mariscos para toda mi familia en casa de mis abuelos. Creo que les encantará y que cenaremos de maravilla.",
       markScheme: [
         { point: "Visit to specialist shop(s) in Preterite (*fui / visité* + *frutería / carnicería / pescadería / panadería / mercado*)", keywords: ["fruteria", "pescaderia", "carniceria", "panaderia", "mercado"] },
         { point: "Preterite buying verb (*compré / pedí*)", keywords: ["compre", "pedi", "compramos"] },

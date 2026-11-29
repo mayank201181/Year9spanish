@@ -974,7 +974,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Preterite tense narration with past verb",
-              keywords: ["fui", "fuimos", "vi", "saque", "jugue", "comi", "visite", "nade", "hice", "tuve", "estuve", "compre", "viaje"],
+              keywords: ["fui", "fuimos", "vi", "saque", "jugue", "comi", "visite", "nade", "hice", "tuve", "estuve", "compre"],
             },
             {
               point: "Accurate Immediate Future (ir + a + infinitive)",
@@ -1212,7 +1212,7 @@ export const practice: TopicPractice = {
         "4. Simple Future with at least ONE irregular stem (*tendr-, har-, podr-, saldr-, querr-, sabr-, vendr-, habr-*)\n" +
         "5. A second subject person (*nosotros, él/ella,* or *ellos*) conjugated accurately alongside *yo*",
       modelAnswer:
-        "Normalmente juego al baloncesto con mis amigos y entreno desde hace tres años. Sin embargo, el fin de semana pasado estuve muy ocupado, comí comida rápida y mis padres me dijeron que necesito descansar más. Por eso, esta tarde vamos a preparar una cena sana en casa y voy a acostarme temprano. En el futuro, haré ejercicio cuatro veces por semana y tendremos un estilo de vida mucho más equilibrado.",
+        "Normalmente juego al baloncesto con mis amigos y entreno desde hace tres años. Sin embargo, el fin de semana pasado estuve muy ocupado, comí comida rápida y mis padres me dijeron que necesito descansar más. Por eso, esta tarde mi familia y yo vamos a preparar una cena sana en casa y luego voy a acostarme muy temprano. En el futuro, haré ejercicio cuatro veces por semana y tendremos un estilo de vida mucho más equilibrado.",
       markScheme: [
         {
           point: "Present tense with boot verb or ongoing duration (desde hace)",

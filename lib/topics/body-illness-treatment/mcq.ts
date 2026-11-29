@@ -280,7 +280,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 1,
         hints: [
           "The *yo* preterite of *ir* is irregular and ends in *-i* (whereas *él/ella* ends in *-e*).",
-          "Remember Spain's modern accent rule: one-syllable *fui* and *dio* take NO written accent!",
+          "Remember the RAE's accent rule: one-syllable *fui* and *dio* take NO written accent!",
         ],
         explanation:
           "**Ayer fui al hospital** is correct: *fui* is the *yo* preterite of *ir* with NO written accent. *Fue* means *he/she went*, and *fuí* has an incorrect accent.",
@@ -559,7 +559,7 @@ export const mcqPapers: Paper[] = [
         question: "Which sentence accurately translates **'I have had a cold for a week'**?",
         options: [
           "Estuve resfriado desde hace una semana.",
-          "He estado resfriado por una semana.",
+          "Soy resfriado desde hace una semana.",
           "Estoy resfriado desde hace una semana.",
           "Estaré resfriado desde hace una semana.",
         ],
@@ -1843,7 +1843,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "They are always plural (*las muletas*) and help someone walk with a broken leg or cast (*escayola*).",
+          "They usually come as a pair (*las muletas*) and help someone walk with a broken leg or cast (*escayola*).",
           "Eliminate *las vendas* (bandages) and throat sweets.",
         ],
         explanation:
@@ -2063,17 +2063,17 @@ export const mcqPapers: Paper[] = [
         question: "Which sentence fixes the grammar error in **'Tengo mucho dolor de el pecho'**?",
         options: [
           "Tengo mucha dolor del pecho.",
-          "Tengo mucho dolor del pecho.",
+          "Tengo mucho dolor de pecho.",
           "Tengo muy dolor del pecho.",
           "Tengo mucho dolor de la pecho.",
         ],
         answerIndex: 1,
         hints: [
-          "In Spanish, *de + el* must ALWAYS contract into one word.",
+          "With *tener dolor de* + body part, Spanish uses NO article at all (*dolor de cabeza, dolor de pecho*).",
           "Check the gender of BOTH *el dolor* (masculine → *mucho*) and *el pecho* (masculine).",
         ],
         explanation:
-          "**Tengo mucho dolor del pecho** contracts *de + el* into **del** and agrees masculine **mucho** with masculine *el dolor* (*el pecho* is also masculine). Writing uncontracted *de el*, feminine *mucha dolor*, or *muy* before a noun are frequent traps.",
+          "**Tengo mucho dolor de pecho** uses the fixed phrase *dolor de* + body part with NO article, and agrees masculine **mucho** with masculine *el dolor*. Writing *de el* or *de la*, feminine *mucha dolor*, or *muy* before a noun are frequent traps.",
       },
       {
         id: "body-illness-treatment-m6-q03",
@@ -2082,7 +2082,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "body-parts-doler",
         question: "Translate accurately into Spanish: **'Mateo's arm and elbow hurt after tennis.'**",
         options: [
-          "A Mateo le duele el brazo y el codo después del tenis.",
+          "A Mateo le duelen su brazo y su codo después del tenis.",
           "Mateo le duelen el brazo y el codo después del tenis.",
           "A Mateo le duelen el brazo y el codo después del tenis.",
           "A Mateo les duelen el brazo y el codo después del tenis.",
@@ -2093,7 +2093,7 @@ export const mcqPapers: Paper[] = [
           "Keep the opening *A* before Mateo's name.",
         ],
         explanation:
-          "**A Mateo le duelen el brazo y el codo después del tenis** starts with **A**, uses singular **le** for Mateo, and plural **duelen** for the two body parts combined. Common traps are using singular *duele*, dropping *A*, or choosing plural *les* because two body parts are mentioned.",
+          "**A Mateo le duelen el brazo y el codo después del tenis** starts with **A**, uses singular **le** for Mateo, and plural **duelen** for the two body parts combined. Common traps are using possessive *su* instead of the definite article, dropping *A*, or choosing plural *les* because two body parts are mentioned.",
       },
       {
         id: "body-illness-treatment-m6-q04",

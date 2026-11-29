@@ -186,7 +186,7 @@ export const practice: TopicPractice = {
         "Translate into Spanish using the **simple future**: *I will definitely return.* (Use *volver* + *sin duda*.)",
       answer: {
         type: "text",
-        accept: ["Volveré sin duda", "Volveré sin duda.", "Yo volveré sin duda"],
+        accept: ["Volveré sin duda", "Volveré sin duda.", "Yo volveré sin duda", "Sin duda volveré", "Sin duda volveré.", "Sin duda, volveré", "Sin duda, volveré."],
         display: "Volveré sin duda.",
       },
       traps: [
@@ -319,6 +319,8 @@ export const practice: TopicPractice = {
               "El próximo verano me voy a alojar en un camping.",
               "El verano que viene voy a alojarme en un camping",
               "El verano que viene me voy a alojar en un camping",
+              "El verano que viene voy a alojarme en un camping.",
+              "El verano que viene me voy a alojar en un camping.",
             ],
             display: "El próximo verano voy a alojarme en un camping.",
           },
@@ -1181,7 +1183,7 @@ export const practice: TopicPractice = {
       guideRef: "writing-hotel-reviews",
       strategy: "Evaluate subtle inference in a detailed hotel review",
       question:
-        "Read Beatriz's detailed review:\n*«Me alojé cinco noches en el Parador de Toledo. Aunque el edificio del siglo XVI es espectacular y las vistas de la ciudad desde la terraza me dejaron sin palabras, la factura final incluía un suplemento de aparcamiento que nadie mencionó al reservar. Le doy cuatro estrellas: lo recomiendo por su historia, pero conviene preguntar el precio total antes de llegar.»*\n\nWhat advice does Beatriz give future travellers?",
+        "Read Beatriz's detailed review:\n*«Me alojé cinco noches en el Parador de Toledo. Aunque el edificio es espectacular y las vistas de la ciudad desde la terraza me dejaron sin palabras, la factura final incluía un suplemento de aparcamiento que nadie mencionó al reservar. Le doy cuatro estrellas: lo recomiendo por su historia, pero conviene preguntar el precio total antes de llegar.»*\n\nWhat advice does Beatriz give future travellers?",
       options: [
         "Avoid staying in historic buildings because rooms are cold.",
         "Check the full total price before arriving to avoid surprise fees.",

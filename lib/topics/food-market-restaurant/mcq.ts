@@ -667,7 +667,7 @@ export const mcqPapers: Paper[] = [
           "Five of the six Simple Future endings carry a written accent — which ONE person does NOT?",
         ],
         explanation:
-          "In the Simple Future, **nosotros** (*-emos*) is the ONLY form without a written accent (**comeremos**), while *yo* always carries an accent on *-é* (**probaré**). *Comemos* is Present/Preterite.",
+          "In the Simple Future, **nosotros** (*-emos*) is the ONLY form without a written accent (**comeremos**), while *yo* always carries an accent on *-é* (**probaré**). *Comemos* is Present tense (the -ER Preterite is *comimos*).",
       },
       {
         id: "food-market-restaurant-m2-q12",
@@ -1493,7 +1493,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "market-quantities",
         strategy: "Combine exact container genders with the zero-article rule",
-        question: "How do you accurately ask for 'a slice of cheese and a litre of milk' at a Spanish market?",
+        question: "How do you accurately ask for 'a piece of cheese and a litre of milk' at a Spanish market?",
         options: [
           "Quisiera un trozo de queso y un litro de leche.",
           "Quisiera una trozo de queso y un litro de la leche.",

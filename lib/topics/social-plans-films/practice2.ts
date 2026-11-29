@@ -82,7 +82,7 @@ export const morePapers: Paper[] = [
         question:
           "Your friend texts: *«¿Te gustaría ir a tomar un helado esta tarde?»*\n\nWrite a natural **2-sentence Spanish reply** that:\n1. Accepts enthusiastically (with inverted exclamation marks)\n2. Asks what time to meet\n3. Suggests meeting next to the park (*al lado de* + *el parque*)",
         modelAnswer:
-          "¡Sí, me encantaría! ¡Qué buena idea! ¿A qué hora quedamos? Podemos quedar al lado del parque.",
+          "¡Sí, me encantaría, qué buena idea! ¿A qué hora quedamos al lado del parque?",
         markScheme: [
           {
             point: "Enthusiastic acceptance phrase (*¡Sí, me encantaría! / ¡Vale, qué buena idea! / ¡Genial! / ¡Claro que sí!*).",
@@ -262,7 +262,7 @@ export const morePapers: Paper[] = [
         question:
           "Write a short Spanish paragraph (**3 sentences**) comparing **three different film genres** (e.g. comedies, historical films, documentaries, action, sci-fi). You must include:\n1. One preference using *preferir … a …*\n2. One explicit comparative (*más … que*, *menos … que*, or *mejores que*)\n3. At least TWO specific cinema features (*el argumento, el guion, la banda sonora, los efectos especiales, los actores, el final*)\n4. At least TWO vivid, accurately agreed film adjectives (avoid *buena/mala*)",
         modelAnswer:
-          "Prefiero las comedias a las películas históricas porque los actores son más divertidos y el argumento es entretenido. Además, en mi opinión los documentales son mejores que las películas de terror porque el guion es más original y la banda sonora es impresionante. Por eso siempre veo comedias o documentales los fines de semana.",
+          "Prefiero las comedias a las películas históricas porque los actores son más divertidos y el argumento es entretenido. Además, en mi opinión los documentales son mejores que las películas históricas porque el guion es más original y la banda sonora es impresionante. Por eso siempre veo comedias o documentales los fines de semana.",
         markScheme: [
           {
             point: "Accurate *preferir … a …* comparison with definite articles.",
@@ -313,7 +313,7 @@ export const morePapers: Paper[] = [
         strategy: "Fix por qué/porque, modal que, personal a, and contractions together",
         marks: 4,
         question:
-          "A Year 9 student wrote this mini-dialogue with **four grammar mistakes** (involving *por qué / porque*, modal *que*, personal *a*, and contractions):\n\n*«¿Porque no puedes que venir a el estadio? — Por qué tengo cuidar mi abuela, pasear a el perro.»*\n\nRewrite the complete 2-line dialogue in natural Spanish (joining the two chores with *y*) with every mistake fixed.",
+          "A Year 9 student wrote this mini-dialogue with **four types of grammar mistake** (involving *por qué / porque*, modal *que*, personal *a*, and contractions):\n\n*«¿Porque no puedes que venir a el estadio? — Por qué tengo cuidar mi abuela, pasear a el perro.»*\n\nRewrite the complete 2-line dialogue in natural Spanish (joining the two chores with *y*) with every mistake fixed.",
         modelAnswer:
           "¿Por qué no puedes venir al estadio? — Porque tengo que cuidar a mi abuela y pasear al perro.",
         markScheme: [
@@ -351,7 +351,7 @@ export const morePapers: Paper[] = [
         question:
           "Write a Spanish cinema-forum post (**55–75 words**) titled *«¿VOSE o películas dobladas?»* sharing your viewing habits and tastes. Include:\n1. Whether you prefer *VOSE* or *películas dobladas* and why\n2. One genre you love (*me encantan las…*) with a vivid adjective (avoid *excitante*!)\n3. One genre you dislike (*odio / no soporto*) with a justified reason (*dar miedo / ser aburridas / predecibles*)\n4. A clear comparison using *mejores que* or *más … que*\n5. At least one specific cinema feature (*banda sonora, efectos especiales, subtítulos, guion, actores*)",
         modelAnswer:
-          "En mi opinión, prefiero las películas en VOSE a las películas dobladas porque los subtítulos me ayudan a aprender idiomas y escucho las voces reales de los actores. Me encantan las películas de aventuras porque el argumento es emocionante y la banda sonora es inolvidable. Sin embargo, odio las películas de terror porque me dan miedo y a menudo son predecibles. Para mí, las comedias son mejores que el cine de terror porque son más entretenidas.",
+          "Prefiero las películas en VOSE a las películas dobladas porque los subtítulos me ayudan a aprender idiomas y escucho las voces reales de los actores. Me encantan las películas de aventuras porque el argumento es emocionante y la banda sonora es inolvidable. Sin embargo, odio las películas de terror porque me dan miedo y a menudo son predecibles. Para mí, las comedias son mejores que el cine de terror porque son más entretenidas.",
         markScheme: [
           {
             point: "States preference between *VOSE* and *películas dobladas* with a justification.",
@@ -665,7 +665,7 @@ export const morePapers: Paper[] = [
         question:
           "Write a **2-star negative film review** in Spanish (**60–80 words**) about a horror or science-fiction film that disappointed you last weekend. You must include:\n1. When and with whom you saw it in the Preterite (*fui / vi*)\n2. Present-tense setting and plot summary (*tiene lugar en… / trata de…*)\n3. One genuine strength (*Por un lado…*) contrasted with two criticisms (*sin embargo / lo peor fue…*, using *decepcionó / lento / predecible / tonto*)\n4. A 2-star rating and polite non-recommendation (*No la recomiendo*)\n5. A future plan to watch a different genre next weekend (*voy a ver / veré*)",
         modelAnswer:
-          "El fin de semana pasado fui al cine con mi primo y vi «Sombras en el Espacio», una película de terror que tiene lugar en una nave espacial y trata de unos científicos perdidos. Por un lado, los efectos especiales fueron impresionantes; sin embargo, me decepcionó mucho porque el argumento fue muy predecible y el ritmo fue demasiado lento. Le doy solo dos estrellas de cinco y no la recomiendo. El próximo fin de semana veré una comedia divertida en casa.",
+          "El fin de semana pasado fui al cine con mi primo y vi «Sombras en el Espacio», una película de terror que tiene lugar en una nave espacial y trata de unos científicos perdidos. Por un lado, los efectos especiales fueron impresionantes; sin embargo, me decepcionó porque el argumento fue muy predecible y el ritmo fue demasiado lento. Le doy solo dos estrellas de cinco y no la recomiendo. El próximo fin de semana veré una comedia divertida en casa.",
         markScheme: [
           {
             point: "Preterite viewing details (*fui al cine / vi / vimos*) with zero accent errors.",
@@ -747,7 +747,7 @@ export const morePapers: Paper[] = [
         question:
           "Extended Year 9 Task (**80–100 words**): Your Spanish exchange partner has asked you to recommend a recent film AND arrange a cinema trip next weekend. Write a cohesive Spanish email covering **all six** points:\n1. Compare a genre you prefer against one you dislike (*prefiero … a …*)\n2. Narrate a recent cinema trip in the Preterite (*fui, vi, comimos palomitas*)\n3. Summarise the film's plot in the Present (*trata de…*)\n4. Give a balanced critique (*por un lado… sin embargo / aunque*) and a pronoun recommendation (*la/lo recomiendo*)\n5. Invite your friend to the cinema next weekend with day, clock time (*y cuarto / y media / menos cuarto*), and meeting place (*delante del / enfrente de la*)\n6. Explain why you cannot meet earlier using *tengo que + infinitive*",
         modelAnswer:
-          "¡Hola Carlos! Normalmente prefiero las películas de ciencia ficción a las de terror porque son más emocionantes. El sábado pasado fui al cine con mi hermana, comimos palomitas y vi «Viaje a Saturno». Trata de dos jóvenes que exploran un planeta desconocido. Por un lado, la banda sonora fue conmovedora y los efectos especiales fueron impresionantes; sin embargo, el final fue un poco predecible. Aun así, la recomiendo mucho. ¿Te gustaría ir al cine el domingo que viene? No puedo ir por la mañana porque tengo que ayudar en casa, así que ¿quedamos a las cinco y media de la tarde delante del centro comercial?",
+          "¡Hola Carlos! Prefiero las películas de ciencia ficción a las de terror porque son más emocionantes. El sábado pasado fui al cine con mi hermana, comimos palomitas y vi «Viaje a Saturno». Trata de dos jóvenes que exploran un planeta desconocido. Por un lado, la banda sonora fue conmovedora y los efectos especiales fueron impresionantes; sin embargo, el final fue predecible. La recomiendo. ¿Te gustaría ir al cine el domingo que viene? No puedo ir por la mañana porque tengo que ayudar en casa, así que ¿quedamos a las cinco y media de la tarde delante del centro comercial?",
         markScheme: [
           {
             point: "Compares genres accurately using *prefiero … a …* (or *más … que / mejores que*).",

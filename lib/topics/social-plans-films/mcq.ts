@@ -1119,7 +1119,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Never write *más bueno* in Spanish — use the irregular comparative *mejor*.",
+          "To compare quality, use the irregular comparative *mejor* rather than *más bueno*.",
           "Check both plural agreement (*mejores* for *las películas*) and the comparative word *que* ('than').",
         ],
         explanation:
@@ -1245,7 +1245,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Just like *bueno → mejor*, the irregular comparative of *malo* is *peor* (never *más malo*).",
+          "Just like *bueno → mejor*, the irregular comparative of *malo* for quality is *peor* (not *más malo*).",
           "Agree the comparative with the subject *el guion* (singular!) and use *que* for 'than'.",
         ],
         explanation:
@@ -1652,7 +1652,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Remember the 4 monosyllable preterites (*fui, fue, vi, vio*) NEVER take a written accent.",
+          "Remember monosyllable preterites such as *fui, fue, vi, vio* NEVER take a written accent.",
           "Check the preterite ending of *encantar* (*encantó*, accented *ó*!) versus present *encanto*.",
         ],
         explanation:
@@ -2394,7 +2394,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Inspect the three bold verbs in order: *vi* (*El domingo*), *trata* (plot summary), and *veré* (*pronto*).",
+          "Inspect the three verbs in order: *vi* (*El domingo*), *trata* (plot summary), and *veré* (*pronto*).",
           "Distinguish 1-word Simple Future (*veré*) from 3-word Immediate Future (*voy a ver*).",
         ],
         explanation:

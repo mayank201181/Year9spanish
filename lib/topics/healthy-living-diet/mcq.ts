@@ -688,7 +688,7 @@ export const mcqPapers: Paper[] = [
           "*El cansancio* means tiredness/fatigue.",
         ],
         explanation:
-          "The leaflet says that to fight fatigue (*combatir el cansancio*), it is essential to sleep at least 8 hours and **unplug from screens an hour before going to bed**.",
+          "The poster says that to fight fatigue (*combatir el cansancio*), it is essential to sleep at least 8 hours and **unplug from screens an hour before going to bed**.",
       },
       {
         id: "healthy-living-diet-m2-q13",
@@ -1537,7 +1537,7 @@ export const mcqPapers: Paper[] = [
         strategy: "Conjugate reflexive desconectarse in Present yo",
         question: "How do you say 'I switch off from my phone daily at nine o'clock' in Spanish?",
         options: [
-          "Desconecto del móvil a diario a las nueve.",
+          "Me desconecta del móvil a diario a las nueve.",
           "Me desconectarse del móvil a diario a las nueve.",
           "Me desconecto del móvil a diario a las nueve.",
           "Se desconecto del móvil a diario a las nueve.",
@@ -1548,7 +1548,7 @@ export const mcqPapers: Paper[] = [
           "Replace *-ar* with the *yo* Present ending *-o*.",
         ],
         explanation:
-          "**Me desconecto del móvil a diario a las nueve** pairs reflexive **me** with the *yo* Present form **desconecto**. Dropping *me*, leaving the infinitive *desconectarse*, or mixing *se* with *-o* are typical reflexive traps.",
+          "**Me desconecto del móvil a diario a las nueve** pairs reflexive **me** with the *yo* Present form **desconecto**. Using 3rd-person *me desconecta* ('it disconnects me'), leaving the infinitive *desconectarse*, or mixing *se* with *-o* are typical reflexive traps.",
       },
       {
         id: "healthy-living-diet-m4-q13",
@@ -1860,7 +1860,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "giving-health-advice",
         strategy: "Match reflexive infinitives to impersonal se debe vs personal deberías",
-        question: "Complete the dialogue accurately: *—¿Qué se debe hacer para estar sano? —Se debe ______ bien y tú deberías ______ cada día.*",
+        question: "Complete the dialogue accurately: *—¿Qué se debe hacer para estar sano? —Hay que ______ bien y tú deberías ______ cada día.*",
         options: [
           "alimentarse / ejercitarte",
           "alimentarte / ejercitarse",
@@ -1869,11 +1869,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Impersonal *se debe* ('one should') keeps *-se* attached to the infinitive.",
+          "Impersonal *hay que* ('one must') keeps *-se* attached to the infinitive.",
           "Personal *tú deberías* ('you should') adapts *-se* to *-te* while keeping the verb in the infinitive.",
         ],
         explanation:
-          "Impersonal *se debe* pairs with **alimentarse** (*-se*), while personal *tú deberías* switches the reflexive pronoun to *-te* (**ejercitarte**). Reversing *-se* and *-te* or conjugating the verbs are top exam traps.",
+          "Impersonal *hay que* pairs with **alimentarse** (*-se*), while personal *tú deberías* switches the reflexive pronoun to *-te* (**ejercitarte**). Reversing *-se* and *-te* or conjugating the verbs are top exam traps.",
       },
       {
         id: "healthy-living-diet-m5-q08",
@@ -2534,7 +2534,7 @@ export const mcqPapers: Paper[] = [
           "Verify that *es imprescindible*, *en lugar de* and *para* are ALL followed by infinitives.",
         ],
         explanation:
-          "**Es imprescindible desayunar bien en lugar de picar golosinas para tener energía** uses infinitives cleanly after *es imprescindible*, *en lugar de* and *para* with zero errors. The tempting distractors hide classic traps: *mucho agua* (needs *mucha*), *deberías acostarse* (needs *acostarte*), and *no se debe saltas* (needs infinitive *saltarse*).",
+          "**Es imprescindible desayunar bien en lugar de picar golosinas para tener energía** uses infinitives cleanly after *es imprescindible*, *en lugar de* and *para* with zero errors. The tempting distractors hide classic traps: *mucho agua* (needs *mucha*), *deberías acostarse* (needs *acostarte*), and *no se debe saltas* (needs infinitive *saltar*).",
       },
       {
         id: "healthy-living-diet-m6-q19",

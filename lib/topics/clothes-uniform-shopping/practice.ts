@@ -272,6 +272,7 @@ export const practice: TopicPractice = {
             accept: [
               "una camisa azul de cuadros",
               "una camisa de cuadros azul",
+              "una camisa de cuadros azules",
             ],
             display: "una camisa azul de cuadros",
           },
@@ -650,7 +651,7 @@ export const practice: TopicPractice = {
           question:
             "Write a **multi-tense paragraph (60–80 words)** in Spanish about fashion and shopping. Include: (1) what you usually wear at weekends (Present), (2) a recent shopping trip and what you bought + price (Preterite), (3) an opinion about brands or bargains, (4) what you are going to wear to an upcoming event (Immediate Future), and (5) one Simple Future verb.",
           modelAnswer:
-            "Los fines de semana normalmente suelo llevar vaqueros azules y una sudadera deportiva porque es ropa muy cómoda. El sábado pasado fui de compras al centro comercial, busqué una chaqueta de cuero y pagué treinta y cinco euros. Fue una ganga porque no me importan las marcas caras. Este viernes voy a ponerme esa chaqueta para la fiesta y también llevaré unas zapatillas blancas nuevas.",
+            "Los fines de semana normalmente suelo llevar vaqueros azules y una sudadera deportiva porque es ropa muy cómoda. El sábado pasado fui de compras al centro comercial, busqué una chaqueta de cuero y pagué treinta y cinco euros. Fue una ganga y, además, no me importan las marcas caras. Este viernes voy a ponerme esa chaqueta para la fiesta y también llevaré unas zapatillas blancas nuevas.",
           markScheme: [
             {
               point: "Describes habitual weekend outfit in the Present",
@@ -1177,7 +1178,7 @@ export const practice: TopicPractice = {
         "Verify whether *estas zapatillas blancas*, *quedan* and *me las llevo* all match feminine plural.",
       ],
       explanation:
-        "**Estas zapatillas blancas me quedan genial, así que me las llevo** is 100% accurate. The other options fail on *esto traje* (should be *este*), *me queda* (should be *quedan*), and *probarlo me* (should be *probármelo*).",
+        "**Estas zapatillas blancas me quedan genial, así que me las llevo** is 100% accurate. The other options fail on *esto traje* (should be *este*), *me queda* (should be *quedan*), and *probarlo me* (should be *probarme este jersey*).",
     },
     {
       id: "clothes-uniform-shopping-ch-q04",
@@ -1316,7 +1317,7 @@ export const practice: TopicPractice = {
       question:
         "Top-Band Extended Writing (**95–115 words**): Write an article for the Tanglin Spanish magazine comparing school uniform with weekend fashion. Include: (1) exact description of compulsory uniform + one *está prohibido* rule, (2) a balanced uniform debate using *por un lado… por otro lado…* and *e iguala a los alumnos*, (3) what you bought during a past shopping trip (Preterite with *-car/-gar* or *me puse* + price), (4) one item that did not fit using a demonstrative + *quedar*, (5) what you are going to wear to a special event soon (Immediate Future), and (6) your future style or uniform wish (Simple Future or *Me gustaría*).",
       modelAnswer:
-        "De lunes a viernes en mi colegio tengo que llevar una camisa blanca, pantalones grises y zapatos negros, y está prohibido llevar gorras o maquillaje. Por un lado, el uniforme ahorra tiempo por la mañana e iguala a los alumnos. Por otro lado, es incómodo con el calor y no permite expresar tu personalidad. El sábado pasado fui de compras a las rebajas, busqué ropa moderna y compré una sudadera verde de algodón que solo costó veinticinco euros; pagué con tarjeta. También me probé esos vaqueros negros, pero me quedaron demasiado estrechos. Este viernes voy a ponerme mi sudadera nueva para ir al cine, y en el futuro compraré ropa más sostenible porque me gustaría proteger el medio ambiente.",
+        "En mi colegio tengo que llevar una camisa blanca, pantalones grises y zapatos negros, y está prohibido llevar gorras o maquillaje. Por un lado, el uniforme ahorra tiempo por la mañana e iguala a los alumnos. Por otro lado, es incómodo con el calor y no permite expresar tu personalidad. El sábado pasado fui de compras a las rebajas y compré una sudadera verde de algodón que solo costó veinticinco euros; pagué con tarjeta. También me probé esos vaqueros negros, pero me quedaron demasiado estrechos. Este viernes voy a ponerme mi sudadera nueva para ir al cine, y en el futuro compraré ropa más sostenible porque me gustaría proteger el medio ambiente.",
       markScheme: [
         {
           point: "Describes school uniform and includes an está prohibido rule",
