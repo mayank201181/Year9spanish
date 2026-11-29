@@ -320,6 +320,110 @@ export const mcqPapers: Paper[] = [
         explanation:
           "**Normalmente voy en bici, pero ayer fui en bus y mañana iré a pie.** matches Present **voy** (*normalmente*), Preterite **fui** (*ayer*), and Simple Future **iré** (*mañana*).",
       },
+      {
+        id: "four-tenses-grammar-m1-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "present-tense-mastery",
+        strategy: "Contrast regular -ER (-emos) and -IR (-imos) nosotros endings",
+        question: "In the present tense, regular *-er* and *-ir* endings are identical everywhere EXCEPT *nosotros* and *vosotros*. Complete: «Nosotros ___ (*beber*) agua y ___ (*escribir*) apuntes en clase.»",
+        options: [
+          "bebimos / escribemos",
+          "bebemos / escribimos",
+          "bebemos / escribemos",
+          "bebimos / escribimos",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*beber* is an *-er* verb (*-emos*) and *escribir* is an *-ir* verb (*-imos*) in the present tense.",
+        ],
+        explanation:
+          "**bebemos / escribimos** matches regular *-er* (*-emos*) and *-ir* (*-imos*) in the *nosotros* present tense. A common student trap is using *bebimos* (which is actually preterite) or writing *-emos* on an *-ir* verb (*escribemos*).",
+      },
+      {
+        id: "four-tenses-grammar-m1-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "present-tense-mastery",
+        strategy: "Apply o→ue stem change and singular/plural agreement with doler",
+        question: "Which sentence accurately translates \"My head hurts and my legs hurt\" using the *o→ue* boot verb *doler*?",
+        options: [
+          "Me dolo la cabeza y me dolen las piernas.",
+          "Me duelen la cabeza y me duele las piernas.",
+          "Me duele la cabeza y me duele las piernas.",
+          "Me duele la cabeza y me duelen las piernas.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "*doler* is an *o→ue* boot verb, so *o* shifts to *ue* in both *duele* and *duelen*.",
+          "Check singular (*la cabeza* → *duele*) versus plural (*las piernas* → *duelen*).",
+        ],
+        explanation:
+          "**Me duele la cabeza y me duelen las piernas.** applies *o→ue* and matches singular *duele* with *la cabeza* and plural *duelen* with *las piernas*. Students often forget the *o→ue* shift (*dolo / dolen*) or leave *duele* singular before a plural body part.",
+      },
+      {
+        id: "four-tenses-grammar-m1-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Apply -zar → -cé and -car → -qué in the yo preterite",
+        question: "Complete in the **yo** preterite: «El viernes pasado ___ (*organizar*) una fiesta y ___ (*tocar*) la guitarra.»",
+        options: [
+          "organicé / toqué",
+          "organizé / tocé",
+          "organicé / tocé",
+          "organizó / tocó",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check both *yo* preterite spelling rules: *-zar → -cé* and *-car → -qué*.",
+          "Make sure both endings are *yo* (**-é**) rather than *él/ella* (**-ó**).",
+        ],
+        explanation:
+          "**organicé / toqué** applies *-zar → -cé* (*organizar → organicé*) and *-car → -qué* (*tocar → toqué*) in the *yo* preterite. Writing *organizé* or *tocé* breaks Spanish spelling rules before *-é*, while *organizó / tocó* switch the subject to *él/ella*.",
+      },
+      {
+        id: "four-tenses-grammar-m1-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Form vosotros Immediate Future without dropping 'a'",
+        question: "Your coach asks the team (*vosotros*): \"Are you all going to train (*entrenar*) at the sports centre this afternoon?\" Which Spanish question is accurate?",
+        options: [
+          "¿Vais entrenar en el polideportivo esta tarde?",
+          "¿Vais a entrenar en el polideportivo esta tarde?",
+          "¿Vais a entrenáis en el polideportivo esta tarde?",
+          "¿Vamos a entrenar en el polideportivo esta tarde?",
+        ],
+        answerIndex: 1,
+        hints: [
+          "For *vosotros* in the Immediate Future, use **vais + a + infinitive**.",
+          "Never drop the preposition **a** and never conjugate the second verb!",
+        ],
+        explanation:
+          "**¿Vais a entrenar en el polideportivo esta tarde?** uses *vosotros* **vais** + mandatory **a** + infinitive **entrenar**. Common exam slips are omitting *a* (*vais entrenar*), conjugating the second verb (*vais a entrenáis*), or writing *vamos* (*we*).",
+      },
+      {
+        id: "four-tenses-grammar-m1-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Use the R-Test on -IR verbs: viví (Past) vs viviré (Future)",
+        question: "Compare **viví** and **viviré**. Which English pair translates them in exact order?",
+        options: [
+          "I will live / I lived",
+          "I live / I will live",
+          "I lived / I will live",
+          "he lived / he will live",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Apply the R-Test: **viviré** keeps the full infinitive *vivir* before *-é*.",
+          "Both endings (**-í** and **-é**) belong to the *yo* person.",
+        ],
+        explanation:
+          "**I lived / I will live** matches *yo* preterite **viví** (stem *viv-* + *-í*) followed by *yo* Simple Future **viviré** (full infinitive *vivir* + *-é*). Learners often confuse *viví* with present *vivo* (*I live*) or reverse the past and future order.",
+      },
     ],
   },
 
@@ -647,6 +751,111 @@ export const mcqPapers: Paper[] = [
         explanation:
           "**El año que viene viajarémos a México con el colegio.** is flawed because Simple Future *nosotros* (**-emos**) NEVER takes an accent — it must be **viajaremos**. All other three sentences are spotless.",
       },
+      {
+        id: "four-tenses-grammar-m2-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "present-tense-mastery",
+        strategy: "Apply e→ie boot rule inside yo vs outside nosotros",
+        question: "Complete in the present tense: «Yo te ___ (*recomendar*) este hotel, pero nosotros ___ (*pensar*) ir al camping.»",
+        options: [
+          "recomendo / piensamos",
+          "recomiendo / piensamos",
+          "recomendo / pensamos",
+          "recomiendo / pensamos",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Both *recomendar* and *pensar* are *e→ie* boot verbs.",
+          "Check which subject sits inside the boot (*yo*) and which sits outside (*nosotros*).",
+        ],
+        explanation:
+          "**recomiendo / pensamos** applies *e→ie* inside the boot for *yo* (**recomiendo**) while keeping *nosotros* untouched outside the boot (**pensamos**). Writing *piensamos* is a classic boot-verb error, and *recomendo* forgets the stem change in *yo*.",
+      },
+      {
+        id: "four-tenses-grammar-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Check regular tú preterite endings (-aste / -iste, never -astes)",
+        question: "Choose the 100% accurate **tú** preterite question for \"Did you buy (*comprar*) the jacket and eat (*comer*) at the market?\"",
+        options: [
+          "¿Comprastes la chaqueta y comistes en el mercado?",
+          "¿Compraste la chaqueta y comiste en el mercado?",
+          "¿Comprasté la chaqueta y comisté en el mercado?",
+          "¿Compras la chaqueta y comes en el mercado?",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Regular *tú* preterite endings are **-aste** (*-ar*) and **-iste** (*-er/-ir*).",
+          "Watch out: *tú* preterite NEVER ends in *-s* and carries NO written accent!",
+        ],
+        explanation:
+          "**¿Compraste la chaqueta y comiste en el mercado?** uses exact *tú* preterite endings **-aste** and **-iste** with zero accents. Adding a final *-s* (*comprastes / comistes*) is a very common transfer error from present *tú*, and *comprasté / comisté* add illegal accents.",
+      },
+      {
+        id: "four-tenses-grammar-m2-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Apply irregular future stems pondr- and har- for él/ella",
+        question: "Complete in the Simple Future: «Mañana el chef ___ (*poner*) la mesa y ___ (*hacer*) gazpacho fresco.»",
+        options: [
+          "ponerá / hacerá",
+          "puso / hizo",
+          "pondrá / hará",
+          "pondra / hara",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*poner* uses Add-D stem **pondr-** and *hacer* uses shortened stem **har-**.",
+          "Attach the accented 3rd-person singular future ending **-á**.",
+        ],
+        explanation:
+          "**pondrá / hará** pairs irregular stems **pondr-** and **har-** with accented **-á**. Students often fall for regularised stems (*ponerá / hacerá*), forget the required accents (*pondra / hara*), or accidentally choose preterite *puso / hizo*.",
+      },
+      {
+        id: "four-tenses-grammar-m2-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Understand stress rules behind zero-accent strong preterites",
+        question: "Why do strong irregular preterites like **tuve**, **estuve**, and **hice** carry **no written accent**, unlike regular **hablé**?",
+        options: [
+          "Their spoken stress falls on the stem rather than the final syllable.",
+          "Spanish verbs ending in the letter -e never carry any written accent.",
+          "Irregular verbs in every Spanish tense always omit written accents.",
+          "They are one-syllable words that follow the same rule as fui and vi.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Say *TU-ve* and *HI-ce* aloud and compare where the stress lands against *ha-BLÉ*.",
+          "Spanish words ending in a vowel naturally stress the second-to-last syllable without needing a tilde.",
+        ],
+        explanation:
+          "**Their spoken stress falls on the stem rather than the final syllable.** Because *TU-ve, es-TU-ve,* and *HI-ce* stress the second-to-last syllable and end in a vowel, Spanish stress rules require zero accent. Claiming no *-e* verb takes an accent fails on *hablé*, and claiming all irregulars omit accents fails on *estás* or *tendré*.",
+      },
+      {
+        id: "four-tenses-grammar-m2-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Hunt for a tense-and-time-marker mismatch across four sentences",
+        question: "Three of these sentences match their tense and time expression accurately; **one** contains a grammar mistake. Which sentence is flawed?",
+        options: [
+          "Toco el violín desde hace seis años y practico todos los días.",
+          "Hace tres días pagué la cuenta en el restaurante con tarjeta.",
+          "Esta noche vamos a ver una película de ciencia ficción en casa.",
+          "Vivo en Madrid desde hace dos años, pero ayer llego muy tarde.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check every verb directly against the time marker right in front of it.",
+          "Look closely at the past time clue *ayer* and the verb that follows it!",
+        ],
+        explanation:
+          "**Vivo en Madrid desde hace dos años, pero ayer llego muy tarde.** is flawed because *ayer* requires preterite **llegué** (*-gar → -gué*), not present *llego*. The trap is assuming *desde hace* in the first clause allows the whole sentence to stay in the present tense.",
+      },
     ],
   },
 
@@ -973,6 +1182,1401 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "**Preterite → Immediate Future → Simple Future** matches *hice* (Preterite), *voy a preparar* (Immediate Future), and *tendré* (Simple Future).",
+      },
+      {
+        id: "four-tenses-grammar-m3-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "present-tense-mastery",
+        strategy: "Apply e→i boot rule on reflexive vestirse inside vs outside the boot",
+        question: "Complete in the present tense with reflexive *vestirse* (*e→i*): «Por la mañana yo ___ rápido, pero nosotros ___ con uniforme.»",
+        options: [
+          "me vesto / nos vestimos",
+          "me visto / nos vistimos",
+          "me visto / nos vestimos",
+          "me viesto / nos vestimos",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*vestirse* is an *e→i* boot verb: change *e → i* inside the boot (*yo*), NOT *e → ie*.",
+          "Remember *nosotros* sits outside the boot and keeps the original *e*!",
+        ],
+        explanation:
+          "**me visto / nos vestimos** shifts *e → i* in *yo* (**me visto**) and keeps *nosotros* regular outside the boot (**nos vestimos**). Students often over-apply the stem change to *nosotros* (*nos vistimos*) or misclassify *vestirse* as *e→ie* (*me viesto*).",
+      },
+      {
+        id: "four-tenses-grammar-m3-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Use context to distinguish ir ('went') from ser ('was') in preterite",
+        question: "In the sentence *«El verano pasado mi familia **fue** a Málaga y el hotel **fue** estupendo»*, what do the two uses of **fue** mean in exact order?",
+        options: [
+          "went / was",
+          "was / went",
+          "went / went",
+          "was / will be",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*ir* and *ser* share the exact same preterite form **fue**, so read what comes immediately after it.",
+          "*fue a* + destination indicates movement (*ir*), while *fue* + adjective describes quality (*ser*).",
+        ],
+        explanation:
+          "**went / was** decodes both uses from context: *fue a Málaga* (*ir* + *a* + place = **went**), whereas *fue estupendo* (*ser* + adjective = **was**). Reversing them ignores the preposition *a* signalling destination.",
+      },
+      {
+        id: "four-tenses-grammar-m3-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Understand why Simple Future keeps the full infinitive intact",
+        question: "Why do Simple Future endings (**-é, -ás, -á, -emos, -éis, -án**) attach directly to the **full infinitive** rather than a chopped stem?",
+        options: [
+          "Because Spanish forbids removing -ar, -er, or -ir in any future tense.",
+          "Because the endings evolved from the present tense of the verb estar.",
+          "Because keeping the infinitive avoids confusion with the present tense.",
+          "Because the tense fused the full infinitive with present forms of haber.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compare *-é, -ás, -á, -emos, -éis, -án* with the present tense of *haber* (*he, has, ha, hemos, habéis, han*).",
+          "Think about how *hablar + he* ('I have to speak') merged over centuries into one word.",
+        ],
+        explanation:
+          "**Because the tense fused the full infinitive with present forms of haber.** Historically, *hablar + he* merged into **hablaré**, leaving the full infinitive intact. Confusing *haber* with *estar* misses the clear resemblance to *he, has, ha, hemos, habéis, han*.",
+      },
+      {
+        id: "four-tenses-grammar-m3-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Transform hacer (nosotros) cleanly across all four core tenses",
+        question: "Which sequence shows **hacer** (*nosotros*) in exact order: **Present → Preterite → Immediate Future → Simple Future**?",
+        options: [
+          "hacemos → hicimos → vamos hacer → haremos",
+          "hacemos → hacimos → vamos a hacer → haremos",
+          "hacemos → hicimos → vamos a hacer → haremos",
+          "hacemos → hicimos → vamos a hacer → harémos",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check *hacer* in Preterite *nosotros* (strong stem **hic-** + *-imos*) and Simple Future *nosotros* (short stem **har-** + unaccented *-emos*).",
+          "Verify that *vamos a hacer* includes the mandatory preposition **a**.",
+        ],
+        explanation:
+          "**hacemos → hicimos → vamos a hacer → haremos** gets every checkpoint right: regular *nosotros* present **hacemos**, strong preterite **hicimos**, **vamos a hacer** with *a*, and unaccented Simple Future **haremos**. Traps include *hacimos*, dropping *a*, and putting an illegal accent on *harémos*.",
+      },
+      {
+        id: "four-tenses-grammar-m3-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Read a four-tense cinema message to verify exact past vs future facts",
+        question:
+          "Read Diego's message about films:\n\n*«A menudo veo películas de acción con mi hermano. El viernes pasado fuimos al cine nuevo del centro, pero las entradas fueron muy caras. Por eso, esta noche vamos a ver una comedia en casa y el mes que viene compraremos un proyector.»*\n\nWhich statement is **TRUE** according to Diego's message?",
+        options: [
+          "He plans to watch an action film at the new cinema tonight.",
+          "They found the cinema tickets expensive last Friday.",
+          "They already bought a projector for their house last month.",
+          "He normally watches comedies with his brother at home.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Match each sentence to its time marker: *a menudo* (habit), *el viernes pasado* (past), *esta noche* (tonight), *el mes que viene* (next month).",
+          "Check what *las entradas fueron muy caras* says about last Friday's cinema trip.",
+        ],
+        explanation:
+          "**They found the cinema tickets expensive last Friday.** matches *El viernes pasado... las entradas fueron muy caras* (Preterite). The distractors deliberately scramble tenses: *compraremos* means they *will* buy a projector next month (not last month), and comedies are for *tonight* (*vamos a ver*), not his normal habit.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER M4 — Present & Preterite Precision
+  // =========================================================================
+  {
+    id: "four-tenses-grammar-m4",
+    title: "MCQ Paper 4 — Present & Preterite Precision",
+    questions: [
+      {
+        id: "four-tenses-grammar-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "present-tense-mastery",
+        strategy: "Master Spain-standard vosotros present endings (-áis, -éis, -ís)",
+        question: "In Spain, which row shows the accurate **vosotros** present-tense forms of *hablar*, *comer*, and *vivir*?",
+        options: [
+          "hablais · comeis · vivis",
+          "habláis · comís · vivéis",
+          "habláis · coméis · vivís",
+          "hablamos · comemos · vivimos",
+        ],
+        answerIndex: 2,
+        hints: [
+          "All three *vosotros* present endings carry a written accent: *-áis* (-AR), *-éis* (-ER), and *-ís* (-IR).",
+        ],
+        explanation:
+          "**habláis · coméis · vivís** applies the exact accented *vosotros* endings for *-ar*, *-er*, and *-ir*. Common slips are dropping all three accents (*hablais · comeis · vivis*) or swapping *-éis* and *-ís* between *-er* and *-ir* verbs.",
+      },
+      {
+        id: "four-tenses-grammar-m4-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "present-tense-mastery",
+        strategy: "Apply o→ue boot rule on volver (tú inside vs vosotros outside)",
+        question: "Complete in the present tense (*tú* and *vosotros* of *volver*): «¿A qué hora ___ tú a casa y cuándo ___ vosotros del colegio?»",
+        options: [
+          "vuelves / volvéis",
+          "volves / vuelvéis",
+          "vuelves / vuelvéis",
+          "vuelvas / volvéis",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*tú* sits inside the *o→ue* boot (*vuelves*), while *vosotros* sits outside (*volvéis*).",
+        ],
+        explanation:
+          "**vuelves / volvéis** shifts *o → ue* inside the boot for *tú* and keeps the original *o* outside the boot for *vosotros*. A frequent exam mistake is stem-changing *vosotros* (*vuelvéis*) or using the subjunctive ending *-as* (*vuelvas*).",
+      },
+      {
+        id: "four-tenses-grammar-m4-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "present-tense-mastery",
+        strategy: "Apply e→i boot changes on servir and repetir",
+        question: "Complete in the present tense: «En este restaurante ___ (*servir*, *ellos*) paella casera y yo siempre ___ (*repetir*) el postre.»",
+        options: [
+          "serven / repeto",
+          "sierven / repieto",
+          "sirven / repeto",
+          "sirven / repito",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Both *servir* and *repetir* belong to the **e → i** boot family (like *pedir*).",
+          "Both *ellos* and *yo* sit inside the boot, so both verbs change *e → i*.",
+        ],
+        explanation:
+          "**sirven / repito** correctly applies *e → i* inside the boot for both *ellos* (*sirven*) and *yo* (*repito*). Many students confuse *e → i* verbs with the *e → ie* family and write non-existent forms like *sierven* or *repieto*.",
+      },
+      {
+        id: "four-tenses-grammar-m4-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "present-tense-mastery",
+        strategy: "Recall irregular present yo forms of ir, ver, and poner",
+        question: "Complete in the present tense (*yo*): «Los sábados ___ (*ir*) al mercado, ___ (*ver*) a mis vecinos y ___ (*poner*) la fruta en la mesa.»",
+        options: [
+          "vo / veo / pono",
+          "voy / veo / pongo",
+          "voy / vo / pongo",
+          "fui / vi / puse",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*Los sábados* signals a present-tense habit, NOT the preterite.",
+          "Check all three irregular *yo* forms: *ir* (**voy**), *ver* (**veo** — keeps the *e*!), and *poner* (**pongo** — *yo-go*).",
+        ],
+        explanation:
+          "**voy / veo / pongo** accurately conjugates all three irregular *yo* present forms. A common trap is chopping the *e* off *ver* (*vo*), forgetting *-go* on *poner* (*pono*), or shifting into preterite (*fui / vi / puse*) despite the habitual marker *Los sábados*.",
+      },
+      {
+        id: "four-tenses-grammar-m4-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "present-tense-mastery",
+        strategy: "Keep the -g- of yo-go verbs strictly in the yo form",
+        question: "Complete in the present tense: «Yo ___ (*hacer*) ciclismo los martes, pero mi hermana ___ (*salir*) a correr.»",
+        options: [
+          "hago / sale",
+          "hago / salge",
+          "haco / sale",
+          "hago / salgo",
+        ],
+        answerIndex: 0,
+        hints: [
+          "The *-g-* of a *yo-go* verb appears **ONLY** in the *yo* form!",
+          "For *mi hermana* (*ella*), conjugate *salir* like a regular *-ir* verb.",
+        ],
+        explanation:
+          "**hago / sale** uses *yo-go* **hago** for *yo* and regular *él/ella* **sale** for *mi hermana*. Students frequently over-extend the *-g-* into other persons (*salge*) or forget to switch away from *yo* (*salgo*).",
+      },
+      {
+        id: "four-tenses-grammar-m4-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "present-tense-mastery",
+        strategy: "Contrast vosotros (outside boot) vs ellos (inside boot) for querer",
+        question: "Complete in the present tense (*querer*): «¿___ vosotros probar el gazpacho, o ___ ellos pedir ensalada?»",
+        options: [
+          "Quieréis / quieren",
+          "Queréis / queren",
+          "Queréis / quieren",
+          "Quieréis / queren",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*querer* is an *e→ie* boot verb: *vosotros* sits outside the boot (no *ie*!), whereas *ellos* sits inside.",
+          "Check the accented *vosotros* *-er* ending **-éis**.",
+        ],
+        explanation:
+          "**Queréis / quieren** keeps *vosotros* stem-unchanged outside the boot (**queréis**) and shifts *e → ie* inside the boot for *ellos* (**quieren**). Writing *Quieréis* is one of the highest-frequency Year 9 boot-verb errors.",
+      },
+      {
+        id: "four-tenses-grammar-m4-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "present-tense-mastery",
+        strategy: "Distinguish ser (traits) from estar (temporary state & location)",
+        question: "Complete accurately in the present tense: «La sopa ___ muy caliente ahora, el camarero ___ muy amable y nosotros ___ en la terraza.»",
+        options: [
+          "es / está / somos",
+          "está / está / somos",
+          "es / es / estamos",
+          "está / es / estamos",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Use **estar** for temporary temperature/condition (*muy caliente ahora*) and physical location (*en la terraza*).",
+          "Use **ser** for an inherent personality trait (*muy amable*).",
+        ],
+        explanation:
+          "**está / es / estamos** matches *estar* with temporary condition (*está caliente ahora*) and location (*estamos en la terraza*), and *ser* with a character trait (*es amable*). Using *somos* for location is a classic *ser/estar* trap.",
+      },
+      {
+        id: "four-tenses-grammar-m4-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "present-tense-mastery",
+        strategy: "Apply o→ue boot rule on almorzar (él/ella vs nosotros)",
+        question: "Complete in the present tense (*almorzar*): «En el instituto Elena ___ a la una, pero nosotros ___ a las dos.»",
+        options: [
+          "almorza / almuerzamos",
+          "almuerza / almorzamos",
+          "almuerza / almuerzamos",
+          "almorzó / almorzamos",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*almorzar* is an *o→ue* boot verb in the present tense.",
+          "*Elena* (*ella*) sits inside the boot, while *nosotros* sits outside the boot.",
+        ],
+        explanation:
+          "**almuerza / almorzamos** applies *o → ue* inside the boot (*almuerza*) and keeps *nosotros* regular outside (**almorzamos**). Writing *almuerzamos* wrongly stem-changes *nosotros*, and *almorzó* slips into the preterite.",
+      },
+      {
+        id: "four-tenses-grammar-m4-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "present-tense-mastery",
+        strategy: "Use present tense + desde hace with 3rd-person subjects",
+        question: "How do you translate \"My brother has played basketball for five years\" (and still plays) into natural Spanish?",
+        options: [
+          "Mi hermano jugó al baloncesto desde hace cinco años.",
+          "Mi hermano jugará al baloncesto desde hace cinco años.",
+          "Mi hermano juga al baloncesto desde hace cinco años.",
+          "Mi hermano juega al baloncesto desde hace cinco años.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "An action that began in the past and is still continuing takes **Present tense + desde hace**.",
+          "Remember *jugar* is a *u→ue* boot verb in *él/ella* (**juega**).",
+        ],
+        explanation:
+          "**Mi hermano juega al baloncesto desde hace cinco años.** combines the present tense (*juega*, *u→ue*) with **desde hace** for ongoing duration. The main traps are translating English *has played* with preterite *jugó* or forgetting the boot change (*juga*).",
+      },
+      {
+        id: "four-tenses-grammar-m4-q10",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Apply regular -AR (-aron) and -ER/-IR (-ieron) ellos preterite endings",
+        question: "Complete in the preterite (*ellos*): «El sábado pasado mis amigos ___ (*comprar*) ropa nueva y ___ (*comer*) churros.»",
+        options: [
+          "compraron / comieron",
+          "comprieron / comaron",
+          "compraban / comían",
+          "compran / comen",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Regular *ellos* preterite endings are **-aron** for *-ar* verbs and **-ieron** for *-er/-ir* verbs (no accents!).",
+        ],
+        explanation:
+          "**compraron / comieron** matches regular *-ar* (**-aron**) and *-er* (**-ieron**) in the *ellos* preterite. Swapping the endings (*comprieron / comaron*) or slipping into present (*compran / comen*) loses the mark.",
+      },
+      {
+        id: "four-tenses-grammar-m4-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Apply -car → -qué and -gar → -gué on buscar and pagar",
+        question: "Complete in the **yo** preterite: «Ayer ___ (*buscar*) unos vaqueros azules en la tienda y ___ (*pagar*) treinta euros.»",
+        options: [
+          "buscé / pagé",
+          "busqué / pagé",
+          "busqué / pagué",
+          "busco / pago",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Both *buscar* (*-car*) and *pagar* (*-gar*) trigger the *yo* preterite spelling guard.",
+          "Write **-qué** for *-car* and **-gué** for *-gar* to preserve the hard *k* and *g* sounds.",
+        ],
+        explanation:
+          "**busqué / pagué** preserves both hard consonant sounds before *-é* via *-car → -qué* and *-gar → -gué*. Writing *buscé* or *pagé* changes the pronunciation and is a classic Year 9 spelling slip.",
+      },
+      {
+        id: "four-tenses-grammar-m4-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Apply -gar → -gué and -zar → -cé on navegar and cruzar",
+        question: "Complete in the **yo** preterite: «Durante el viaje ___ (*navegar*) por el río y ___ (*cruzar*) el puente antiguo.»",
+        options: [
+          "navegé / cruzé",
+          "navegué / crucé",
+          "navegué / cruzé",
+          "navegó / cruzó",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*navegar* ends in *-gar* (**-gué**) and *cruzar* ends in *-zar* (**-cé**).",
+          "Check the final vowel: *yo* takes **-é**, whereas *él/ella* takes **-ó**.",
+        ],
+        explanation:
+          "**navegué / crucé** applies *-gar → -gué* and *-zar → -cé* in *yo* preterite. Students often remember *-gué* on *navegué* but forget that Spanish never writes *ze* (*cruzé* must become **crucé**).",
+      },
+      {
+        id: "four-tenses-grammar-m4-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Restrict -car/-gar/-zar spelling changes to the yo form ONLY",
+        question: "Complete in the preterite: «Ayer tú ___ (*sacar*) una nota excelente y Marcos ___ (*llegar*) el primero.»",
+        options: [
+          "sacaste / llegó",
+          "saquaste / lleguó",
+          "sacaste / lleguó",
+          "saqué / llegó",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Before *-a* (*-aste*) and *-o* (*-ó*), *c* and *g* are ALREADY hard, so no spelling change is needed!",
+          "Match each subject carefully: *tú* (*-aste*) and *Marcos* (*él*, *-ó*).",
+        ],
+        explanation:
+          "**sacaste / llegó** keeps regular *c* and *g* because *-car/-gar/-zar* spelling changes happen ONLY before *-é* in the *yo* form. Writing *saquaste* or *lleguó* over-generalises the *yo* rule to other persons.",
+      },
+      {
+        id: "four-tenses-grammar-m4-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Conjugate strong zero-accent irregular preterites querer & poner",
+        question: "Complete in the preterite: «Anoche yo ___ (*querer*) reservar una habitación, pero el hotel ___ (*poner*) un precio demasiado alto.»",
+        options: [
+          "querí / ponió",
+          "quisé / pusó",
+          "quiso / puse",
+          "quise / puso",
+        ],
+        answerIndex: 3,
+        hints: [
+          "*querer* uses strong stem **quis-** and *poner* uses strong stem **pus-**.",
+          "Strong irregular preterites take *-e* (*yo*) and *-o* (*él/ella*) with **ZERO written accents**!",
+        ],
+        explanation:
+          "**quise / puso** pairs strong stems **quis-** (*yo*) and **pus-** (*él/ella*) with zero accents. Common pitfalls are regularising them (*querí / ponió*), adding illegal accents (*quisé / pusó*), or swapping *yo* and *él/ella* (*quiso / puse*).",
+      },
+      {
+        id: "four-tenses-grammar-m4-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Use unaccented vosotros preterite endings (-asteis, -isteis)",
+        question: "Ask your Spanish cousins (*vosotros*) in the preterite: \"Did you all go (*ir*) to Córdoba and visit (*visitar*) the Mezquita?\"",
+        options: [
+          "¿Fuistéis a Córdoba y visitastéis la Mezquita?",
+          "¿Fuisteis a Córdoba y visitasteis la Mezquita?",
+          "¿Vais a Córdoba y visitáis la Mezquita?",
+          "¿Fueron a Córdoba y visitaron la Mezquita?",
+        ],
+        answerIndex: 1,
+        hints: [
+          "In the preterite, *vosotros* endings are **-asteis** and **-isteis** — and unlike present *vosotros*, they take NO accent!",
+          "Make sure the verb forms match *vosotros* rather than *ellos* or the present tense.",
+        ],
+        explanation:
+          "**¿Fuisteis a Córdoba y visitasteis la Mezquita?** uses exact unaccented *vosotros* preterite forms **fuisteis** and **visitasteis**. Adding accents (*fuistéis / visitastéis*) by analogy with present *-áis/-éis* is a classic exam slip.",
+      },
+      {
+        id: "four-tenses-grammar-m4-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Check all three key forms of hacer in the preterite",
+        question: "Which row shows **hacer** in the preterite for **yo · él/ella · nosotros** with 100% accurate spelling and accents?",
+        options: [
+          "hicé · hizó · hicimos",
+          "hice · hico · hacimos",
+          "hice · hizo · hicimos",
+          "hizo · hice · hicimos",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*hacer* is a strong irregular preterite with **zero written accents** on any form.",
+          "Remember the *c → z* shift before *o* in *él/ella* (**hizo**) and stem **hic-** in *nosotros* (**hicimos**).",
+        ],
+        explanation:
+          "**hice · hizo · hicimos** keeps zero accents throughout, applies *c → z* in *él/ella* (**hizo**), and uses stem **hic-** in *nosotros* (**hicimos**). Traps include adding regular preterite accents (*hicé / hizó*) or writing *hico / hacimos*.",
+      },
+      {
+        id: "four-tenses-grammar-m4-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Separate present yo (-o) from preterite él/ella (-ó)",
+        question: "What is the exact difference in meaning between **compro** and **compró**?",
+        options: [
+          "compro = I bought · compró = I buy",
+          "compro = I buy · compró = he/she bought",
+          "compro = I buy · compró = I bought",
+          "compro = he/she buys · compró = I will buy",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Unaccented **-o** is *yo* present; accented **-ó** is *él/ella* preterite.",
+          "Notice that BOTH the time frame AND the subject person change when that single accent appears!",
+        ],
+        explanation:
+          "**compro = I buy · compró = he/she bought** captures the double shift caused by one accent mark: present *yo* (**compro**) versus preterite *él/ella* (**compró**). Students often wrongly think *compró* means *I bought* (which is **compré**).",
+      },
+      {
+        id: "four-tenses-grammar-m4-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Conjugate ver and dar in nosotros & ellos preterite with zero accents",
+        question: "Complete in the preterite: «El domingo nosotros ___ (*ver*) una obra de teatro y nuestros padres nos ___ (*dar*) las entradas.»",
+        options: [
+          "vimos / dieron",
+          "veímos / daron",
+          "vímos / diéron",
+          "vieron / dimos",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Both *ver* and *dar* use *-er/-ir* preterite endings (**-imos, -ieron**) with ZERO written accents.",
+          "Match *nosotros* (**vimos**) and *nuestros padres* (*ellos*, **dieron**).",
+        ],
+        explanation:
+          "**vimos / dieron** applies *-er/-ir* preterite endings to both *ver* and *dar* with zero accents. A frequent error is treating *dar* as an *-ar* verb (*daron*), adding illegal accents (*vímos / diéron*), or reversing the two subjects (*vieron / dimos*).",
+      },
+      {
+        id: "four-tenses-grammar-m4-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "preterite-tense-mastery",
+        strategy: "Restrict the -ir preterite sandal change to él/ella and ellos ONLY",
+        question: "A Year 9 student wrote four preterite sentences for a past-tense homework sheet. Spot the **one** sentence with an incorrect verb conjugation:",
+        options: [
+          "Ayer pedí una ensalada mixta y mi amigo pidió paella.",
+          "El martes estuve en el médico porque tuve dolor de garganta.",
+          "Anoche mis padres durmieron mal por el ruido de la calle.",
+          "La semana pasada pidí un uniforme nuevo en la tienda escolar.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Remember *-ir* sandal verbs (*pedir, dormir*) shift *e→i* or *o→u* ONLY in 3rd person (*él/ella, ellos/ellas*).",
+          "Check every *yo* preterite form carefully — did one verb change its stem vowel when it shouldn't?",
+        ],
+        explanation:
+          "**La semana pasada pidí un uniforme nuevo en la tienda escolar.** is flawed because *pedir* stays regular in *yo* preterite (**pedí**); the *e → i* sandal shift occurs ONLY in *él/ella* (**pidió**) and *ellos* (**pidieron**).",
+      },
+      {
+        id: "four-tenses-grammar-m4-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "present-tense-mastery",
+        strategy: "Analyse hybrid yo-go + e→ie boot structure in venir",
+        question: "Compare *yo **vengo***, *tú **vienes***, and *nosotros **venimos***. Which grammatical explanation is completely accurate?",
+        options: [
+          "venir is a regular -ir verb in yo and an o→ue boot verb in tú.",
+          "venir is a yo-go verb in all six persons and drops the -g- in nosotros.",
+          "venir is yo-go in yo, an e→ie boot verb in tú, and regular outside the boot.",
+          "venir changes e→ie in all plural forms while keeping yo completely regular.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look at the three patterns shown: *-go* in *yo*, *e → ie* in *tú*, and unchanged *ven-* + *-imos* in *nosotros*.",
+          "Remember *tener* follows the exact same hybrid pattern (*tengo, tienes, tenemos*).",
+        ],
+        explanation:
+          "**venir is yo-go in yo, an e→ie boot verb in tú, and regular outside the boot.** accurately explains *vengo*, *vienes*, and *venimos*. Saying *venir* is *yo-go* in all six persons or changes *e→ie* in all plural forms contradicts the boot rule.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER M5 — Future Mastery & Irregular Stems
+  // =========================================================================
+  {
+    id: "four-tenses-grammar-m5",
+    title: "MCQ Paper 5 — Future Mastery & Irregular Stems",
+    questions: [
+      {
+        id: "four-tenses-grammar-m5-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Form él/ella Immediate Future with mandatory 'a' + infinitive",
+        question: "Complete using the **Immediate Future**: «Esta semana mi primo ___ (*dejar*) de beber refrescos azucarados.»",
+        options: [
+          "va dejar",
+          "va a dejar",
+          "va a deja",
+          "voy a dejar",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Match *mi primo* (*él*) to present *ir* (**va**), then add **a** + unchanged infinitive.",
+        ],
+        explanation:
+          "**va a dejar** pairs 3rd-person singular **va** with mandatory **a** and unchanged infinitive **dejar**. Common slips include omitting *a* (*va dejar*), conjugating the second verb (*va a deja*), or leaving *ir* in the *yo* form (*voy a dejar*).",
+      },
+      {
+        id: "four-tenses-grammar-m5-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Keep full -IR infinitives intact in Simple Future",
+        question: "Complete in the **Simple Future**: «En el futuro Ana ___ (*vivir*) en Valencia y sus padres ___ (*escribir*) un libro.»",
+        options: [
+          "viverá / escriberán",
+          "vivira / escribiran",
+          "vivió / escribieron",
+          "vivirá / escribirán",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Attach accented **-á** (*él/ella*) and **-án** (*ellos*) directly onto the full infinitives *vivir* and *escribir*.",
+        ],
+        explanation:
+          "**vivirá / escribirán** keeps both full *-ir* infinitives intact and adds accented **-á** and **-án**. Students often swap *-ir* to *-er* (*viverá / escriberán*), omit accents (*vivira / escribiran*), or write preterite (*vivió / escribieron*).",
+      },
+      {
+        id: "four-tenses-grammar-m5-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Place 'no' directly before the conjugated verb ir in Immediate Future",
+        question: "How do you accurately say \"Tomorrow I am not going to wear (*llevar*) the school uniform\" in Spanish?",
+        options: [
+          "Mañana no voy a llevar el uniforme escolar.",
+          "Mañana voy a no llevar el uniforme escolar.",
+          "Mañana no voy llevar el uniforme escolar.",
+          "Mañana no voy a llevo el uniforme escolar.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "In Spanish negative sentences, **no** sits immediately BEFORE the conjugated verb (*voy*).",
+          "Keep both **a** and the unchanged infinitive *llevar*.",
+        ],
+        explanation:
+          "**Mañana no voy a llevar el uniforme escolar.** puts **no** directly before **voy** and keeps **a + infinitive**. Traps include splitting *voy a* with *no* (*voy a no llevar*), dropping *a* (*no voy llevar*), or conjugating *llevo*.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Use ir + a + ir cleanly for 'going to go'",
+        question: "Translate accurately using the **Immediate Future**: \"This Sunday we are going to go to the street market.\"",
+        options: [
+          "Este domingo vamos ir al mercadillo.",
+          "Este domingo iremos a ir al mercadillo.",
+          "Este domingo vamos a ir al mercadillo.",
+          "Este domingo vamos a vamos al mercadillo.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Even when the second verb is *ir* itself, follow the exact same formula: **vamos + a + ir**.",
+          "Never conjugate the second verb and never drop the preposition **a**.",
+        ],
+        explanation:
+          "**Este domingo vamos a ir al mercadillo.** follows **ir (present) + a + infinitive** cleanly. Learners often hesitate at repeating *ir* and write broken blends like *vamos ir*, *iremos a ir*, or *vamos a vamos*.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Match reflexive pronoun nos with nosotros in Immediate Future",
+        question: "Which sentence accurately translates \"Tonight we are going to go to bed (*acostarse*) early\"?",
+        options: [
+          "Esta noche vamos acostarnos temprano.",
+          "Esta noche vamos a acostamos temprano.",
+          "Esta noche vamos a acostarse temprano.",
+          "Esta noche vamos a acostarnos temprano.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Keep **a** + infinitive *acostar-*, and change the attached reflexive pronoun *-se* to match *nosotros* (**-nos**).",
+          "Never conjugate the second verb (*acostamos*) after *vamos a*!",
+        ],
+        explanation:
+          "**Esta noche vamos a acostarnos temprano.** (or *Nos vamos a acostar*) keeps *vamos + a + infinitive* and matches **nos** to *nosotros*. Leaving *-se* unchanged (*acostarse*) or dropping *a* (*vamos acostarnos*) costs accuracy marks.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Recall all four Drop-E irregular Simple Future stems",
+        question: "Which set shows **all four** \"Drop-E\" irregular Simple Future stems accurately?",
+        options: [
+          "poder- · querer- · saber- · haber-",
+          "podr- · querr- · sabr- · habr-",
+          "pond- · querr- · sabr- · habr-",
+          "podr- · quer- · sabr- · har-",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Drop the *-e-* from *poder, querer, saber,* and *haber* — leaving double *-rr-* in *querer*!",
+          "Watch out: *har-* belongs to *hacer*, NOT *haber*, and *pondr-* belongs to *poner*, NOT *poder*.",
+        ],
+        explanation:
+          "**podr- · querr- · sabr- · habr-** drops the *-e-* from *poder, querer, saber,* and *haber*. Frequent traps are dropping an *r* in *quer-* instead of double **querr-**, or confusing *habr-* (*haber*) with *har-* (*hacer*).",
+      },
+      {
+        id: "four-tenses-grammar-m5-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Apply Add-D irregular future stems pondr- and saldr- for tú",
+        question: "Complete in the Simple Future (*tú*): «El lunes ___ (*poner*) la maleta en el coche y ___ (*salir*) a las seis.»",
+        options: [
+          "ponerás / salirás",
+          "pondras / saldras",
+          "pondrás / saldrás",
+          "pusiste / saliste",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Both *poner* and *salir* belong to the Add-D future stem group (**pondr-** and **saldr-**).",
+          "Attach the accented *tú* Simple Future ending **-ás**.",
+        ],
+        explanation:
+          "**pondrás / saldrás** pairs Add-D stems **pondr-** and **saldr-** with accented **-ás**. Treating them as regular (*ponerás / salirás*) or dropping the required accent (*pondras / saldras*) are the two biggest traps.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Apply Short-2 irregular future stems har- and dir- for ellos",
+        question: "Complete in the Simple Future (*ellos*): «Los médicos ___ (*hacer*) unas pruebas y te ___ (*decir*) el tratamiento.»",
+        options: [
+          "harán / dirán",
+          "hacerán / decirán",
+          "haran / diran",
+          "hicieron / dijeron",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*hacer* and *decir* are the Short-2 irregular future stems (**har-** and **dir-**).",
+          "Attach the accented *ellos* Simple Future ending **-án**.",
+        ],
+        explanation:
+          "**harán / dirán** combines Short-2 stems **har-** and **dir-** with accented **-án**. Writing *hacerán / decirán* ignores the irregular stems, *haran / diran* omit mandatory accents, and *hicieron / dijeron* shift into the preterite.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Pair Add-D future stems vendr- & tendr- with unaccented -emos",
+        question: "Complete in the Simple Future (*nosotros*): «El próximo mes ___ (*venir*) en tren y ___ (*tener*) más tiempo para visitar museos.»",
+        options: [
+          "vendrémos / tendrémos",
+          "vendremos / tendremos",
+          "veniremos / teneremos",
+          "vinimos / tuvimos",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Use Add-D stems **vendr-** (*venir*) and **tendr-** (*tener*).",
+          "Remember the 5-out-of-6 accent rule: Simple Future *nosotros* (**-emos**) NEVER takes an accent!",
+        ],
+        explanation:
+          "**vendremos / tendremos** combines Add-D stems **vendr-** and **tendr-** with unaccented **-emos**. Adding accents (*vendrémos / tendrémos*) or forgetting the Add-D stem change (*veniremos / teneremos*) are both high-frequency exam errors.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Combine Drop-E future stems with accented vosotros ending -éis",
+        question: "Complete in the Simple Future (*vosotros*): «Con mucha práctica, ___ (*poder*) hablar mejor y ___ (*saber*) más vocabulario.»",
+        options: [
+          "podreis / sabreis",
+          "poderéis / saberéis",
+          "podéis / sabéis",
+          "podréis / sabréis",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Drop the *-e-* from *poder* (**podr-**) and *saber* (**sabr-**).",
+          "Attach the accented *vosotros* Simple Future ending **-éis**.",
+        ],
+        explanation:
+          "**podréis / sabréis** pairs Drop-E stems **podr-** and **sabr-** with accented **-éis**. Traps include omitting the accent (*podreis / sabreis*), forgetting the irregular stems (*poderéis / saberéis*), or leaving both verbs in the present (*podéis / sabéis*).",
+      },
+      {
+        id: "four-tenses-grammar-m5-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Remember ser and ir are 100% regular in Simple Future",
+        question: "Complete in the Simple Future (*nosotros*): «En el futuro ___ (*ser*) más sanos y ___ (*ir*) al gimnasio tres veces por semana.»",
+        options: [
+          "seremos / iremos",
+          "serémos / irémos",
+          "somos / vamos",
+          "fuimos / fuimos",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*ser* and *ir* are completely REGULAR in the Simple Future: full infinitive + **-emos**.",
+          "Remember *-emos* is the ONE Simple Future ending with zero written accent.",
+        ],
+        explanation:
+          "**seremos / iremos** attaches unaccented **-emos** directly onto full infinitives *ser* and *ir*. Students often add illegal accents (*serémos / irémos*) or fall back on present (*somos / vamos*) or preterite (*fuimos*).",
+      },
+      {
+        id: "four-tenses-grammar-m5-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Keep impersonal habrá singular even before plural nouns",
+        question: "How do you translate \"Next summer there will be lots of tourists on the coast\" into accurate Spanish?",
+        options: [
+          "El próximo verano haberá muchos turistas en la costa.",
+          "El próximo verano habrán muchos turistas en la costa.",
+          "El próximo verano habrá muchos turistas en la costa.",
+          "El próximo verano hay muchos turistas en la costa.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Just like *hay* ('there is/there are'), impersonal **habrá** ('there will be') stays 3rd-person singular even with plural nouns!",
+          "*haber* uses the Drop-E irregular stem **habr-**.",
+        ],
+        explanation:
+          "**El próximo verano habrá muchos turistas en la costa.** uses impersonal **habrá** (*habr-* + *-á*), which never becomes plural (*habrán*) in standard Spanish. Writing *haberá* misses the Drop-E stem, and *hay* is present tense.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Distinguish communicative functions of Simple vs Immediate Future",
+        question: "According to Spanish usage, when do speakers prefer the **Simple Future** (*lloverá, estudiaré, tendré*) over the **Immediate Future** (*voy a…*)?",
+        options: [
+          "Only when the subject of the sentence is nosotros or vosotros.",
+          "Whenever a sentence includes an irregular verb like tener or hacer.",
+          "Whenever an action happened yesterday and has finished completely.",
+          "For long-term ambitions, resolutions, promises, and weather forecasts.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Contrast *esta tarde voy a ver una peli* (definite near plan) with *lloverá mañana* and *el año que viene tendré más energía*.",
+          "Think about what time horizon and functions belong to *will…* in Spanish.",
+        ],
+        explanation:
+          "**For long-term ambitions, resolutions, promises, and weather forecasts.** accurately captures Simple Future usage, whereas the Immediate Future expresses definite near-term plans. Claiming it depends on person or irregular verbs is a misconception — *voy a tener* and *voy a hacer* are completely natural!",
+      },
+      {
+        id: "four-tenses-grammar-m5-q14",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Apply Spanish stress rules to explain unaccented -emos",
+        question: "Why does **tendremos** carry **no written accent**, whereas **tendré**, **tendrás**, and **tendrán** all require one?",
+        options: [
+          "Words ending in -s naturally stress the second-to-last syllable (ten-DRE-mos).",
+          "Irregular Spanish future stems drop all written accents in plural forms.",
+          "The ending -emos is identical to the present tense so accents are banned.",
+          "Words with three syllables never take a written accent in Spanish.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Say *ten-DRE-mos* aloud versus *ten-DRÉ*, *ten-DRÁS*, and *ten-DRÁN*.",
+          "In Spanish, words ending in a vowel, *-n*, or *-s* naturally carry stress on the second-to-last syllable.",
+        ],
+        explanation:
+          "**Words ending in -s naturally stress the second-to-last syllable (ten-DRE-mos).** Because stress already falls naturally on *-DRE-*, no tilde is needed — whereas *tendré, tendrás,* and *tendrán* stress the final syllable and must be marked. Plural *tendrán* and *tendréis* still take accents, disproving the plural-ban myth.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Separate double-r querr- from pondr- and podr-",
+        question: "Which sentence spells **both** irregular Simple Future verbs with 100% accuracy?",
+        options: [
+          "Algún día queré visitar Toledo y pondré las fotos en mi blog.",
+          "Algún día querré visitar Toledo y podré las fotos en mi blog.",
+          "Algún día querré visitar Toledo y pondré las fotos en mi blog.",
+          "Algún día querré visitar Toledo y poneré las fotos en mi blog.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check double *-rr-* in *querer* (**querré**) and the *-n-* inside *poner* (**pondré** = I will put).",
+          "Watch out for the look-alike trap: *podré* means *I will be able to* (*poder*), NOT *I will put* (*poner*)!",
+        ],
+        explanation:
+          "**Algún día querré visitar Toledo y pondré las fotos en mi blog.** nails double-r **querré** (*querer*) and Add-D **pondré** (*poner*). A classic trap is confusing *pondré* (*poner*) with *podré* (*poder*) or dropping one *r* in *queré*.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Distinguish regular daré (dar) from irregular diré (decir)",
+        question: "Complete in the Simple Future (*yo*): «Mañana le ___ (*dar*) el regalo a Sofía y le ___ (*decir*) feliz cumpleaños.»",
+        options: [
+          "diré / daré",
+          "daré / diré",
+          "daré / deciré",
+          "di / dije",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*dar* is 100% REGULAR in the Simple Future (full infinitive *dar* + *-é*), while *decir* uses Short-2 stem **dir-**.",
+          "Check the exact order: *give* first, *say* second!",
+        ],
+        explanation:
+          "**daré / diré** pairs regular Simple Future **daré** (*I will give*) with Short-2 irregular **diré** (*I will say*). Students frequently mix up *daré* and *diré* because they differ by only one vowel, or regularise *decir* as *deciré*.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Conjugate reflexive vestirse in Simple Future without present stem change",
+        question: "Complete in the **Simple Future** (*él* of *vestirse*): «Para la boda, mi hermano ___ con un traje elegante.»",
+        options: [
+          "se vestirá",
+          "se vistirá",
+          "vestiráse",
+          "se va vestir",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Place the reflexive pronoun **se** directly BEFORE the conjugated Simple Future verb.",
+          "Does the present-tense *e→i* boot change ever carry over into the Simple Future? No!",
+        ],
+        explanation:
+          "**se vestirá** puts **se** before the Simple Future verb and keeps the full infinitive **vestir** + **-á** with zero stem change. Importing the present boot vowel (*se vistirá*) or attaching *se* onto a conjugated verb (*vestiráse*) are common errors.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Apply the R-Test to verify Preterite vs Simple Future order",
+        question: "Which pair of *yo* verb forms puts **Preterite first** and **Simple Future second**?",
+        options: [
+          "estudiaré / estudié",
+          "bebo / beberé",
+          "estudié / estudiaré",
+          "estudió / estudiará",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Remember the R-Test: no *-r-* right before *-é* = Preterite; full infinitive with *-r-* before *-é* = Simple Future.",
+          "Verify that BOTH forms are *yo* (not *él/ella*!) and that Preterite comes FIRST.",
+        ],
+        explanation:
+          "**estudié / estudiaré** puts *yo* Preterite (**estudié**, no *-r-* before *-é*) first and *yo* Simple Future (**estudiaré**, full infinitive + *-é*) second. Distractors flip the order (*estudiaré / estudié*), use present (*bebo*), or shift to *él/ella* (*estudió / estudiará*).",
+      },
+      {
+        id: "four-tenses-grammar-m5-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Audit Simple Future sentences for missing accents on -éis",
+        question: "Proofread these four Simple Future predictions written by a Spanish class. Which sentence contains a verb or accent mistake?",
+        options: [
+          "El año que viene iremos a Sevilla y veremos la Giralda.",
+          "Pronto tu hermana y tú tendreis una fiesta en el jardín.",
+          "En el futuro comeremos más verdura y haremos natación.",
+          "Mañana habrá tormenta por la tarde y no saldré de casa.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Apply the 5-out-of-6 accent rule to EVERY Simple Future verb in all four sentences.",
+          "Look closely at the *vosotros* verb for *tu hermana y tú* — does *-éis* need an accent?",
+        ],
+        explanation:
+          "**Pronto tu hermana y tú tendreis una fiesta en el jardín.** is flawed because *vosotros* Simple Future (**-éis**) requires a written accent — it must be **tendréis**. Only *-emos* (*iremos, veremos, comeremos, haremos*) gets a free pass without an accent.",
+      },
+      {
+        id: "four-tenses-grammar-m5-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "immediate-vs-simple-future",
+        strategy: "Separate Immediate Future plans from Simple Future resolutions in a text",
+        question:
+          "Read Marta's message to her friend:\n\n*«Esta tarde voy a comprar fruta fresca en el mercado y voy a preparar una cena ligera. Sin embargo, el próximo trimestre haré judo los jueves, dormiré ocho horas cada noche y tendré mucha más energía.»*\n\nWhich activities are expressed in the **Simple Future** rather than the Immediate Future?",
+        options: [
+          "Buying fresh fruit at the market and cooking a light dinner",
+          "Buying fresh fruit at the market and sleeping eight hours a night",
+          "Cooking a light dinner and doing judo on Thursdays",
+          "Doing judo on Thursdays, sleeping eight hours, and having more energy",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Immediate Future uses *voy a + infinitive* (*voy a comprar, voy a preparar*).",
+          "Simple Future uses one-word verbs ending in *-é* (*haré, dormiré, tendré*) anchored by *el próximo trimestre*.",
+        ],
+        explanation:
+          "**Doing judo on Thursdays, sleeping eight hours, and having more energy** matches the three Simple Future verbs **haré**, **dormiré**, and **tendré**. Buying fruit (*voy a comprar*) and preparing dinner (*voy a preparar*) are immediate plans for this afternoon.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER M6 — Full Four-Tense Exam Mastery
+  // =========================================================================
+  {
+    id: "four-tenses-grammar-m6",
+    title: "MCQ Paper 6 — Full Four-Tense Exam Mastery",
+    questions: [
+      {
+        id: "four-tenses-grammar-m6-q01",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "mixing-four-tenses",
+        strategy: "Transform ver (yo) cleanly across all four time markers",
+        question: "Which sequence of *yo* forms of **ver** matches: *todos los días · anoche · esta tarde · en el futuro*?",
+        options: [
+          "veo · ví · voy a ver · veré",
+          "vo · vi · voy a ver · veré",
+          "veo · vi · voy ver · veré",
+          "veo · vi · voy a ver · veré",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check four checkpoints: irregular *yo* present **veo**, zero-accent monosyllable **vi**, mandatory **a** in *voy a ver*, and regular **veré**.",
+          "Eliminate any choice with an illegal accent on *vi* or a missing *a*.",
+        ],
+        explanation:
+          "**veo · vi · voy a ver · veré** nails every form: irregular present **veo**, zero-accent preterite **vi**, **voy a ver** with *a*, and regular Simple Future **veré**. Writing *ví*, *vo*, or *voy ver* are classic Year 9 slips.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q02",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "mixing-four-tenses",
+        strategy: "Keep u→ue in Present and -gar → -gué in Preterite separate for jugar",
+        question: "Choose the spotless 4-tense sequence for **jugar** (*yo*): **Present → Preterite → Immediate Future → Simple Future**.",
+        options: [
+          "juego → jugé → voy a jugar → jugaré",
+          "juego → jugué → voy a jugar → jugaré",
+          "juego → juegué → voy a jugar → jugaré",
+          "jugo → jugué → voy a jugar → jugaré",
+        ],
+        answerIndex: 1,
+        hints: [
+          "In Present, *jugar* shifts *u→ue* (**juego**); in Preterite, it drops *ue* and applies *-gar → -gué* (**jugué**).",
+          "Both future tenses use the full infinitive *jugar* with no stem change.",
+        ],
+        explanation:
+          "**juego → jugué → voy a jugar → jugaré** keeps the *u→ue* boot strictly in Present (**juego**) and applies *-gar → -gué* in Preterite (**jugué**). Merging both rules into *juegué* or forgetting *u* in *jugé* are top exam traps.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "mixing-four-tenses",
+        strategy: "Maintain consistent Preterite verbs inside one past clause",
+        question: "Complete cleanly without drifting out of the past time frame: «El sábado pasado fui al restaurante con mis tíos, ___ (*pedir*) gazpacho y ___ (*pagar*) la cuenta.»",
+        options: [
+          "pido / pago",
+          "pedí / pagé",
+          "pedí / pagué",
+          "pidí / pagué",
+        ],
+        answerIndex: 2,
+        hints: [
+          "All three actions happened *El sábado pasado*, so keep every verb in the *yo* Preterite!",
+          "Remember *pedir* stays **pedí** in *yo* preterite (no *i* shift!) and *pagar* applies *-gar → -gué*.",
+        ],
+        explanation:
+          "**pedí / pagué** stays anchored in the *yo* preterite: regular **pedí** (sandal shift only hits *él/ellos*) and *-gar → -gué* **pagué**. Common errors are drifting back to present (*pido / pago*), writing *pidí*, or forgetting *u* in *pagé*.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "mixing-four-tenses",
+        strategy: "Contrast hace + time (ago) with desde hace + time (for)",
+        question: "Complete accurately: «___ (*two weeks ago*) me torcí el tobillo, pero practico natación ___ (*for three years*).»",
+        options: [
+          "Hace dos semanas / desde hace tres años",
+          "Desde hace dos semanas / hace tres años",
+          "Hace dos semanas / hace tres años",
+          "En dos semanas / desde hace tres años",
+        ],
+        answerIndex: 0,
+        hints: [
+          "**Hace + time + Preterite** translates *'[time] ago'* (*me torcí* = I sprained).",
+          "**Present tense + desde hace + time** translates *'have been doing for [time]'* (*practico*).",
+        ],
+        explanation:
+          "**Hace dos semanas / desde hace tres años** pairs *hace + time* with completed past *me torcí* (*ago*) and *desde hace + time* with ongoing present *practico* (*for three years*). Swapping them confuses a one-off past event with an ongoing habit.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "mixing-four-tenses",
+        strategy: "Select a cause-and-effect connective to pivot from Preterite to Near Future",
+        question: "Which connective best links a past problem to a near-future solution in: *«Ayer dormí solo cinco horas; ___, esta noche voy a acostarme a las nueve.»*",
+        options: [
+          "normalmente",
+          "por eso",
+          "anteayer",
+          "desde hace",
+        ],
+        answerIndex: 1,
+        hints: [
+          "The second clause (*tonight I am going to go to bed at nine*) is the direct **result** of sleeping only five hours yesterday.",
+          "Look for the Spanish connective meaning *'therefore / that is why'*.",
+        ],
+        explanation:
+          "**por eso** (*therefore / that is why*) creates a logical bridge from a past cause (*ayer dormí solo cinco horas*) to a future action (*esta noche voy a acostarme*). *normalmente*, *anteayer*, and *desde hace* are time expressions that clash with *esta noche*.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "mixing-four-tenses",
+        strategy: "Read a multi-tense hotel review to distinguish past, present & future",
+        question:
+          "Read Lucas's hotel review:\n\n*«El hotel está muy cerca de la playa y el personal es amable. Sin embargo, anoche hubo mucho ruido en el pasillo y no pude dormir bien. Hoy voy a hablar con la recepción y el próximo verano elegiré un hotel más tranquilo.»*\n\nWhich action has **NOT** happened yet?",
+        options: [
+          "There was a lot of noise in the corridor",
+          "Lucas could not sleep well last night",
+          "The hotel is located close to the beach",
+          "Speaking to reception and choosing a quieter hotel",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Scan the final sentence for both future structures: Immediate Future (*voy a hablar*) and Simple Future (*elegiré*).",
+          "Check which events use Preterite (*hubo, pude*) or Present (*está, es*).",
+        ],
+        explanation:
+          "**Speaking to reception and choosing a quieter hotel** matches Immediate Future **voy a hablar** and Simple Future **elegiré** — both lie in the future. Noise (*hubo*) and poor sleep (*no pude*) already happened *anoche*, and the location (*está*) is a current fact.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "mixing-four-tenses",
+        strategy: "Compare -ER vs -AR nosotros forms across Present and Preterite",
+        question: "Look at *«Compramos recuerdos»* vs *«Comemos / Comimos tapas»*. Why is **comemos / comimos** NEVER ambiguous between Present and Preterite, unlike **compramos**?",
+        options: [
+          "Regular -er verbs use -emos in Present and -imos in Preterite.",
+          "Regular -er verbs always carry a written accent in the Preterite.",
+          "Regular -ar verbs never use a nosotros form in the Preterite.",
+          "Regular -er verbs switch to irregular stems in the Preterite.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare the exact *nosotros* endings of *comer* in the Present table (*-emos*) and Preterite table (*-imos*).",
+          "Notice that *-ar* (*-amos / -amos*) and *-ir* (*-imos / -imos*) stay identical, whereas *-er* changes vowel!",
+        ],
+        explanation:
+          "**Regular -er verbs use -emos in Present and -imos in Preterite.** That vowel switch (*comemos* vs *comimos*) distinguishes the tenses immediately without relying solely on time markers. Claiming *-er* verbs take an accent on *nosotros* is false (*comimos* has zero accent).",
+      },
+      {
+        id: "four-tenses-grammar-m6-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "mixing-four-tenses",
+        strategy: "Transform ir (ellos) cleanly across all four tenses",
+        question: "Which sequence gives **ir** (*ellos*) in exact order: **Present → Preterite → Immediate Future → Simple Future**?",
+        options: [
+          "van → fueron → van ir → irán",
+          "van → fuimos → van a ir → irán",
+          "van → fueron → van a ir → irán",
+          "van → fueron → van a ir → iran",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Verify all four *ellos* forms: Present **van**, Preterite **fueron**, Immediate Future **van a ir**, Simple Future **irán**.",
+          "Check both the mandatory preposition *a* and the accent on *-án*!",
+        ],
+        explanation:
+          "**van → fueron → van a ir → irán** accurately conjugates *ir* for *ellos* across all four tenses. Traps include dropping *a* (*van ir*), switching person to *nosotros* (*fuimos*), or omitting the accent on *iran*.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "mixing-four-tenses",
+        strategy: "Translate a three-tense shopping sentence with exact accents & reflexives",
+        question: "Which Spanish sentence accurately translates \"Normally I wear (*llevar*) trainers, yesterday I bought (*comprar*) boots, and tomorrow I am going to try on (*probarse*) a coat\"?",
+        options: [
+          "Normalmente llevo zapatillas, ayer compré botas y mañana voy a probarme un abrigo.",
+          "Normalmente llevé zapatillas, ayer compro botas y mañana voy a probarme un abrigo.",
+          "Normalmente llevo zapatillas, ayer compró botas y mañana voy probarme un abrigo.",
+          "Normalmente llevo zapatillas, ayer compraré botas y mañana voy a probarme un abrigo.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check each *yo* verb against its time clue: *normalmente* (**llevo**), *ayer* (**compré**), *mañana* (**voy a probarme**).",
+          "Watch out for *compró* (*he/she bought*) and *compraré* (*I will buy*) as classic traps!",
+        ],
+        explanation:
+          "**Normalmente llevo zapatillas, ayer compré botas y mañana voy a probarme un abrigo.** aligns Present **llevo**, Preterite *yo* **compré**, and reflexive Immediate Future **voy a probarme**. Distractors swap Present/Preterite, shift to 3rd-person *compró* + drop *a*, or use Simple Future *compraré* after *ayer*.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "mixing-four-tenses",
+        strategy: "Decode person and tense shifts across three clauses",
+        question: "Translate accurately into English: *«Todos los sábados cocino pasta, ayer mi abuela cocinó paella y mañana cenaremos en la terraza.»*",
+        options: [
+          "Every Saturday my grandmother cooks pasta, yesterday I cooked paella, and tomorrow we will dine on the terrace.",
+          "Every Saturday I cooked pasta, yesterday my grandmother cooks paella, and tomorrow we dined on the terrace.",
+          "Every Saturday I cook pasta, yesterday my grandmother will cook paella, and tomorrow we are dining on the terrace.",
+          "Every Saturday I cook pasta, yesterday my grandmother cooked paella, and tomorrow we will have dinner on the terrace.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Separate **cocino** (*I cook*, Present) from **cocinó** (*she cooked*, Preterite) — notice the accent on *ó*!",
+          "Check **cenaremos** (*cenar* + *-emos*): Simple Future *nosotros* ('we will have dinner').",
+        ],
+        explanation:
+          "**Every Saturday I cook pasta, yesterday my grandmother cooked paella, and tomorrow we will have dinner on the terrace.** tracks all three verbs and subjects accurately: *cocino* (Present *yo*), *cocinó* (Preterite *ella*), and *cenaremos* (Simple Future *nosotros*).",
+      },
+      {
+        id: "four-tenses-grammar-m6-q11",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Transform poner (yo) accurately across all four Year 9 tenses",
+        question: "A student conjugates **poner** (*yo*) across four time frames (*normalmente · ayer · esta tarde · en el futuro*). Which line is completely accurate?",
+        options: [
+          "pono → puse → voy a poner → pondré",
+          "pongo → puse → voy a poner → pondré",
+          "pongo → pusé → voy a poner → pondré",
+          "pongo → puse → voy a poner → poneré",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*poner* is irregular in THREE of the four tenses: *yo-go* (**pongo**), zero-accent strong preterite (**puse**), and Add-D future (**pondré**).",
+          "Only Immediate Future (**voy a poner**) uses the regular infinitive!",
+        ],
+        explanation:
+          "**pongo → puse → voy a poner → pondré** avoids every single *poner* trap: regularised present *pono*, illegal accent *pusé*, and regularised future *poneré*.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q12",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Transform querer (él/ella) across boot, strong preterite, and Drop-E future",
+        question: "Choose the accurate four-tense row for **querer** in the **él/ella** form (*now → yesterday → tonight → next year*):",
+        options: [
+          "quere → quiso → va a querer → querrá",
+          "quiere → quisió → va a querer → querrá",
+          "quiere → quiso → va a querer → querrá",
+          "quiere → quiso → va a querer → quererá",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check *e→ie* boot in Present (**quiere**), zero-accent strong preterite (**quiso**), and double-r Drop-E future (**querrá**).",
+          "Eliminate any option with regularised *quisió*, missing *ie* (*quere*), or *quererá*.",
+        ],
+        explanation:
+          "**quiere → quiso → va a querer → querrá** nails all four forms of *querer* for *él/ella*. Common slips include writing *quere* (missing boot change), *quisió* (adding regular *-ió* to a strong stem), or *quererá* (missing Drop-E double-r stem **querr-**).",
+      },
+      {
+        id: "four-tenses-grammar-m6-q13",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Identify exact tenses inside an authentic illness-and-recovery message",
+        question:
+          "Read Sofía's message to her Spanish teacher:\n\n*«Normalmente nunca falto a clase y hago deporte todos los días. Sin embargo, anteayer tuve fiebre, fui al médico y me recetó jarabe. Hoy estoy mucho mejor, así que mañana voy a volver al instituto y la semana que viene podré jugar el partido.»*\n\nWhich tense is used for **tuve fiebre**, **voy a volver**, and **podré jugar** in exact order?",
+        options: [
+          "Present → Immediate Future → Simple Future",
+          "Preterite → Immediate Future → Simple Future",
+          "Preterite → Simple Future → Immediate Future",
+          "Simple Future → Preterite → Immediate Future",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Match each verb to its time signpost: *anteayer* (**tuve**), *mañana* (**voy a volver**), *la semana que viene* (**podré**).",
+          "Keep the exact order of the three phrases listed in the question.",
+        ],
+        explanation:
+          "**Preterite → Immediate Future → Simple Future** matches strong irregular preterite **tuve** (*anteayer*), **voy a volver** (*ir + a + inf.*), and Drop-E Simple Future **podré** (*la semana que viene*). Confusing the two futures swaps their order.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q14",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Proofread boot verb dormir across Present, Preterite, and Immediate Future",
+        question: "Clara wants to describe her sleep routine using *dormir* across Present, Preterite, and Immediate Future. Which sentence has **no** grammar, stem, or preposition mistakes?",
+        options: [
+          "Todos los días duermo ocho horas, pero anoche dormí mal y mañana voy dormir más.",
+          "Todos los días duermo ocho horas, pero anoche durmí mal y mañana voy a dormir más.",
+          "Todos los días duermo ocho horas, pero anoche dormí mal y mañana voy a dormir más.",
+          "Todos los días dormo ocho horas, pero anoche dormí mal y mañana voy a dormir más.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check three checkpoints for *yo*: Present *o→ue* boot (**duermo**), Preterite *yo* stays regular (**dormí**, NOT *durmí*!), and mandatory **a** in *voy a dormir*.",
+          "Remember the *-ir* preterite sandal change (*o→u*) applies ONLY in *él/ella* and *ellos*, never in *yo*!",
+        ],
+        explanation:
+          "**Todos los días duermo ocho horas, pero anoche dormí mal y mañana voy a dormir más.** passes all three tests: Present boot **duermo**, regular *yo* preterite **dormí**, and **voy a dormir** with *a*. Distractors drop *a*, over-apply sandal *durmí* to *yo*, or forget *o→ue* in *dormo*.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Decode four near-identical verb forms using accents and the R-Test",
+        question: "Match the four forms **hablo · habló · hablé · hablaré** to their exact English meanings in order:",
+        options: [
+          "I speak · he/she spoke · I spoke · I will speak",
+          "I spoke · he/she spoke · I speak · I will speak",
+          "I speak · I spoke · he/she spoke · I will speak",
+          "he/she speaks · I spoke · I speak · he/she will speak",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check the ending of each word: unaccented *-o* = Present *yo*; accented *-ó* = Preterite *él/ella*; *-é* without *r* = Preterite *yo*; *-aré* with *r* = Simple Future *yo*.",
+          "Pay special attention to the middle pair: **habló** comes BEFORE **hablé**!",
+        ],
+        explanation:
+          "**I speak · he/she spoke · I spoke · I will speak** decodes all four forms precisely. The biggest student trap is reversing **habló** (*he/she spoke*) and **hablé** (*I spoke*), since learners often assume *-ó* is *I* by analogy with present *hablo*.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Transform venir (nosotros) across all four tenses without boot or accent errors",
+        question: "Pick the accurate four-tense timeline for **venir** in the **nosotros** form (Present · Preterite · Near Future · Simple Future):",
+        options: [
+          "vienimos → vinimos → vamos a venir → vendremos",
+          "venimos → venimos → vamos a venir → vendremos",
+          "venimos → vinimos → vamos a venir → vendrémos",
+          "venimos → vinimos → vamos a venir → vendremos",
+        ],
+        answerIndex: 3,
+        hints: [
+          "In Present *nosotros*, *venir* sits outside the boot (**venimos**); in Preterite, it uses strong stem **vin-** (**vinimos**).",
+          "In Simple Future *nosotros*, use Add-D stem **vendr-** + unaccented **-emos**.",
+        ],
+        explanation:
+          "**venimos → vinimos → vamos a venir → vendremos** clears all three traps: stem-changing *nosotros* (*vienimos*), assuming *-ir* irregular *venir* stays *venimos* in Preterite, and putting an illegal accent on Simple Future *vendrémos*.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Hunt for a single irregular preterite spelling error in an exam draft",
+        question: "Read the four sentences of Pablo's draft essay. Which sentence contains a verb mistake?",
+        options: [
+          "Normalmente almuerzo en la cantina con mis amigos y bebemos agua.",
+          "Esta tarde vamos a organizar una fiesta sorpresa para nuestra prima.",
+          "El domingo pasado mi abuelo hico una tortilla enorme para toda la familia.",
+          "El año que viene aprenderemos a cocinar platos típicos y haremos paella.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Audit every verb for boot stems, preterite spelling changes, *ir + a + inf.*, and Simple Future accents.",
+          "Inspect the 3rd-person singular preterite of *hacer* in the past-tense sentence!",
+        ],
+        explanation:
+          "**El domingo pasado mi abuelo hico una tortilla enorme para toda la familia.** contains the error: *hacer* in *él/ella* preterite must change *c → z* before *o* → **hizo** (zero accents). All other three sentences are 100% accurate.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Extract an exact past detail from a four-tense fashion blog",
+        question:
+          "Read Inés's fashion blog:\n\n*«Siempre prefiero llevar ropa cómoda y vaqueros oscuros. El mes pasado busqué una chaqueta de cuero en las rebajas, pero al final compré un jersey verde muy barato. Este sábado voy a ir al centro comercial con Paula y algún día diseñaré mi propia colección.»*\n\nWhat did Inés actually buy during the sales?",
+        options: [
+          "An inexpensive green jumper",
+          "A black leather jacket",
+          "Comfortable dark blue jeans",
+          "Her own fashion collection",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Distinguish what she **looked for** (*busqué*) from what she actually **bought** (*compré*) after the pivot *pero al final*.",
+          "Check the tense of *prefiero* (habit) and *diseñaré* (future ambition).",
+        ],
+        explanation:
+          "**An inexpensive green jumper** matches *al final compré un jersey verde muy barato*. The classic exam distractor is the leather jacket, which she only looked for (*busqué*) without buying.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Verify tú conjugations of tener across all four tenses",
+        question: "Which option gives ALL FOUR **tú** forms of **tener** (Present · Preterite · Immediate Future · Simple Future) with zero errors?",
+        options: [
+          "tienes · tuvistes · vas a tener · tendrás",
+          "tienes · tuviste · vas tener · tendrás",
+          "tenes · tuviste · vas a tener · tenerás",
+          "tienes · tuviste · vas a tener · tendrás",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check four checkpoints: *e→ie* boot (**tienes**), *tú* preterite with NO trailing *-s* (**tuviste**), mandatory **a** (*vas a tener*), and Add-D future (**tendrás**).",
+          "Eliminate *tuvistes*, *vas tener*, and *tenerás*!",
+        ],
+        explanation:
+          "**tienes · tuviste · vas a tener · tendrás** is spotless across all four tenses. Students often add an illegal *-s* to *tuvistes*, omit *a* in *vas tener*, or regularise *tener* into *tenes* or *tenerás*.",
+      },
+      {
+        id: "four-tenses-grammar-m6-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "mixing-four-tenses",
+        strategy: "Run a full four-checkpoint audit on a two-person Year 9 exam paragraph",
+        question: "Four students drafted a 4-tense sports paragraph combining *poder*, *ir*, *sacar*, *correr*, and *tener*. Select the **only** draft with zero errors:",
+        options: [
+          "Normalmente podemos nadar los domingos. Ayer fuí a la piscina y saqué fotos. Mañana vamos a correr y el año que viene tendrémos mejor forma física.",
+          "Normalmente podemos nadar los domingos. Ayer fui a la piscina y saqué fotos. Mañana vamos a correr y el año que viene tendremos mejor forma física.",
+          "Normalmente puedemos nadar los domingos. Ayer fui a la piscina y sacé fotos. Mañana vamos a correr y el año que viene tendremos mejor forma física.",
+          "Normalmente podemos nadar los domingos. Ayer fui a la piscina y saqué fotos. Mañana vamos correr y el año que viene teneremos mejor forma física.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Run the 5-point Year 9 audit on every paragraph: (1) *podemos* outside the boot, (2) zero accent on *fui*, (3) *-car → -qué* in *saqué*, (4) *a* in *vamos a correr*, (5) irregular unaccented *tendremos*.",
+          "Eliminate any paragraph containing *puedemos*, *fuí*, *sacé*, *vamos correr*, *tendrémos*, or *teneremos*!",
+        ],
+        explanation:
+          "**Normalmente podemos nadar los domingos. Ayer fui a la piscina y saqué fotos. Mañana vamos a correr y el año que viene tendremos mejor forma física.** passes every single Year 9 accuracy test. Each distractor packs high-frequency exam slips (*fuí / tendrémos*, *puedemos / sacé*, or *vamos correr / teneremos*).",
       },
     ],
   },

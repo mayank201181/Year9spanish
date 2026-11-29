@@ -305,6 +305,106 @@ export const mcqPapers: Paper[] = [
         explanation:
           "**Costó** (*cost*, Preterite), **veinticinco** (25) and **una ganga** (*a bargain*) give *'The dress cost twenty-five euros — it was a bargain!'*",
       },
+      {
+        id: "clothes-uniform-shopping-m1-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "clothes-colours-agreement",
+        question: "You are packing for a freezing ski trip. Which Spanish phrase means **'a woollen hat / beanie'** (rather than a baseball cap)?",
+        options: [
+          "una gorra de algodón",
+          "una corbata de lana",
+          "un cinturón de lana",
+          "un gorro de lana",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Distinguish feminine *la gorra* (peaked cap) from masculine *el gorro* (beanie / woollen hat).",
+          "Material phrase *de lana* means *woollen / made of wool*.",
+        ],
+        explanation:
+          "**Un gorro de lana** means *a woollen hat / beanie*. A common student trap is picking *una gorra*, which is a baseball or peaked cap rather than a winter beanie.",
+      },
+      {
+        id: "clothes-uniform-shopping-m1-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "clothes-colours-agreement",
+        question: "Which phrase accurately translates **'a plain purple sweatshirt'** (*la sudadera*)?",
+        options: [
+          "una sudadera morada lisa",
+          "una sudadera morado liso",
+          "una sudadera de lisa morada",
+          "una morada sudadera lisa",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Unlike *de rayas* or *de cuadros*, **liso/a** (*plain*) is a 4-form adjective and MUST agree with *la sudadera*.",
+          "Place BOTH colour and style adjectives AFTER the garment noun.",
+        ],
+        explanation:
+          "**Una sudadera morada lisa** agrees both 4-form adjectives (*morada*, *lisa*) with feminine singular *la sudadera*. A common trap is adding *de* (*de lisa*) or leaving *morado liso* masculine by treating *liso* like an invariable pattern.",
+      },
+      {
+        id: "clothes-uniform-shopping-m1-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "How do you say **'For PE we wear a tracksuit and trainers'** in Spain-standard Spanish?",
+        options: [
+          "Para educación física llevamos un chandal y zapatos.",
+          "Para educación física llevo una chándal y zapatillas.",
+          "Para educación física llevamos un chándal y zapatillas de deporte.",
+          "Para educación física llevar un chándal y zapatillas de deporte.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check the *nosotros* verb ending (*we wear* = *llevamos*) and the written accent on *chándal*.",
+          "*El chándal* is masculine singular, and trainers in Spain are *zapatillas de deporte*.",
+        ],
+        explanation:
+          "**Para educación física llevamos un chándal y zapatillas de deporte** conjugates *llevar* for *nosotros* (**llevamos**), keeps masculine **un chándal** with its accent on **á**, and uses Spain-standard **zapatillas de deporte**. Common traps are dropping the accent (*chandal*), using *zapatos* (*shoes*), or leaving *llevar* unconjugated.",
+      },
+      {
+        id: "clothes-uniform-shopping-m1-q19",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "shopping-demonstratives",
+        question: "As you enter a clothes shop in Madrid, the assistant smiles and asks **'Buenos días, ¿en qué puedo ayudarle?'** What are they saying?",
+        options: [
+          "Good morning, where are the changing rooms?",
+          "Good morning, would you like to pay by card?",
+          "Good morning, do you have the original receipt?",
+          "Good morning, how can I help you?",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look at the verb *ayudar* (*to help*) with polite *usted* pronoun *-le*.",
+          "*¿En qué puedo…?* literally asks *'In what can I…?'*.",
+        ],
+        explanation:
+          "**Buenos días, ¿en qué puedo ayudarle?** is the standard polite shop greeting meaning *'Good morning, how can I help you?'*. Students sometimes confuse *ayudarle* (*help you*) with checkout questions about receipts (*el recibo*) or paying by card (*pagar con tarjeta*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m1-q20",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "outfits-across-tenses",
+        question: "Complete the habitual Present sentence: **'Cuando hace calor ___ unos pantalones cortos.'** (*I put on…*)",
+        options: [
+          "me pono",
+          "me pongo",
+          "me puse",
+          "me pondré",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*Cuando hace calor* signals a regular habit in the Present tense.",
+          "*Ponerse* is a *yo-go* verb in the *yo* Present form!",
+        ],
+        explanation:
+          "**Me pongo** is the *yo-go* Present form of *ponerse* matching the habit marker *cuando hace calor*. The classic trap is regularising it to fake *me pono* or confusing it with Preterite *me puse* or Simple Future *me pondré*.",
+      },
     ],
   },
   {
@@ -611,6 +711,106 @@ export const mcqPapers: Paper[] = [
         explanation:
           "*Cambiar* = exchange, *devolver* = return, and *con el recibo original* = with the original receipt within thirty days.",
       },
+      {
+        id: "clothes-uniform-shopping-m2-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "clothes-colours-agreement",
+        question: "Which pair of clothing nouns are BOTH **masculine singular** in Spain-standard Spanish?",
+        options: [
+          "la falda y el vestido",
+          "la blusa y el pijama",
+          "el pijama y el bañador",
+          "la gorra y el cinturón",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Watch out for nouns ending in *-a* that are actually masculine in Spanish (*el pijama*!).",
+          "Check the definite article (*el* vs *la*) in front of both items in each pair.",
+        ],
+        explanation:
+          "**El pijama y el bañador** are both masculine singular (*el pijama* is a Greek-origin *-ma* masculine noun and stays singular in Spain, unlike plural English *pyjamas*). Students often get tricked by *la falda* or *la blusa* paired with a masculine noun.",
+      },
+      {
+        id: "clothes-uniform-shopping-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "What does **'Desde mi punto de vista, el uniforme fomenta la disciplina y el orgullo escolar'** mean?",
+        options: [
+          "In my opinion, uniform stops students from showing their style.",
+          "On the other hand, uniform is too expensive for large families.",
+          "Although uniform looks smart, it makes lessons feel very boring.",
+          "From my point of view, uniform promotes discipline and school pride.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Decode the opener *Desde mi punto de vista* (*From my point of view*) and the verb *fomentar* (*to promote / foster*).",
+          "*La disciplina* is a cognate and *el orgullo escolar* means *school pride*.",
+        ],
+        explanation:
+          "**Desde mi punto de vista, el uniforme fomenta la disciplina y el orgullo escolar** means *'From my point of view, uniform promotes discipline and school pride.'* A common trap is confusing *fomenta* (*promotes*, a pro) with negative debate points like *no permite* or *es demasiado caro*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m2-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "shopping-demonstratives",
+        question: "Pointing at a leather belt (*el cinturón*) across the counter, how do you ask **'How much does that belt cost?'**",
+        options: [
+          "¿Cuánto cuesta ese cinturón?",
+          "¿Cuánto cuesta eso cinturón?",
+          "¿Cuánto cuestan ese cinturón?",
+          "¿Cuánto cuesta este cinturon?",
+        ],
+        answerIndex: 0,
+        hints: [
+          "'That' (further away, masc. sg.) drops the *t* and NEVER uses neuter *eso* before a noun!",
+          "Keep *costar* singular (**cuesta**) and include the written accent on *cinturón*.",
+        ],
+        explanation:
+          "**¿Cuánto cuesta ese cinturón?** pairs singular **cuesta** with masculine singular far demonstrative **ese** and the required accent on **cinturón**. Classic traps are writing neuter *eso* before a noun, using near *este* (and dropping the accent), or choosing plural *cuestan*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m2-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "shopping-demonstratives",
+        question: "At the checkout (*la caja*), you only have bank notes and coins. How do you ask **'Can I pay in cash?'**",
+        options: [
+          "¿Puedo pagar con efectivo?",
+          "¿Puedo pagar en tarjeta?",
+          "¿Puedo pagar en efectivo?",
+          "¿Puedo pagar por efectivo?",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Spanish pairs **con** with card (*con tarjeta*) and a different preposition with cash (*___ efectivo*).",
+          "Think of the literal English phrase *in cash*.",
+        ],
+        explanation:
+          "**¿Puedo pagar en efectivo?** uses the exact Spanish preposition **en** (*in cash*), contrasted with **con tarjeta** (*by card*). Students frequently swap the prepositions and write *con efectivo* or *en tarjeta*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m2-q20",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "outfits-across-tenses",
+        question: "Choose the accurate *yo* Preterite of **probarse**: **'Yesterday I tried on a pink blouse.'**",
+        options: [
+          "Ayer me pruebé una blusa rosa.",
+          "Ayer me probé una blusa rosa.",
+          "Ayer me pruebo una blusa rosa.",
+          "Ayer me probó una blusa rosa.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*-ar* stem-changing verbs like *probarse* (*o → ue* in Present) do **NOT** stem-change in the Preterite!",
+          "Match the Preterite ending to *yo* (**-é**, not *él/ella* **-ó**).",
+        ],
+        explanation:
+          "**Ayer me probé una blusa rosa** keeps the regular stem *prob-* (no *o → ue* change in the Preterite!) + *yo* ending **-é**. Common traps are falsely importing the Present stem into fake *me pruebé* or slipping into *él/ella* *me probó*.",
+      },
     ],
   },
   {
@@ -916,6 +1116,1324 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "**Iremos** (no accent on *-emos*!), **compraré** (accent on *-é*) and feminine plural **esas botas de cuero** are 100% accurate.",
+      },
+      {
+        id: "clothes-uniform-shopping-m3-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "clothes-colours-agreement",
+        question: "Which explanation accurately contrasts **llevar** and **vestirse** in Spanish?",
+        options: [
+          "*Llevar* only means to try clothes on in a shop, while *vestirse* means to pay at the till.",
+          "*Llevar* means to wear specific clothes, while *vestirse* means to get dressed.",
+          "*Vestirse* must always precede garments, while *llevar* only describes school uniform.",
+          "Both verbs work identically before any garment and can freely swap in every sentence.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check which verb translates *'I wear a blue shirt'* vs *'I get dressed at seven'*.",
+          "Notice the reflexive pronoun *-se* on *vestirse* (doing an action to yourself).",
+        ],
+        explanation:
+          "**Llevar** means *to wear* specific items (*llevo unos vaqueros*), whereas reflexive **vestirse** means *to get dressed* (*me visto rápido*). A frequent exam trap is using *vestir* directly before garments to translate English *'to wear'*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m3-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "school-uniform-debate",
+        question: "Which sentence accurately translates the top-band wish **'If I could change my uniform, I would wear a dark green hoodie'**?",
+        options: [
+          "Si puedo cambiar mi uniforme, llevaré una sudadera verde oscura.",
+          "Si pudiera cambiar mi uniforme, llevo una sudadera verde oscuro.",
+          "Si pudiera cambiar mi uniforme, llevaría una sudadera oscura verde.",
+          "Si pudiera cambiar mi uniforme, llevaría una sudadera verde oscuro.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Pair the hypothetical *Si pudiera…* clause with conditional *llevaría* (*I would wear*).",
+          "Keep the two-word shade **verde oscuro** completely invariable after *una sudadera*!",
+        ],
+        explanation:
+          "**Si pudiera cambiar mi uniforme, llevaría una sudadera verde oscuro** combines conditional **llevaría** with invariable two-word colour **verde oscuro**. Common traps are over-agreeing to *verde oscura*, putting *oscura* before *verde*, or slipping into Present *llevo*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m3-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "shopping-demonstratives",
+        question: "Read the boutique sign: *'Aquellas bufandas de seda tienen un descuento del veinte por ciento solo hoy.'* Which statement is **TRUE**?",
+        options: [
+          "These silk scarves near the checkout are twenty euros each all week.",
+          "Those woollen scarves way over there cannot be exchanged today.",
+          "Those silk scarves way over there have a 20% discount today only.",
+          "Every silk scarf in the shopping centre is reduced by twenty euros.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recall that *aquel / aquella / aquellos / aquellas* points to items *way over there*.",
+          "Decode *de seda* (silk), *descuento del veinte por ciento* (20% discount), and *solo hoy* (today only).",
+        ],
+        explanation:
+          "**Aquellas** = *those way over there*, **bufandas de seda** = *silk scarves*, **un descuento del veinte por ciento** = *a 20% discount*, and **solo hoy** = *today only*. A classic reading trap is confusing *veinte por ciento* (20%) with *veinte euros* (€20) or *seda* (silk) with *lana* (wool).",
+      },
+      {
+        id: "clothes-uniform-shopping-m3-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "outfits-across-tenses",
+        question: "Read carefully: *'Mi hermano compró un abrigo de lana el mes pasado, pero yo nunca compro ropa cara.'* Who bought the wool coat?",
+        options: [
+          "The speaker bought it during the January sales.",
+          "The speaker's brother bought it last month.",
+          "Both the speaker and their brother bought coats.",
+          "Nobody bought it because wool coats are too expensive.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compare accented **compró** (Preterite *él/ella*) with unaccented **compro** (Present *yo*).",
+          "Check the subject right in front of *compró* (*Mi hermano*).",
+        ],
+        explanation:
+          "**Mi hermano compró** uses accented *-ó* (third-person singular Preterite: *he bought*), while **yo nunca compro** is unaccented Present (*I never buy*). Students often misread the written accent and think *compró* means *I buy* or *I bought*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m3-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "outfits-across-tenses",
+        question: "Choose the sentence that accurately uses **costar** in BOTH Preterite (past) and Simple Future (future) with plural items.",
+        options: [
+          "El año pasado unos vaqueros costaron treinta euros, pero el próximo año costarán más.",
+          "El año pasado unos vaqueros cuestaron treinta euros, pero el próximo año costarán más.",
+          "El año pasado unos vaqueros costó treinta euros, pero el próximo año costará más.",
+          "El año pasado unos vaqueros costaron treinta euros, pero el próximo año costaran más.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*Costar* (*o → ue* in Present) has **NO** stem change in the Preterite or Simple Future!",
+          "Match plural *unos vaqueros* with plural endings (**-aron** and accented **-arán**).",
+        ],
+        explanation:
+          "**Costaron** (plural Preterite, no *o → ue* change) and **costarán** (plural Simple Future with accent on **á**) both agree with plural *unos vaqueros*. Common traps are inventing *cuestaron*, dropping the accent on *costarán*, or using singular *costó / costará*.",
+      },
+    ],
+  },
+  {
+    id: "clothes-uniform-shopping-m4",
+    title: "MCQ Paper 4 — Fabrics, Colour Shades, Uniform Rules & Shop Essentials",
+    questions: [
+      {
+        id: "clothes-uniform-shopping-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "clothes-colours-agreement",
+        question: "It is pouring with rain and freezing outside. Which Spain-standard phrase translates **'a yellow raincoat and black gloves'**?",
+        options: [
+          "una chubasquera amarilla y unas guantas negras",
+          "un chubasquero amarillo y unos guantes negro",
+          "un chubasquero amarillo y unos guantes negros",
+          "un amarillo chubasquero y unos negros guantes",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Both *el chubasquero* (raincoat) and *los guantes* (gloves) are masculine nouns.",
+          "Place colour adjectives AFTER each noun and match singular vs plural.",
+        ],
+        explanation:
+          "**Un chubasquero amarillo y unos guantes negros** keeps masculine singular *amarillo* and masculine plural *negros* after the nouns. Common traps are placing colours before the noun like English or forgetting plural *-s* on *negros*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "clothes-colours-agreement",
+        question: "Which phrase accurately translates **'an orange T-shirt and a pink shirt'**?",
+        options: [
+          "una camiseta naranja y una camisa rosa",
+          "una camiseta naranjo y una camisa roso",
+          "un camiseta naranja y un camisa rosa",
+          "una naranja camiseta y una rosa camisa",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*Naranja* and *rosa* stay invariable after feminine singular nouns (*una camiseta, una camisa*).",
+          "Keep *la camiseta* (T-shirt) distinct from *la camisa* (shirt), both feminine.",
+        ],
+        explanation:
+          "**Una camiseta naranja y una camisa rosa** places invariable **naranja** and **rosa** after feminine *camiseta* and *camisa*. Students sometimes alter them to fake *naranjo / roso* or put colours before the noun.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "clothes-colours-agreement",
+        question: "How do you say **'a long-sleeved floral dress'** with accurate masculine agreement and invariable phrases?",
+        options: [
+          "una vestido de flor de manga largo",
+          "un vestido de flores de manga largas",
+          "un vestido de flora de manga larga",
+          "un vestido de flores de manga larga",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Remember the classic gender trap: **el vestido** is masculine (*un vestido*).",
+          "Both *de flores* (*floral*) and *de manga larga* (*long-sleeved*) stay completely fixed!",
+        ],
+        explanation:
+          "**Un vestido de flores de manga larga** matches masculine **un** to *el vestido* and freezes both **de flores** and **de manga larga** (*manga* is feminine, so *larga* stays feminine even for masculine *vestido*!). A common trap is changing *larga* to *largo* or using feminine *una vestido*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "clothes-colours-agreement",
+        question: "Which Spain-standard phrase translates **'sunglasses and blue flip-flops'**?",
+        options: [
+          "los gafas de sol y los chanclas azules",
+          "las gafas de sol y las chanclas azules",
+          "las gafas de sol y las chanclas azul",
+          "las gafas de soles y las chanclas azulas",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Both *las gafas de sol* and *las chanclas* are feminine plural!",
+          "*Azul* belongs to the 2-form consonant group: plural is **azules** (never *azulas*).",
+        ],
+        explanation:
+          "**Las gafas de sol y las chanclas azules** uses feminine plural articles for both items and agrees 2-form *azul → azules*. Common traps are writing fake *azulas*, leaving *azul* singular, or using masculine *los*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "clothes-colours-agreement",
+        question: "How do you translate **'a brown leather handbag'** accurately into Spanish?",
+        options: [
+          "un bolso marrón de cuero",
+          "una bolso marrona de cuero",
+          "un bolso marron de cueros",
+          "un marrón bolso de cuero",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*El bolso* (*handbag*) is masculine singular, and singular *marrón* KEEPS its written accent!",
+          "Material phrase *de cuero* stays singular and invariable.",
+        ],
+        explanation:
+          "**Un bolso marrón de cuero** uses masculine *un bolso*, keeps the written accent on singular **marrón**, and adds invariable **de cuero**. Students often drop the accent (*marron*) by confusing it with plural *marrones*, or pluralise *de cueros*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q06",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "school-uniform-debate",
+        question: "Which sentence accurately translates **'You have to wear black shoes at school'** using the impersonal obligation phrase **hay que**?",
+        options: [
+          "Hay que llevo zapatos negros en el colegio.",
+          "Hay llevar zapatos negros en el colegio.",
+          "Hay que llevar zapatos negros en el colegio.",
+          "Hay que llevar negras zapatos en el colegio.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "The fixed impersonal obligation structure is **hay que + infinitive**.",
+          "Agree *negro* with masculine plural *zapatos* after the noun.",
+        ],
+        explanation:
+          "**Hay que llevar zapatos negros en el colegio** follows **hay que** directly with infinitive **llevar** and places masculine plural **negros** after *zapatos*. Common traps are dropping *que* (*hay llevar*) or conjugating the second verb (*hay que llevo*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "Read the school handbook line: *'En este instituto está prohibido llevar maquillaje o vaqueros.'* What is banned?",
+        options: [
+          "Tracksuits and school blazers.",
+          "Make-up and jeans.",
+          "Jewellery and woollen hats.",
+          "Trainers and checked ties.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Decode the two nouns after *llevar*: *maquillaje* and *vaqueros*.",
+          "Remember *los vaqueros* is Spain-standard Spanish for a popular casual trouser.",
+        ],
+        explanation:
+          "**Maquillaje** means *make-up* and **vaqueros** means *jeans*, so the rule forbids wearing make-up or jeans. Students sometimes confuse *maquillaje* with *joyas* (*jewellery*) or *vaqueros* with *chándal* (*tracksuit*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "Which opinion applies the **y → e** conjunction rule and masculine agreement accurately?",
+        options: [
+          "El uniforme escolar es elegante y incómodo.",
+          "El uniforme escolar es elegante y incomodo.",
+          "El uniforme escolar es eleganta e incómoda.",
+          "El uniforme escolar es elegante e incómodo.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Before a word beginning with the *i-* sound (*incómodo*), *y* changes to **e**!",
+          "Keep masculine singular agreement on *el uniforme* and the accent on *incómodo*.",
+        ],
+        explanation:
+          "**El uniforme escolar es elegante e incómodo** smoothly switches *y → e* before *incómodo*, keeps 2-form **elegante** and masculine **incómodo** with its accent. A common exam mistake is leaving *y incómodo* or over-agreeing *elegante* to fake *eleganta*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "What advantage of school uniform is expressed by **'Da una buena imagen del colegio'**?",
+        options: [
+          "It helps families save money on designer brands.",
+          "It lets every pupil express their personal style.",
+          "It gives a smart, positive image of the school.",
+          "It stops pupils feeling too hot in summer lessons.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*Da* comes from *dar* (*to give*), and *una buena imagen* is a near-cognate.",
+          "*Del colegio* = *of the school*.",
+        ],
+        explanation:
+          "**Da una buena imagen del colegio** means *'It gives a good/smart image of the school.'* Students sometimes confuse *da una buena imagen* with *ahorra tiempo* (*saves time*) or *evita la presión de las marcas* (*avoids brand pressure*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "Choose the accurate translation of **'However, school uniform is impractical in summer.'**",
+        options: [
+          "No obstante, el uniforme escolar es poco práctico en verano.",
+          "Por un lado, el uniforme escolar es poco práctica en verano.",
+          "Además, el uniforme escolar es muy práctico en verano.",
+          "No obstante, la uniforme escolar es poco práctico en verano.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*No obstante* is a top-band synonym for *Sin embargo* (*However*).",
+          "Check the gender of *el uniforme* (masculine!) and *poco práctico* (*impractical*).",
+        ],
+        explanation:
+          "**No obstante, el uniforme escolar es poco práctico en verano** uses contrast connective **No obstante**, masculine **el uniforme**, and masculine **poco práctico** (with accent on **á**). Common traps are picking *la uniforme* or misusing additive *Además* (*Moreover*) for *However*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q11",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "shopping-demonstratives",
+        question: "You have chosen your clothes in a Spanish shop and want to pay. Where do you go?",
+        options: [
+          "el probador",
+          "el recibo",
+          "la rebaja",
+          "la caja",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Contrast the place where you try clothes on (*el probador*) with the till / checkout.",
+          "It literally means *box / cash desk* in Spanish.",
+        ],
+        explanation:
+          "**La caja** is the checkout / till where you pay. Students often confuse it with *el probador* (*the changing room*) or *el recibo* (*the receipt* you get after paying).",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "shopping-demonstratives",
+        question: "Holding a pair of socks (*los calcetines*) in your hand, how do you say **'these grey socks'**?",
+        options: [
+          "esos calcetines grises",
+          "estos calcetines grises",
+          "estas calcetines grises",
+          "estos calcetines gris",
+        ],
+        answerIndex: 1,
+        hints: [
+          "'These' (near you) keeps the letter *t* and matches masculine plural *los calcetines*.",
+          "Remember plural of consonant-ending colour *gris* adds *-es*.",
+        ],
+        explanation:
+          "**Estos calcetines grises** matches masculine plural near demonstrative **estos** and plural **grises** to *los calcetines*. Common traps are picking far *esos* (*those*), feminine *estas*, or leaving *gris* singular.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "shopping-demonstratives",
+        question: "You pick up a jumper (*el jersey*) and ask the assistant **'Can I try it on?'** Which question is 100% accurate?",
+        options: [
+          "¿Puedo probármela?",
+          "¿Puedo probarlo me?",
+          "¿Puedo probarmelo?",
+          "¿Puedo probármelo?",
+        ],
+        answerIndex: 3,
+        hints: [
+          "*El jersey* is masculine singular → direct object pronoun **-lo** after reflexive **-me**.",
+          "Attaching two pronouns to *probar* requires a written accent on **á**!",
+        ],
+        explanation:
+          "**¿Puedo probármelo?** attaches reflexive **me** + masculine singular **lo** (*el jersey*) and marks the stress with **á**. Common traps are omitting the accent (*probarmelo*), reversing the pronouns (*probarlo me*), or using feminine *-la*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "shopping-demonstratives",
+        question: "You try on a coat (*el abrigo*) and the sleeves only reach your elbows. Which sentence accurately says **'This coat is too short on me'**?",
+        options: [
+          "Este abrigo me queda demasiado corto.",
+          "Este abrigo me quedan demasiado corto.",
+          "Esto abrigo me queda demasiado corta.",
+          "Este abrigo me queda demasiado ancho.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*El abrigo* is masculine singular → **este**, singular **queda**, and masculine **corto**.",
+          "Check the meaning of *corto* (*short*) vs *ancho* (*baggy*).",
+        ],
+        explanation:
+          "**Este abrigo me queda demasiado corto** matches masculine singular across **este**, **queda**, and **corto**. Classic errors include writing neuter *esto* before a noun, using plural *quedan*, or confusing *corto* (*short*) with *ancho* (*baggy*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "shopping-demonstratives",
+        question: "A shop assistant points to a rail of hoodies and says **'Toda esta ropa está de rebajas.'** What does this tell you?",
+        options: [
+          "All of these clothes are sold out in medium size.",
+          "All of these clothes are only for school uniform.",
+          "All of these clothes are currently in the sales.",
+          "All of these clothes must be paid for in cash.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look at the key shopping expression **estar de rebajas**.",
+          "Notice *toda esta ropa* stays feminine singular (*está*).",
+        ],
+        explanation:
+          "**Está de rebajas** means *it is in the sales* (reduced prices). Students sometimes misread *las rebajas* as payment rules or stock shortages rather than seasonal discounts.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "outfits-across-tenses",
+        question: "Complete the Present tense sentence: **'Siempre ___ la ropa antes de comprarla.'** (*I always try clothes on…*)",
+        options: [
+          "me probo",
+          "me pruebo",
+          "me probé",
+          "me probaré",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*Siempre* (*always*) requires the Present tense of *probarse*.",
+          "*Probarse* is an **o → ue** stem-changing verb in the Present!",
+        ],
+        explanation:
+          "**Me pruebo** applies the Present *o → ue* stem change of *probarse* to match the habit marker *siempre*. A common trap is forgetting the stem change (*me probo*) or picking Preterite *me probé*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "outfits-across-tenses",
+        question: "Which sentence accurately translates **'Brands don't matter to me because they cost too much money'**?",
+        options: [
+          "No me importan las marcas porque cuestan demasiado dinero.",
+          "No me importa las marcas porque cuesta demasiado dinero.",
+          "No me importan las marcas porque costaron demasiado dinero.",
+          "No me importan los marcas porque cuestan demasiada dinero.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*Las marcas* is feminine plural, so BOTH *importar* and *costar* must be plural (*importan / cuestan*)!",
+          "*El dinero* is masculine singular → **demasiado dinero**.",
+        ],
+        explanation:
+          "**No me importan las marcas porque cuestan demasiado dinero** agrees plural **importan** and Present plural **cuestan** with *las marcas*, plus masculine **demasiado dinero**. Common traps are leaving *importa / cuesta* singular or slipping into past *costaron*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "outfits-across-tenses",
+        question: "Choose the accurate Preterite sentence for **'In the sales I found an incredible bargain.'**",
+        options: [
+          "En las rebajas encuentro una ganga increíble.",
+          "En las rebajas encontró una ganga increíble.",
+          "En las rebajas encontrí una ganga increíble.",
+          "En las rebajas encontré una ganga increíble.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "*Encontrar* is an *-ar* verb: its *yo* Preterite drops any *o → ue* change and ends in accented **-é**.",
+          "Contrast *yo* (**-é**) with *él/ella* (**-ó**) and Present (*encuentro*).",
+        ],
+        explanation:
+          "**En las rebajas encontré una ganga increíble** uses regular *-ar* *yo* Preterite **encontré** (no stem change in Preterite!). Common traps are picking *él/ella* *encontró*, Present *encuentro*, or an *-er/-ir* ending (*encontrí*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "outfits-across-tenses",
+        question: "How do you say **'This weekend I am going to go shopping with my friends'** using the Immediate Future?",
+        options: [
+          "Este fin de semana voy ir de compras con mis amigos.",
+          "Este fin de semana voy a ir de compras con mis amigos.",
+          "Este fin de semana fui a ir de compras con mis amigos.",
+          "Este fin de semana voy a voy de compras con mis amigos.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Immediate Future ALWAYS keeps all three words: **voy + a + ir**!",
+          "Even though *voy* and *ir* come from the same verb, you still need *a* + infinitive *ir*.",
+        ],
+        explanation:
+          "**Este fin de semana voy a ir de compras con mis amigos** follows the exact Immediate Future formula **voy + a + infinitive (ir)**. Classic student traps are dropping *a* (*voy ir*), repeating *voy* (*voy a voy*), or mixing in Preterite *fui*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m4-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "outfits-across-tenses",
+        question: "Which sentence accurately uses **buscar** and **pagar** in the **Simple Future** (*yo*)?",
+        options: [
+          "Mañana busqueré unas botas y pagueré con tarjeta.",
+          "Mañana busqué unas botas y pagué con tarjeta.",
+          "Mañana buscaré unas botas y pagaré con tarjeta.",
+          "Mañana buscare unas botas y pagare con tarjeta.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Simple Future attaches **-é** directly to the FULL infinitive (*buscar + é*, *pagar + é*).",
+          "The *-car → -qué* and *-gar → -gué* spelling changes ONLY happen in the Preterite, NEVER in the Simple Future!",
+        ],
+        explanation:
+          "**Mañana buscaré unas botas y pagaré con tarjeta** attaches accented **-é** to the full infinitives **buscar** and **pagar**. A major Year 9 trap is falsely transferring Preterite *-qu- / -gu-* into fake *busqueré / pagueré* or forgetting the written accents.",
+      },
+    ],
+  },
+  {
+    id: "clothes-uniform-shopping-m5",
+    title: "MCQ Paper 5 — Demonstratives, Fit Verbs, Sales & Preterite Shopping",
+    questions: [
+      {
+        id: "clothes-uniform-shopping-m5-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "clothes-colours-agreement",
+        question: "Both *un pantalón* and *unos pantalones* mean trousers in Spanish. Which pair shows accurate agreement for **BOTH**?",
+        options: [
+          "un pantalón grises / unos pantalones gris",
+          "un pantalón gris / unos pantalones grises",
+          "una pantalón gris / unas pantalones grises",
+          "un pantalón griso / unos pantalones grisos",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*El pantalón / los pantalones* is masculine, and *gris* is a 2-form consonant colour.",
+          "Singular keeps **gris**; plural adds **-es** (**grises**).",
+        ],
+        explanation:
+          "**Un pantalón gris / unos pantalones grises** agrees masculine singular **gris** with *un pantalón* and plural **grises** with *unos pantalones*. Common traps are adding fake *-o* (*griso*) or using feminine *una / unas*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q02",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "clothes-colours-agreement",
+        question: "How do you translate **'light blue shorts and a wool scarf'** accurately?",
+        options: [
+          "unos pantalones cortos azules claros y una bufanda de lanas",
+          "unos pantalones cortos azul claros y una bufanda lana",
+          "unas pantalones cortas azul claro y un bufanda de lana",
+          "unos pantalones cortos azul claro y una bufanda de lana",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Two-word shade **azul claro** stays completely invariable — even after plural *pantalones cortos*!",
+          "Use feminine *una bufanda* + invariable material **de lana**.",
+        ],
+        explanation:
+          "**Unos pantalones cortos azul claro y una bufanda de lana** freezes compound shade **azul claro** and keeps **de lana** singular and invariable. Students often over-agree compound shades to *azules claros* or drop *de* before *lana*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "clothes-colours-agreement",
+        question: "Which sentence accurately translates **'In winter I wear green jumpers and checked scarves'**?",
+        options: [
+          "En invierno llevo jerséis verdes y bufandas de cuadros.",
+          "En invierno llevo jerseys verde y bufandas de cuadras.",
+          "En invierno llevo jerséis verde y bufandas de cuadros.",
+          "En invierno llevo las jerséis verdes y bufandas de cuadro.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check Spain-standard plural **jerséis** (masculine!) + plural **verdes**.",
+          "Remember pattern phrase **de cuadros** stays invariable even after feminine plural *bufandas*.",
+        ],
+        explanation:
+          "**En invierno llevo jerséis verdes y bufandas de cuadros** spells plural **jerséis** accurately, agrees plural **verdes**, and freezes **de cuadros**. Common traps are writing *jerseys*, feminine *de cuadras*, or singular *verde*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "clothes-colours-agreement",
+        question: "Which group of three Spanish colours contains one **4-form colour**, one **2-form colour**, and one **invariable compound shade**?",
+        options: [
+          "rojo, blanco, negro",
+          "azul, verde, gris",
+          "amarillo, gris, verde oscuro",
+          "azul marino, azul claro, verde oscuro",
+        ],
+        answerIndex: 2,
+        hints: [
+          "4-form colours end in *-o*; 2-form colours end in *-e* or a consonant; compound shades have TWO words.",
+          "Check every single word in each trio against those three groups.",
+        ],
+        explanation:
+          "**Amarillo** (4 forms: *-o/-a/-os/-as*), **gris** (2 forms: *gris/grises*), and **verde oscuro** (invariable two-word shade) represent all three colour-agreement groups. Each distractor repeats just one single group three times.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q05",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "clothes-colours-agreement",
+        question: "Which list spells ALL FOUR Spanish fashion words with **100% accurate written accents**?",
+        options: [
+          "chandal, cinturón, algodon, jerséis",
+          "chándal, cinturon, algodón, jerseys",
+          "chándal, cinturón, algodón, jerseis",
+          "chándal, cinturón, algodón, jerséis",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check EVERY word: tracksuit (*á*), belt (*ó*), cotton (*ó*), and plural jumpers (*é* + *i*!).",
+          "Eliminate any list that drops even one single accent mark.",
+        ],
+        explanation:
+          "**Chándal, cinturón, algodón, jerséis** places every required Spanish written accent accurately. Missing the accent on *chándal*, *cinturón*, *algodón*, or writing *jerseys / jerseis* are classic Year 9 spelling traps.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q06",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "school-uniform-debate",
+        question: "What does **'A mi modo de ver, el uniforme es demasiado aburrido y feo'** mean?",
+        options: [
+          "At our school, the uniform is smart and comfortable.",
+          "In my view, the uniform is too boring and ugly.",
+          "On the one hand, the uniform is practical in winter.",
+          "From my point of view, the uniform is modern and cheap.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*A mi modo de ver* is a top-band synonym for *En mi opinión*.",
+          "Check the two negative adjectives: *aburrido* and *feo*.",
+        ],
+        explanation:
+          "**A mi modo de ver** (*In my view / way of seeing things*), **demasiado aburrido** (*too boring*), and **feo** (*ugly*) express a clear argument against school uniform. Students sometimes mix up *feo* (*ugly*) with *elegante* (*smart*) or *barato* (*cheap*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "Which sentence uses **Además** (*Moreover*) logically to add a second argument **in favour** of school uniform?",
+        options: [
+          "El uniforme ahorra tiempo; además, es muy incómodo en verano.",
+          "El uniforme es demasiado caro; además, da una buena imagen del colegio.",
+          "El uniforme evita el acoso escolar; además, da una buena imagen del colegio.",
+          "El uniforme iguala a los alumnos; además, no permite expresar tu personalidad.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*Además* (*Moreover / Furthermore*) links two ideas on the **SAME** side of an argument (never opposing sides!).",
+          "Find the sentence where BOTH clauses are advantages of wearing uniform.",
+        ],
+        explanation:
+          "**El uniforme evita el acoso escolar; además, da una buena imagen del colegio** pairs two clear pros with additive connective **además**. A frequent writing trap is using *además* between a pro and a con where contrast connectives (*sin embargo / por otro lado*) are required.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "In a debate about warm weather at school, which Spanish sentence accurately states **'It is too hot in a blazer and tie'**?",
+        options: [
+          "Hace demasiado calor con chaqueta y corbata.",
+          "Es demasiado calor con chaqueta y corbata.",
+          "Hace demasiada calor con el chaqueta y corbata.",
+          "Está demasiado calor con chaqueta y corbata.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Spanish weather/temperature uses **hacer** (*hace calor*), NEVER *ser* or *estar*!",
+          "*El calor* is masculine singular → **demasiado calor**.",
+        ],
+        explanation:
+          "**Hace demasiado calor con chaqueta y corbata** uses **hacer** for weather and masculine **demasiado calor**. Classic English-interference traps are translating *it is hot* with *es calor / está calor* or using feminine *demasiada*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "Read Elena's point: *'El uniforme escolar es demasiado caro para algunas familias, especialmente si hay que comprar chaquetas nuevas cada año.'* What is Elena's concern?",
+        options: [
+          "Uniforms take too long to wash and iron every morning.",
+          "Uniforms are too costly for some families, especially replacing blazers yearly.",
+          "Uniforms should be replaced with designer sportswear immediately.",
+          "Uniforms look shabby unless students buy expensive leather shoes.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Decode *demasiado caro para algunas familias* and *comprar chaquetas nuevas cada año*.",
+          "Focus strictly on cost and buying new blazers each year.",
+        ],
+        explanation:
+          "*Demasiado caro para algunas familias* (*too expensive for some families*) and *hay que comprar chaquetas nuevas cada año* (*having to buy new blazers every year*) show Elena's financial concern. Students sometimes misread *chaquetas* (*blazers*) as *zapatos* (*shoes*) or invent points about designer brands.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q10",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "school-uniform-debate",
+        question: "Choose the 100% accurate Spanish translation of **'I am against uniform because it does not let us express our creativity.'**",
+        options: [
+          "Soy en contra del uniforme porque no nos permite expresar nuestra creatividad.",
+          "Estoy en contra de el uniforme porque no nos permite expresar nuestra creatividad.",
+          "Estoy a favor del uniforme porque no nos permite expresar nuestra creatividad.",
+          "Estoy en contra del uniforme porque no nos permite expresar nuestra creatividad.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check THREE rules: **estar** (not *ser*) with *en contra*, contraction **de + el → del**, and stance (*en contra* vs *a favor*).",
+          "Keep *expresar* in the infinitive after *no nos permite*.",
+        ],
+        explanation:
+          "**Estoy en contra del uniforme porque no nos permite expresar nuestra creatividad** uses **estar en contra** and contracts *de + el* to **del**. Common mark-losing traps are writing *soy en contra*, forgetting the contraction (*de el*), or confusing *a favor* with *en contra*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q11",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "shopping-demonstratives",
+        question: "Pointing to a hoodie (*la sudadera*) on a high shelf across the shop, how do you say **'that green hoodie'**?",
+        options: [
+          "esta sudadera verde",
+          "eso sudadera verde",
+          "esa sudadera verde",
+          "esos sudadera verde",
+        ],
+        answerIndex: 2,
+        hints: [
+          "'That' (further away) drops the *t*, and *la sudadera* is feminine singular.",
+          "Never use neuter *eso* before a noun!",
+        ],
+        explanation:
+          "**Esa sudadera verde** uses feminine singular far demonstrative **esa** for *that* across the shop. Common traps are using near *esta* (*this*), neuter *eso*, or plural *esos*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "shopping-demonstratives",
+        question: "After trying on a smart suit (*el traje*), you tell the assistant **'It suits me wonderfully, I'll take it!'** Which sentence is right?",
+        options: [
+          "Me queda fenomenal, ¡me lo llevo!",
+          "Me quedan fenomenal, ¡me lo llevo!",
+          "Me queda fenomenal, ¡me la llevo!",
+          "Me queda fenomenal, ¡me los llevo!",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*El traje* is masculine singular → singular **queda** and masculine singular pronoun **lo**.",
+          "Verify that both verb and pronoun match singular *el traje*.",
+        ],
+        explanation:
+          "**Me queda fenomenal, ¡me lo llevo!** matches masculine singular *el traje* in both singular **queda** and masculine singular **lo**. Students often slip into plural *quedan / los* or feminine *la*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "shopping-demonstratives",
+        question: "You ask *'¿Dónde están los probadores?'* and the assistant replies **'Están al fondo, a la derecha.'** Where should you walk?",
+        options: [
+          "To the back of the shop, on the right.",
+          "Out to the main entrance of the shopping centre.",
+          "Upstairs next to the shoe department.",
+          "Straight to the checkout near the front door.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the key shop direction **al fondo** (*at the back*).",
+          "Distinguish *a la derecha* (*on the right*) from *a la izquierda* (*on the left*).",
+        ],
+        explanation:
+          "**Están al fondo, a la derecha** directs you to the back of the shop on the right. Students sometimes misinterpret *al fondo* as the front entrance or checkout (*la caja*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "shopping-demonstratives",
+        question: "You try on trainers (*las zapatillas*) that pinch your toes. How do you say **'They are too small on me'**?",
+        options: [
+          "Me queda demasiado pequeña.",
+          "Me quedan demasiadas pequeñas.",
+          "Me quedan demasiado pequeñas.",
+          "Me quedan demasiado pequeños.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*Las zapatillas* is feminine plural → plural **quedan** and feminine plural **pequeñas**.",
+          "Before an adjective, the adverb **demasiado** (*too*) NEVER changes!",
+        ],
+        explanation:
+          "**Me quedan demasiado pequeñas** agrees plural **quedan** and feminine plural **pequeñas** with *las zapatillas* while freezing adverb **demasiado**. Classic traps are over-agreeing to *demasiadas pequeñas* or using masculine *pequeños*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "shopping-demonstratives",
+        question: "A customer wants to try a bigger size in boots (*las botas*). Which question is **100% accurate**?",
+        options: [
+          "¿Tiene estas botas en una talla más grande?",
+          "¿Tiene estas botas en un número más grande?",
+          "¿Tiene estos botas en un número más grande?",
+          "¿Tiene esto botas en un número más grande?",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Footwear uses **el número** (*un número*), NOT *la talla* (which is for clothes)!",
+          "Match feminine plural **estas** to *las botas*.",
+        ],
+        explanation:
+          "**¿Tiene estas botas en un número más grande?** uses feminine plural **estas** for *las botas* and masculine **un número** for footwear sizing. The classic exam trap is using *una talla* (clothes size) for shoes/boots or masculine *estos / esto*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "outfits-across-tenses",
+        question: "Choose the accurate Preterite sentence for **'Last month I went shopping at the shopping centre.'**",
+        options: [
+          "El mes pasado fuí de compras al centro comercial.",
+          "El mes pasado voy de compras al centro comercial.",
+          "El mes pasado fui de compras a el centro comercial.",
+          "El mes pasado fui de compras al centro comercial.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Preterite *yo* of *ir* is **fui** — a one-syllable word with **NO** written accent!",
+          "Always contract *a + el → al* before masculine *el centro comercial*.",
+        ],
+        explanation:
+          "**El mes pasado fui de compras al centro comercial** spells **fui** without an accent and contracts *a + el* to **al**. Students regularly add an unnecessary accent (*fuí*) or forget the contraction (*a el*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "outfits-across-tenses",
+        question: "Complete the Immediate Future sentence: **'Primero ___ esta camisa de cuadros antes de comprarla.'** (*First I am going to try on…*)",
+        options: [
+          "voy a probarse",
+          "voy a me probar",
+          "voy a probarme",
+          "voy probarme",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Keep *voy + a + infinitive* and match the reflexive pronoun to *yo* (**-me**, not *-se*!).",
+          "Attach **-me** directly to the end of *probar* (or place *me* before *voy*, never between *a* and *probar*).",
+        ],
+        explanation:
+          "**Voy a probarme** matches reflexive **-me** to *yo* and attaches it to the infinitive after *voy a*. Common traps are leaving *-se* unchanged (*voy a probarse*), splitting *voy a me probar*, or dropping *a*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "outfits-across-tenses",
+        question: "Read carefully: *'Ayer llevé mi chándal azul, pero mañana llevaré un vestido elegante.'* Which timeline matches?",
+        options: [
+          "Tracksuit yesterday (past); smart dress tomorrow (future).",
+          "Tracksuit every day (habit); smart dress yesterday (past).",
+          "Smart dress yesterday (past); tracksuit tomorrow (future).",
+          "Both outfits are planned for next weekend's party.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Contrast Preterite **llevé** (*I wore*, with *Ayer*) against Simple Future **llevaré** (*I will wear*, with *mañana*).",
+          "Match each garment (*chándal* vs *vestido*) to its exact tense.",
+        ],
+        explanation:
+          "**Ayer llevé** is Preterite (*yesterday I wore my blue tracksuit*), while **mañana llevaré** is Simple Future (*tomorrow I will wear a smart dress*). Students often confuse *-é* (Preterite *llevé*) with *-aré* (Simple Future *llevaré*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "outfits-across-tenses",
+        question: "Complete the Preterite sentence about your sister: **'Para la fiesta mi hermana ___ un vestido rojo de seda.'** (*put on*)",
+        options: [
+          "me puse",
+          "se ponió",
+          "se ponía",
+          "se puso",
+        ],
+        answerIndex: 3,
+        hints: [
+          "The subject is *mi hermana* (*ella*), so the reflexive pronoun is **se** (not *me*).",
+          "*Ponerse* uses irregular Preterite stem **pus-** + third-person singular **-o** (NO accent!).",
+        ],
+        explanation:
+          "**Se puso** is the irregular *él/ella* Preterite of *ponerse* (stem **pus-**, ending **-o**, no accent). Common traps are inventing regularised *se ponió*, picking *yo* form *me puse*, or using Imperfect *se ponía*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m5-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "outfits-across-tenses",
+        question: "Complete the Simple Future prediction: **'Ese abrigo de cuero ___ cien euros, pero estas camisetas solo ___ quince euros.'**",
+        options: [
+          "costarán / costará",
+          "costará / costarán",
+          "cuesta / cuestan",
+          "costó / costaron",
+        ],
+        answerIndex: 1,
+        hints: [
+          "First subject is singular (*Ese abrigo*) → **-á**; second subject is plural (*estas camisetas*) → **-án**.",
+          "Choose the Simple Future forms (not Present *cuesta/cuestan* or Preterite *costó/costaron*).",
+        ],
+        explanation:
+          "**Costará / costarán** pairs singular Simple Future **costará** (*will cost*) for *ese abrigo* with plural **costarán** for *estas camisetas*. Common traps are reversing singular and plural or slipping into Present *cuesta / cuestan*.",
+      },
+    ],
+  },
+  {
+    id: "clothes-uniform-shopping-m6",
+    title: "MCQ Paper 6 — Exam Reading, Error Spotting & 4-Tense Fashion Mastery",
+    questions: [
+      {
+        id: "clothes-uniform-shopping-m6-q01",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "clothes-colours-agreement",
+        question: "Which outfit sentence contains **NO** gender, number, colour, or agreement errors?",
+        options: [
+          "Mi padre lleva una traje gris y unos calcetines azul marino.",
+          "Mi padre lleva un traje grisa y unos calcetines azul marinos.",
+          "Mi padre lleva un traje gris y unas calcetines azul marino.",
+          "Mi padre lleva un traje gris y unos calcetines azul marino.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check gender of *el traje* (masc. sg.) and *los calcetines* (masc. pl.).",
+          "Remember 2-form *gris* never becomes *grisa*, and compound **azul marino** stays invariable!",
+        ],
+        explanation:
+          "**Mi padre lleva un traje gris y unos calcetines azul marino** gets masculine *un traje*, invariable sg. *gris*, masculine plural *unos calcetines*, and frozen **azul marino** 100% right. The distractors fail on *una traje*, *grisa / marinos*, and *unas calcetines*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q02",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "clothes-colours-agreement",
+        question: "Why does Spanish drop the written accent when **marrón** becomes plural **marrones**?",
+        options: [
+          "Because plural colour adjectives in Spanish are never allowed to carry any written accents.",
+          "Because adding -es moves stress to the second-to-last syllable, matching the default rule for words ending in -s.",
+          "Because marrón turns into an invariable two-word colour phrase whenever it becomes plural.",
+          "Because adding -es forces the spoken stress onto the final syllable -nes in the plural.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Say *ma-RRÓN* (last syllable) vs *ma-RRO-nes* (second-to-last syllable) out loud.",
+          "Remember Spain's default stress rule for words ending in a vowel, *-n*, or *-s*.",
+        ],
+        explanation:
+          "In singular *marrón*, stress falls on the last syllable ending in *-n*, so it needs a written accent. Adding *-es* makes *ma-RRO-nes* stressed on the second-to-last syllable before *-s*, following the default rule so the accent drops! Students wrongly assume plural words never take accents (*jerséis* proves they can!).",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "clothes-colours-agreement",
+        question: "Choose the sentence where every verb and adjective agrees accurately with **la ropa**.",
+        options: [
+          "La ropa deportiva son muy cómodas y modernas.",
+          "Las ropas deportivas es muy cómoda y moderna.",
+          "La ropa deportiva es muy cómoda y moderna.",
+          "La ropa deportivo es muy cómodo y moderno.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "**La ropa** (*clothes*) is ALWAYS feminine singular in Spanish!",
+          "Check the article, verb (**es**), and ALL THREE adjectives (*deportiva, cómoda, moderna*).",
+        ],
+        explanation:
+          "**La ropa deportiva es muy cómoda y moderna** keeps feminine singular agreement across every single word. Students frequently copy English plural *'clothes are'* and write *las ropas son* or mix singular *la ropa* with plural *son cómodas*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q04",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "clothes-colours-agreement",
+        question: "Read Sofía's post: *'Hoy llevo una blusa lisa blanca de seda, una falda azul marino de cuadros y botas negras de cuero.'* Which detail is **INCORRECT**?",
+        options: [
+          "Her silk blouse has a floral pattern.",
+          "Her skirt is navy blue and checked.",
+          "Her boots are black and made of leather.",
+          "Her blouse is plain white and made of silk.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice the question asks for the ONE detail that is **INCORRECT**!",
+          "Translate *lisa* (*plain*), *de seda* (*silk*), *de cuadros* (*checked*), and *de cuero* (*leather*).",
+        ],
+        explanation:
+          "Sofía's blouse is **lisa** (*plain*, no pattern), NOT floral (*de flores*). A common reading trap is skimming past the word **INCORRECT** or confusing *lisa* with a patterned fabric.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q05",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "clothes-colours-agreement",
+        question: "Spot the ONLY sentence that agrees **liso** accurately while keeping **de + pattern** invariable.",
+        options: [
+          "Prefiero las camisas liso, pero mi hermano lleva corbatas de rayo.",
+          "Prefiero las camisas lisas, pero mi hermano lleva corbatas de rayas.",
+          "Prefiero las camisas de lisas, pero mi hermano lleva corbatas de rayas.",
+          "Prefiero las camisas lisas, pero mi hermano lleva corbatas de rayadas.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "**Liso/a/os/as** is a 4-form adjective (NO *de*!) that must agree with feminine plural *las camisas*.",
+          "Striped is always the fixed phrase **de rayas** (plural *rayas*, never *de rayo* or *de rayadas*).",
+        ],
+        explanation:
+          "**Prefiero las camisas lisas, pero mi hermano lleva corbatas de rayas** agrees 4-form **lisas** directly with *las camisas* and freezes **de rayas**. Students often insert *de* before *lisas* or misspell *de rayas* as *de rayo*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "Read Diego's comment: *'Antes odiaba mi uniforme porque pensaba que era aburrido, pero ahora estoy a favor porque ahorra tiempo cada mañana y evita la presión de las marcas.'* How does Diego feel **now**?",
+        options: [
+          "He is strongly against uniform because it still feels boring.",
+          "He wants his school to ban blazers and striped ties immediately.",
+          "He believes designer brands should be compulsory every Friday.",
+          "He supports uniform because it saves time and removes brand pressure.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Track the time shift: *Antes…* (used to hate it) vs *pero ahora…* (now!).",
+          "Read the reasons directly after *ahora estoy a favor porque…*.",
+        ],
+        explanation:
+          "Diego used to dislike uniform (*antes odiaba*), **but now** (*pero ahora*) he supports it (**estoy a favor**) because it saves time (*ahorra tiempo*) and removes brand pressure (*evita la presión de las marcas*). A classic reading trap is picking his old past opinion instead of his current stance.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q07",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "school-uniform-debate",
+        question: "Which uniform debate sentence has **zero** grammar, accent, or agreement errors?",
+        options: [
+          "Aunque el uniforme es práctico e iguala a los alumnos, cuesta demasiado dinero.",
+          "Aunque el uniforme es práctico y iguala a los alumnos, cuesta demasiado dinero.",
+          "Aunque el uniforme es práctica e iguala los alumnos, cuesta demasiado dinero.",
+          "Aunque el uniforme es práctico e iguala a los alumnos, cuesta demasiada dinero.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Audit FOUR details: masculine **práctico**, conjunction **e** before *iguala*, personal **a** before *los alumnos*, and masculine **demasiado dinero**.",
+          "Reject any sentence that breaks even one of those four rules.",
+        ],
+        explanation:
+          "**Aunque el uniforme es práctico e iguala a los alumnos, cuesta demasiado dinero** gets all four Year 9 checks right. Each distractor breaks a classic exam rule: *y iguala*, *práctica* + missing personal *a*, or feminine *demasiada dinero*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "Why does Spanish write **iguala a los alumnos** instead of *iguala los alumnos*?",
+        options: [
+          "Because *los alumnos* is treated as a physical location rather than a noun.",
+          "Because every plural noun in Spanish must always follow the preposition *a*.",
+          "Because Spanish inserts the personal *a* before a specific person or group as direct object.",
+          "Because *igualar* is a reflexive verb that always requires *a* before any object.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Ask what kind of noun *los alumnos* (*the students*) is: objects or people?",
+          "Compare *ver a mi amigo* and *iguala a los alumnos*.",
+        ],
+        explanation:
+          "Spanish inserts the **personal a** whenever the direct object of a verb is a specific person or group of people (*iguala **a** los alumnos*). English has no equivalent word, which is why students frequently omit **a**.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q09",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "school-uniform-debate",
+        question: "Read the survey result: *'El sesenta por ciento de los padres está a favor del uniforme por la disciplina y la buena imagen, mientras que la mayoría de los alumnos preferiría llevar su propia ropa los viernes.'* What do most **students** want?",
+        options: [
+          "To abolish school uniform completely from Monday to Friday.",
+          "To introduce stricter dress codes so discipline improves across Year 9.",
+          "To wear blazers and striped ties even during summer heatwaves.",
+          "To be allowed to wear their own clothes on Fridays.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Focus strictly on the clause after *mientras que* (*whereas*): *la mayoría de los alumnos…*.",
+          "Decode *su propia ropa* (*their own clothes*) and *los viernes* (*on Fridays*).",
+        ],
+        explanation:
+          "Most students (*la mayoría de los alumnos*) would prefer to wear their own clothes on Fridays (*llevar su propia ropa los viernes*), NOT abolish uniform all week. Confusing parents' views (*padres*) with students' views (*alumnos*) is a common reading-comprehension trap.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "school-uniform-debate",
+        question: "Which pair of clauses creates a logically **balanced** uniform paragraph with **Por un lado… Por otro lado…**?",
+        options: [
+          "Por un lado, es incómodo. Por otro lado, es demasiado caro.",
+          "Por un lado, evita el acoso escolar. Por otro lado, no permite expresar tu personalidad.",
+          "Por un lado, ahorra tiempo. Por otro lado, fomenta el orgullo escolar.",
+          "Por un lado, está pasado de moda. Por otro lado, hace demasiado calor.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*Por un lado… Por otro lado…* (*On the one hand… On the other hand…*) MUST present two **contrasting** sides (one pro + one con).",
+          "Check which pair balances one advantage against one disadvantage.",
+        ],
+        explanation:
+          "**Evita el acoso escolar** (pro) contrasted with **no permite expresar tu personalidad** (con) gives genuine balance. The distractors put two cons or two pros together, which misuses *Por otro lado* where *Además* belongs.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q11",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "shopping-demonstratives",
+        question: "A shopper smiles at a price tag of €12 for a wool coat and exclaims **'¡Qué ganga!'** What do they mean?",
+        options: [
+          "What a bargain!",
+          "What a tight fit!",
+          "What a long queue!",
+          "What a small size!",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice the shopper is smiling at a very low €12 price tag for a wool coat.",
+          "Recall the key shopping noun **la ganga**.",
+        ],
+        explanation:
+          "**¡Qué ganga!** means *'What a bargain!'*. Students sometimes mistake *ganga* for a negative comment about fit (*estrecho*) or size (*talla pequeña*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q12",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "shopping-demonstratives",
+        question: "Why does **¿Puedo probármelas?** carry a written accent on **á**, even though the infinitive *probar* has no accent?",
+        options: [
+          "Because every Spanish question starting with *¿Puedo…?* adds a written accent to the verb.",
+          "Because feminine plural direct object pronouns always force an accent onto the letter *a*.",
+          "Because attaching two pronouns (*me + las*) adds syllables, requiring an accent to keep stress on *pro-BAR*.",
+          "Because *probármelas* is conjugated in the Preterite tense rather than remaining an infinitive.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Count how many syllables follow the stressed syllable *BAR* once you attach *-me* and *-las* (*pro-BÁR-me-las*).",
+          "In Spanish, any word stressed three or more syllables from the end ALWAYS needs a written accent!",
+        ],
+        explanation:
+          "Attaching two pronouns (**me + las**) extends *probar* to four syllables (*pro-BÁR-me-las*), so Spanish adds a written accent on **á** to keep the spoken stress on *BAR*. Forgetting this accent (*probarmelas*) is one of the most frequent Year 9 punctuation slips.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q13",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "shopping-demonstratives",
+        question: "Read the Madrid dialogue: *Cliente: ¿Tiene esta chaqueta de cuero en la talla 38? Dependienta: Lo siento, solo queda la 42, pero tenemos ese abrigo negro en la 38 y tiene un descuento del veinte por ciento.* What is available in size 38?",
+        options: [
+          "The leather jacket with a 20% sales discount.",
+          "The black coat with a 20% sales discount.",
+          "Both the leather jacket and the black coat.",
+          "Neither garment — only size 42 is left in stock.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Notice *Lo siento, solo queda la 42* rejects the first item (*la chaqueta de cuero*).",
+          "Check what comes after *pero tenemos… en la 38*.",
+        ],
+        explanation:
+          "The leather jacket is only left in size 42 (*solo queda la 42*), whereas **ese abrigo negro** (*that black coat*) IS available in size 38 with a 20% discount. Students often skim past *Lo siento* and mistakenly attach the discount to the leather jacket.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q14",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "shopping-demonstratives",
+        question: "In **'Esta sudadera me queda ancha'**, why is **ancha** feminine singular even if a boy is speaking?",
+        options: [
+          "Because the indirect pronoun *me* is always treated as feminine in shopping phrases.",
+          "Because the verb *quedar* forces every following adjective into the feminine form.",
+          "Because omitting *demasiado* makes every Spanish fit adjective feminine by default.",
+          "Because the fit adjective agrees with the garment (*la sudadera*), the subject of *quedar*.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Ask: what is the grammatical subject of *queda*? The person wearing it, or the garment?",
+          "Compare *Esta sudadera me queda ancha* with *Estos zapatos me quedan grandes*.",
+        ],
+        explanation:
+          "Because *quedar* works like *gustar*, the **garment** (*la sudadera*, feminine singular) is the grammatical subject, so the fit adjective (**ancha**) agrees with the garment, never the speaker's gender. Male students often mistakenly write *ancho* to agree with themselves.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "shopping-demonstratives",
+        question: "Choose the sentence where ALL FOUR elements echo masculine plural **zapatos** accurately.",
+        options: [
+          "¿Cuánto cuestan esos zapatos marrones? Me quedan genial, así que me los llevo.",
+          "¿Cuánto cuesta esos zapatos marrones? Me quedan genial, así que me los llevo.",
+          "¿Cuánto cuestan esos zapatos marrónes? Me queda genial, así que me los llevo.",
+          "¿Cuánto cuestan esas zapatos marrones? Me quedan genial, así que me las llevo.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Run the 4-way plural echo check: **cuestan** + **esos** + **marrones** (no accent!) + **quedan** + **me los llevo**.",
+          "Spot the hidden single flaw inside each wrong sentence.",
+        ],
+        explanation:
+          "**¿Cuánto cuestan esos zapatos marrones? Me quedan genial, así que me los llevo** maintains masculine plural across all four shop verbs/pronouns AND drops the accent in **marrones**. The distractors fail on singular *cuesta*, accented *marrónes* + *queda*, and feminine *esas / las*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "outfits-across-tenses",
+        question: "Read: *'Normalmente llevo vaqueros, ayer me puse un traje y el sábado voy a ir de compras.'* Which THREE tenses appear in exact order?",
+        options: [
+          "Preterite → Present → Simple Future",
+          "Present → Simple Future → Immediate Future",
+          "Present → Preterite → Immediate Future",
+          "Immediate Future → Preterite → Present",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Match each verb to its time marker: *Normalmente llevo*, *ayer me puse*, *el sábado voy a ir*.",
+          "Distinguish Immediate Future (*voy a + inf.*) from Simple Future (*iré*).",
+        ],
+        explanation:
+          "**Llevo** is Present (*normally*), **me puse** is Preterite (*yesterday*), and **voy a ir** is Immediate Future (*on Saturday*). A common exam mistake is labelling *voy a ir* as Simple Future instead of Immediate Future.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "outfits-across-tenses",
+        question: "Why do **buscar** and **pagar** change spelling to **busqué** and **pagué** in the *yo* Preterite?",
+        options: [
+          "Because every regular *-ar* verb inserts the letter *u* before the *yo* Preterite ending.",
+          "Because *buscar* and *pagar* are irregular *o → ue* stem-changing verbs in the past.",
+          "Because adding *u* is the only way to tell *yo* Preterite apart from *él/ella* Preterite.",
+          "Because switching *c → qu* and *g → gu* before *-é* keeps the hard *k* and *g* sounds.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Think about Spanish pronunciation of *ce* (soft *th/s*) and *ge* (harsh *h*) vs *que* (*k*) and *gue* (hard *g*).",
+          "It is a purely **sound-preserving** spelling rule before the vowel *e*!",
+        ],
+        explanation:
+          "Before *-é*, *c* would sound like *th/s* and *g* like a harsh *h*, so Spanish switches to **qu** (**busqué**) and **gu** (**pagué**) to preserve the original hard *k* and *g* sounds. Knowing this sound rule also explains why *él/ella* **buscó / pagó** needs NO *u*!",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "outfits-across-tenses",
+        question: "Read Carlos's blog: *'Suelo llevar ropa deportiva, pero la semana pasada pagué cuarenta y cinco euros por una camisa blanca de algodón para la cena familiar. El próximo verano buscaré gangas en las rebajas porque ahorraré dinero.'* Which statement is **TRUE**?",
+        options: [
+          "Carlos usually wears smart cotton shirts for family dinners every week.",
+          "Carlos paid €45 for a white cotton shirt last week and plans to hunt for sales bargains next summer.",
+          "Carlos returned the white cotton shirt because it cost €45 in the winter sales.",
+          "Carlos will spend more money on expensive designer brands next summer.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check all three time frames: habit (*suelo llevar ropa deportiva*), past (*pagué 45 euros*), and future (*buscaré gangas… ahorraré dinero*).",
+          "Decode *cuarenta y cinco* (45) and *ahorraré dinero* (*I will save money*).",
+        ],
+        explanation:
+          "Carlos normally wears sporty clothes, paid **€45** (*cuarenta y cinco euros*) for a white cotton shirt last week, and next summer will look for bargains (*buscaré gangas*) to save money (*ahorraré dinero*). A classic reading trap is confusing *ahorrar* (*save*) with *gastar* (*spend*).",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "outfits-across-tenses",
+        question: "Spot the ONLY pair of sentences with **zero** tense, accent, or spelling errors.",
+        options: [
+          "Ayer pagé treinta euros por una gorra. Mañana me poneré mi chaqueta nueva.",
+          "Ayer pagué treinta euros por una gorra. Mañana me pondre mi chaqueta nueva.",
+          "Ayer pagué treinta euros por una gorra. Mañana me pondré mi chaqueta nueva.",
+          "Ayer pagó treinta euros por una gorra. Mañana me pondré mi chaqueta nueva.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check BOTH sentences: *-gar → -gué* in *yo* Preterite (**pagué**), and irregular Simple Future stem **pondr-** + accented **-é** (**me pondré**).",
+          "Look closely at accents and subject consistency (*yo* in both clauses!).",
+        ],
+        explanation:
+          "**Ayer pagué treinta euros por una gorra. Mañana me pondré mi chaqueta nueva** nails both *-gar → -gué* (**pagué**) and irregular Simple Future **me pondré** with its accent. The distractors fail on *pagé / poneré*, missing accent *pondre*, and *él/ella* *pagó*.",
+      },
+      {
+        id: "clothes-uniform-shopping-m6-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "outfits-across-tenses",
+        question: "Read: *'Ayer devolví las sandalias que compré el lunes porque no me quedaron bien, así que el dependiente me devolvió el dinero en efectivo.'* What happened?",
+        options: [
+          "The customer returned Monday's sandals due to poor fit and received a cash refund.",
+          "The customer exchanged Monday's sandals for a smaller size and paid by card.",
+          "The shop assistant refused to refund the sandals because they were bought on Monday.",
+          "The customer kept the sandals even though they felt slightly too tight.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice *devolver* appears twice: *devolví* (*I returned*) and *el dependiente me devolvió el dinero* (*the assistant gave me back the money*).",
+          "Decode *no me quedaron bien* (*they did not fit me well*) and *en efectivo* (*in cash*).",
+        ],
+        explanation:
+          "**Devolví** (*I returned*), **no me quedaron bien** (*they didn't fit well*), and **me devolvió el dinero en efectivo** (*refunded the money in cash*) describe a full cash return. Students often confuse *devolver* (*return/refund*) with *cambiar* (*exchange for another size*).",
       },
     ],
   },
