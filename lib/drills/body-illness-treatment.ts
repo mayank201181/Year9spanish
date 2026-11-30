@@ -295,11 +295,11 @@ export const drills: Drill[] = [
         const bp = rng.pick(BODY_PARTS);
         const person = rng.pick(POSSESSORS.slice(0, 4));
         const verb = bp.plural ? "dolieron" : "dolió";
-        const core = `${person.lead ? person.lead : ""}${person.lead ? person.iop : person.iop.toLowerCase()} ${verb} ${bp.art} ${bp.noun}`;
+        const core = `${person.lead ? person.lead[0].toLowerCase() + person.lead.slice(1) : ""}${person.lead ? person.iop : person.iop.toLowerCase()} ${verb} ${bp.art} ${bp.noun}`;
         const canon = `Ayer ${core}`;
         const alt = `${core[0].toUpperCase() + core.slice(1)} ayer`;
         return {
-          prompt: `Translate into Spanish (**Preterite**): **Yesterday, ${person.en.toLowerCase()} ${bp.en} hurt.**`,
+          prompt: `Translate into Spanish (**Preterite**): **Yesterday, ${person.lead ? person.en : person.en.toLowerCase()} ${bp.en} hurt.**`,
           answer: { type: "text", accept: [canon, alt], display: canon },
           hint: `Use Preterite of *doler*: singular → *dolió*, plural → *dolieron*.`,
           solution: [
@@ -308,7 +308,7 @@ export const drills: Drill[] = [
           ],
           traps: [
             {
-              spec: { type: "text", accept: [`Ayer ${person.lead ? person.lead : ""}${person.lead ? person.iop : person.iop.toLowerCase()} ${bp.plural ? "duelen" : "duele"} ${bp.art} ${bp.noun}`] },
+              spec: { type: "text", accept: [`Ayer ${person.lead ? person.lead[0].toLowerCase() + person.lead.slice(1) : ""}${person.lead ? person.iop : person.iop.toLowerCase()} ${bp.plural ? "duelen" : "duele"} ${bp.art} ${bp.noun}`] },
               feedback: "*Ayer* calls for the Preterite (**dolió / dolieron**), not Present!",
             },
           ],

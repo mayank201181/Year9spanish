@@ -243,10 +243,12 @@ export const drills: Drill[] = [
         const cForm = c.forms[g.gn];
         const canon = `${g.indef} ${g.noun} ${cForm} ${pat.es}`;
         const alt = `${g.indef} ${g.noun} ${pat.es} ${cForm}`;
+        const isMaterial = pat.en === "cotton" || pat.en === "wool" || pat.en === "leather";
+        const enDesc = isMaterial ? `${c.en} ${pat.en}` : `${pat.en} ${c.en}`;
         const enPhrase =
           g.gn === "ms" || g.gn === "fs"
-            ? `a ${pat.en} ${c.en} ${g.enBare}`
-            : `${pat.en} ${c.en} ${g.enBare}`;
+            ? `a ${enDesc} ${g.enBare}`
+            : `${enDesc} ${g.enBare}`;
         const accept = g.gn === "mp" || g.gn === "fp"
           ? [canon, alt, `${g.noun} ${cForm} ${pat.es}`, `${g.noun} ${pat.es} ${cForm}`]
           : [canon, alt];

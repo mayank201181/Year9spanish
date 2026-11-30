@@ -2096,11 +2096,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Remember the R-Test: no *-r-* right before *-é* = Preterite; full infinitive with *-r-* before *-é* = Simple Future.",
+          "Remember the R-Test: infinitive ending gone before *-é* = Preterite; whole infinitive kept before *-é* = Simple Future.",
           "Verify that BOTH forms are *yo* (not *él/ella*!) and that Preterite comes FIRST.",
         ],
         explanation:
-          "**estudié / estudiaré** puts *yo* Preterite (**estudié**, no *-r-* before *-é*) first and *yo* Simple Future (**estudiaré**, full infinitive + *-é*) second. Distractors flip the order (*estudiaré / estudié*), use present (*bebo*), or shift to *él/ella* (*estudió / estudiará*).",
+          "**estudié / estudiaré** puts *yo* Preterite (**estudié**, infinitive ending gone before *-é*) first and *yo* Simple Future (**estudiaré**, full infinitive + *-é*) second. Distractors flip the order (*estudiaré / estudié*), use present (*bebo*), or shift to *él/ella* (*estudió / estudiará*).",
       },
       {
         id: "four-tenses-grammar-m5-q19",

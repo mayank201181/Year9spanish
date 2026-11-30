@@ -220,7 +220,7 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 3,
       hints: [
-        "Check the R-Test: *visité* (no *r* before *-é* = past) vs *visitaré* (full infinitive + *-é* = future).",
+        "Check the R-Test: *visité* (infinitive ending gone before *-é* = past) vs *visitaré* (full infinitive + *-é* = future).",
         "Verify both verbs are in the *yo* form ('I').",
       ],
       explanation: "**Ayer visité el castillo y el año que viene visitaré el museo.** pairs *yo* preterite **visité** with *yo* simple future **visitaré**.",

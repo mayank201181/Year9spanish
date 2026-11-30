@@ -514,7 +514,7 @@ export const morePapers: Paper[] = [
             keywords: ["hablo sobre", "hablo de"],
           },
           {
-            point: "Sentence 3: Preterite *yo* **compré** (no *-r-* before *-é*).",
+            point: "Sentence 3: Preterite *yo* **compré** (the infinitive's *-ar-* has gone before *-é*).",
             keywords: ["compre"],
           },
           {
@@ -524,7 +524,7 @@ export const morePapers: Paper[] = [
         ],
         hints: [
           "Contrast Sentence 1 (**hablo**, Present *yo*, no accent) with Sentence 2 (**habló**, Preterite *ella*, accent on *ó*!).",
-          "Apply the R-Test on Sentences 3 and 4: **compré** (no *-r-* = I bought) vs **compraré** (full infinitive + *-é* = I will buy).",
+          "Apply the R-Test on Sentences 3 and 4: **compré** (infinitive ending gone = I bought) vs **compraré** (full infinitive + *-é* = I will buy).",
         ],
         commonError:
           "Omitting the accent on *habló* (turning it into present *I speak*) or chopping *-ar* off *comprar* in Sentence 4 (*✗ compré* instead of **compraré**).",

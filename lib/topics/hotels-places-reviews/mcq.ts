@@ -566,7 +566,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "writing-hotel-reviews",
         strategy: "Use por un lado… por otro lado… to balance ideas",
         question:
-          "Complete this balanced review sentence: *___, la habitación era muy espaciosa; ___, hacía demasiado ruido por la noche.*",
+          "Complete this balanced review sentence: *___, la habitación era muy espaciosa; ___, había demasiado ruido por la noche.*",
         options: [
           "Por un lado … por otro lado",
           "Porque … además",
@@ -764,7 +764,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "booking-and-problems",
         strategy: "Read reception dialogue for resolution",
         question:
-          "Read the dialogue:\n— *Huésped: Disculpe, hace demasiado ruido en mi habitación porque está al lado del ascensor. Quiero cambiar de habitación.*\n— *Recepcionista: Lo siento mucho. Le doy la llave de una habitación más tranquila en la tercera planta sin coste adicional.*\n\nHow does the receptionist solve the problem?",
+          "Read the dialogue:\n— *Huésped: Disculpe, hay demasiado ruido en mi habitación porque está al lado del ascensor. Quiero cambiar de habitación.*\n— *Recepcionista: Lo siento mucho. Le doy la llave de una habitación más tranquila en la tercera planta sin coste adicional.*\n\nHow does the receptionist solve the problem?",
         options: [
           "By repairing the noisy lift immediately.",
           "By giving the guest a quieter room on the third floor for free.",
@@ -972,7 +972,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "writing-hotel-reviews",
         strategy: "Compare two conflicting guest reviews",
         question:
-          "Read two reviews of *Hostal Sol*:\n- **Ana (★★★★☆):** *«Habitaciones limpias, desayuno excelente y muy cerca del museo. Solo el ascensor era lento.»*\n- **Pablo (★★☆☆☆):** *«El personal fue amable, pero mi habitación era pequeña y hacía demasiado ruido por la calle.»*\n\nWhich detail is ONLY criticised by Pablo?",
+          "Read two reviews of *Hostal Sol*:\n- **Ana (★★★★☆):** *«Habitaciones limpias, desayuno excelente y muy cerca del museo. Solo el ascensor era lento.»*\n- **Pablo (★★☆☆☆):** *«El personal fue amable, pero mi habitación era pequeña y había demasiado ruido por la calle.»*\n\nWhich detail is ONLY criticised by Pablo?",
         options: [
           "The slowness of the lift.",
           "The distance from the museum.",
@@ -985,7 +985,7 @@ export const mcqPapers: Paper[] = [
           "Notice Ana mentions the slow lift, NOT street noise.",
         ],
         explanation:
-          "Pablo complains that his room was small and **hacía demasiado ruido por la calle** (there was too much noise from the street), whereas Ana only mentions the slow lift.",
+          "Pablo complains that his room was small and **había demasiado ruido por la calle** (there was too much noise from the street), whereas Ana only mentions the slow lift.",
       },
       {
         id: "hotels-places-reviews-m3-q05",
@@ -1836,21 +1836,21 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "warmup",
         guideRef: "booking-and-problems",
-        strategy: "Use hacer / haber with ruido for hotel noise complaints",
+        strategy: "Use hay with ruido for hotel noise complaints",
         question:
           "How do you complain naturally in Spanish that *It is too noisy*?",
         options: [
-          "Hace demasiado ruido.",
+          "Hay demasiado ruido.",
           "Es demasiado ruido.",
           "Está demasiada ruido.",
           "Falta demasiado ruido.",
         ],
         answerIndex: 0,
         hints: [
-          "Spanish pairs **ruido** (*noise*) with *hacer* or *haber*, not *ser* or *estar*.",
+          "Spanish says *there is* too much noise: **ruido** goes with *haber* (*hay*), not *ser* or *estar*.",
         ],
         explanation:
-          "**Hace demasiado ruido** (or *Hay demasiado ruido*) is the authentic Spanish expression for *It is too noisy*. Translating English *It is* literally with *es* or *está* is a frequent student mistake.",
+          "**Hay demasiado ruido** is the authentic Spanish expression for *It is too noisy*. Translating English *It is* literally with *es* or *está* is a frequent student mistake.",
       },
       {
         id: "hotels-places-reviews-m5-q04",

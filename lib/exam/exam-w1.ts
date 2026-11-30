@@ -777,7 +777,7 @@ export const paper: ExamPaper = {
       question:
         "You are at reception in a Spanish hotel. Write a polite **3-line dialogue turn in Spanish** to:\n- Ask politely to book a room specifying the room type and number of nights\n- Ask how much it costs per night\n- Politely report one room problem (e.g. broken lift, noise, or no hot water)",
       modelAnswer:
-        "Buenas tardes, quisiera reservar una habitación doble para dos noches, por favor. ¿Cuánto cuesta por noche con desayuno incluido? Además, perdone, el aire acondicionado no funciona y hace demasiado ruido.",
+        "Buenas tardes, quisiera reservar una habitación doble para dos noches, por favor. ¿Cuánto cuesta por noche con desayuno incluido? Además, perdone, el aire acondicionado no funciona y hay demasiado ruido.",
       markScheme: [
         {
           point: "Polite booking request specifying room type and duration",

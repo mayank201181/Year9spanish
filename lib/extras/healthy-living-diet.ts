@@ -50,6 +50,6 @@ export const extras: TopicExtras = {
   history: {
     title: "The Seven Countries Study & Spain's Mediterranean Secret",
     story:
-      "In the late 1950s, nutrition researcher Ancel Keys launched the landmark **Seven Countries Study** to investigate why heart disease rates varied so dramatically around the world. His team discovered that communities across Spain and the Mediterranean basin enjoyed remarkably strong heart health despite eating generous amounts of **aceite de oliva** (olive oil). The secret wasn't a single 'magic food', but a whole lifestyle: **comida casera** rich in *verduras, legumbres, frutos secos* and *pescado azul*, minimal processed sugar, daily walking (*el paseo*) and unhurried shared meals that reduced chronic **estrés**.",
+      "In the late 1950s, nutrition researcher Ancel Keys launched the landmark **Seven Countries Study** to investigate why heart disease rates varied so dramatically around the world. Spain was not one of the seven countries, but his team discovered that Mediterranean communities in Greece and Italy — whose traditional diet closely resembles Spain's — enjoyed remarkably strong heart health despite eating generous amounts of **aceite de oliva** (olive oil). The secret wasn't a single 'magic food', but a whole lifestyle: **comida casera** rich in *verduras, legumbres, frutos secos* and *pescado azul*, minimal processed sugar, daily walking (*el paseo*) and unhurried shared meals that reduced chronic **estrés**.",
   },
 };

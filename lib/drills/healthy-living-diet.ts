@@ -27,7 +27,7 @@ const DIET_PHRASES_T1: readonly DietHabitItem[] = [
   { es: "comer pan integral", en: "to eat wholemeal bread", hint: "'Wholemeal bread' = *pan integral*." },
   { es: "mantenerse en forma", en: "to keep fit", hint: "Reflexive verb *mantenerse* + *en forma*." },
   { es: "evitar demasiada grasa", en: "to avoid too much fat", trapEs: "evitar demasiado grasa", trapFeedback: "*La grasa* is feminine: **demasiada grasa**!", hint: "Agree *demasiada* with feminine *grasa*." },
-  { es: "evitar demasiado azúcar", en: "to avoid too much sugar", trapEs: "evitar demasiada azúcar", trapFeedback: "*El azúcar* is masculine singular: **demasiado azúcar**!", hint: "Masculine *azúcar* takes *demasiado*." },
+  { es: "evitar demasiado azúcar", en: "to avoid too much sugar", trapEs: "evitar demasiada azúcar", trapFeedback: "Use masculine **demasiado azúcar** (*el azúcar* — the form you are taught)!", hint: "Masculine *azúcar* takes *demasiado*." },
 ];
 
 interface QuantifierItem {
@@ -247,7 +247,7 @@ export const drills: Drill[] = [
     guideRef: "giving-health-advice",
     generate(rng: Rng, tier: 1 | 2 | 3) {
       const action = rng.pick(ADVICE_ACTIONS);
-      const matchingFrames = ADVICE_FRAMES.filter((f) => f.positive === action.healthy);
+      const matchingFrames = ADVICE_FRAMES.filter((f) => f.positive === action.healthy && !(action.infTu && (f.es === "Se debe" || f.es === "No se debe")));
       const framePool =
         tier === 1
           ? matchingFrames.filter((f) => f.es === "Se debe" || f.es === "No se debe" || f.es === "Hay que" || f.es === "No hay que")

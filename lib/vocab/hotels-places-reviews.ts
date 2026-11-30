@@ -106,7 +106,7 @@ export const vocab: VocabGroup[] = [
       { es: "está roto", en: "it is broken", note: "uses estar; agrees: rota, rotos, rotas" },
       { es: "está sucia", en: "it is dirty (feminine)", note: "la habitación está sucia" },
       { es: "el agua caliente", en: "the hot water", note: "no hay agua caliente" },
-      { es: "el ruido", en: "the noise", note: "hace demasiado ruido" },
+      { es: "el ruido", en: "the noise", note: "hay demasiado ruido" },
       { es: "demasiado ruido", en: "too much noise" },
       { es: "falta una toalla", en: "a towel is missing", note: "plural: faltan toallas" },
       { es: "no hay jabón", en: "there is no soap" },

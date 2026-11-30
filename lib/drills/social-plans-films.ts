@@ -315,7 +315,7 @@ export const drills: Drill[] = [
         const fullAns = `${neg}${answerStr}`;
         const fullAccept = acceptSet.map((a) => `${neg}${a}`);
         return {
-          prompt: `Complete the excuse for **${PERSON_LABEL[person]}** using *${neg}${modal.inf}${modal.needsQue ? " que" : ""}* + *${action.es}* (${neg ? "not " : ""}${modal.en} ${action.en}):`,
+          prompt: `Complete the excuse for **${PERSON_LABEL[person]}** using *${neg}${modal.inf}${modal.needsQue ? " que" : ""}* + *${action.es}* (${neg ? (modal.inf === "poder" ? "cannot" : "do not want to") : modal.en} ${action.en}):`,
           answer: { type: "text", accept: fullAccept, display: fullAns },
           traps: [
             {

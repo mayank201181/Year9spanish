@@ -78,7 +78,7 @@ export const TOPIC_META: TopicMeta[] = [
       {
         id: "booking-and-problems",
         heading: "Booking a Room & Complaining About Problems",
-        covers: "Polite booking dialogues (Quisiera reservar una habitación para dos noches; ¿Cuánto cuesta por noche?); complaining politely about disasters (el ascensor no funciona, la habitación está sucia, hace demasiado ruido, no hay agua caliente).",
+        covers: "Polite booking dialogues (Quisiera reservar una habitación para dos noches; ¿Cuánto cuesta por noche?); complaining politely about disasters (el ascensor no funciona, la habitación está sucia, hay demasiado ruido, no hay agua caliente).",
       },
       {
         id: "writing-hotel-reviews",

@@ -48,7 +48,7 @@ const SE_PUEDE_TASKS: ReadonlyArray<{ en: string; es: string; trap: string; tip:
   { en: "you cannot take photos", es: "no se puede sacar fotos", trap: "no se puede sacas fotos", tip: "Negative impersonal: **no se puede + infinitive**." },
 ];
 
-const ACCOM_VOCAB: ReadonlyArray<{ en: string; es: string; trap?: string; tip: string }> = [
+const ACCOM_VOCAB: ReadonlyArray<{ en: string; es: string; alt?: string[]; trap?: string; tip: string }> = [
   { en: "a five-star hotel", es: "un hotel de cinco estrellas", trap: "un hotel cinco estrellas", tip: "Include **de**: *un hotel de cinco estrellas*." },
   { en: "a youth hostel", es: "un albergue juvenil", trap: "una albergue juvenil", tip: "*Albergue* is masculine (**un albergue juvenil**)." },
   { en: "a campsite", es: "un camping", trap: "una camping", tip: "*Camping* is masculine (**un camping**)." },
@@ -65,7 +65,7 @@ const ACCOM_VOCAB: ReadonlyArray<{ en: string; es: string; trap?: string; tip: s
   { en: "full board", es: "pensión completa", trap: "media pensión", tip: "*Pensión completa* = full board (all three meals)." },
   { en: "bed and breakfast", es: "alojamiento y desayuno", trap: "media pensión", tip: "B&B in Spanish = **alojamiento y desayuno**." },
   { en: "the heated swimming pool", es: "la piscina climatizada", trap: "la piscina climatizado", tip: "Feminine agreement: **climatizada**." },
-  { en: "free Wi-Fi", es: "wifi gratis", tip: "Standard hotel phrase: **wifi gratis** (or *el wifi gratis*)." },
+  { en: "free Wi-Fi", es: "wifi gratis", alt: ["el wifi gratis", "wifi gratuito", "el wifi gratuito"], tip: "Standard hotel phrase: **wifi gratis** (or *el wifi gratis*)." },
   { en: "the air conditioning", es: "el aire acondicionado", trap: "la aire acondicionado", tip: "*El aire acondicionado* is masculine." },
 ];
 
@@ -134,7 +134,7 @@ const BOOKING_TRANSLATIONS: ReadonlyArray<{ en: string; accept: string[]; trap?:
   { en: "How much does it cost per night?", accept: ["¿Cuánto cuesta por noche?", "Cuánto cuesta por noche"], trap: "¿Cuánto cuesta para noche?", trapMsg: "Use **por noche** for price per night!", tip: "**¿Cuánto cuesta por noche?**" },
   { en: "Is breakfast included?", accept: ["¿Está incluido el desayuno?", "Está incluido el desayuno"], trap: "¿Es incluido el desayuno?", trapMsg: "Use *estar*: **¿Está incluido el desayuno?**", tip: "**¿Está incluido el desayuno?**" },
   { en: "Does it have sea views?", accept: ["¿Tiene vistas al mar?", "Tiene vistas al mar"], trap: "¿Tiene vistas a el mar?", trapMsg: "Contract *a + el* to **al mar**.", tip: "**¿Tiene vistas al mar?**" },
-  { en: "Is there free Wi-Fi?", accept: ["¿Hay wifi gratis?", "Hay wifi gratis"], trap: "¿Está wifi gratis?", trapMsg: "*Is there…?* uses **¿Hay…?**", tip: "**¿Hay wifi gratis?**" },
+  { en: "Is there free Wi-Fi?", accept: ["¿Hay wifi gratis?", "Hay wifi gratis", "¿Hay wifi gratuito?", "Hay wifi gratuito"], trap: "¿Está wifi gratis?", trapMsg: "*Is there…?* uses **¿Hay…?**", tip: "**¿Hay wifi gratis?**" },
   { en: "What time is breakfast served?", accept: ["¿A qué hora se sirve el desayuno?", "A qué hora se sirve el desayuno"], trap: "¿Qué hora se sirve el desayuno?", trapMsg: "*At what time?* requires **¿A qué hora…?**", tip: "**¿A qué hora se sirve el desayuno?**" },
   { en: "Excuse me, I have a problem.", accept: ["Perdone, tengo un problema", "Perdone, tengo un problema.", "Disculpe, tengo un problema", "Disculpe, tengo un problema."], trap: "Perdone, tengo una problema", trapMsg: "*Problema* is masculine (**un problema**).", tip: "**Perdone, tengo un problema.**" },
   { en: "The lift does not work.", accept: ["El ascensor no funciona", "El ascensor no funciona."], trap: "El ascensor no funcionan", trapMsg: "Singular *el ascensor* takes **no funciona**.", tip: "**El ascensor no funciona.**" },
@@ -194,7 +194,22 @@ const REVIEW_ADJS: ReadonlyArray<{ base: string; en: string; ms: string; fs: str
   { base: "lujoso", en: "luxurious", ms: "lujoso", fs: "lujosa", mp: "lujosos", fp: "lujosas" },
   { base: "caro", en: "expensive", ms: "caro", fs: "cara", mp: "caros", fp: "caras" },
   { base: "maleducado", en: "rude", ms: "maleducado", fs: "maleducada", mp: "maleducados", fp: "maleducadas" },
+  { base: "impresionante", en: "impressive", ms: "impresionante", fs: "impresionante", mp: "impresionantes", fp: "impresionantes" },
 ];
+
+/** Adjectives that make sense with each review noun (avoids pairs like "los precios fueron maleducados"). */
+const REVIEW_FIT: Readonly<Record<string, readonly string[]>> = {
+  "El hotel": ["limpio", "sucio", "cómodo", "acogedor", "ruidoso", "lujoso", "caro", "impresionante"],
+  "La casa rural": ["limpio", "sucio", "cómodo", "espacioso", "luminoso", "acogedor", "ruidoso", "lujoso", "caro"],
+  "La habitación": ["limpio", "sucio", "cómodo", "espacioso", "luminoso", "acogedor", "ruidoso", "lujoso", "caro"],
+  "Las habitaciones": ["limpio", "sucio", "cómodo", "espacioso", "luminoso", "acogedor", "ruidoso", "lujoso", "caro"],
+  "El personal": ["maleducado"],
+  "El albergue juvenil": ["limpio", "sucio", "cómodo", "acogedor", "ruidoso", "caro"],
+  "Las vistas": ["impresionante"],
+  "El camping": ["limpio", "sucio", "cómodo", "ruidoso", "caro"],
+  "Los precios": ["caro"],
+  "La piscina": ["limpio", "sucio", "ruidoso", "lujoso", "caro", "impresionante"],
+};
 
 const REVIEW_CLOZE: ReadonlyArray<{
   prompt: string;
@@ -306,7 +321,7 @@ export const drills: Drill[] = [
         const item = rng.pick(ACCOM_VOCAB);
         return {
           prompt: `Translate this accommodation / room phrase into Spanish: **${item.en}**`,
-          answer: { type: "text", accept: [item.es], display: item.es },
+          answer: { type: "text", accept: [item.es, ...(item.alt ?? [])], display: item.es },
           hint: "Check gender (*un / una / el / la*), accents (*habitación, balcón, pensión*), and contractions (*al mar*).",
           traps: item.trap ? [{ spec: { type: "text" as const, accept: [item.trap] }, feedback: item.tip }] : undefined,
           solution: [item.tip, `Answer: **${item.es}**`],
@@ -452,7 +467,7 @@ export const drills: Drill[] = [
 
       if (tier === 2) {
         const n = rng.pick(REVIEW_NOUNS);
-        const adj = rng.pick(REVIEW_ADJS);
+        const adj = rng.pick(REVIEW_ADJS.filter((a) => REVIEW_FIT[n.noun]?.includes(a.base) ?? true));
         const adjForm = adj[n.gen];
         const ans = `${n.verb} ${adjForm}`;
         const wrongVerb = n.verb === "fue" ? "fueron" : "fue";

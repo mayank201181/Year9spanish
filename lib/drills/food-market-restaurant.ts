@@ -238,7 +238,8 @@ export const drills: Drill[] = [
       }
 
       // Tier 3: Odio / Prefiero / negative plural + agreeing adjective
-      const mode = rng.pick(["odio", "no-me-gusta", "encanta"] as const);
+      const negativeAdj = food.adjEn === "disgusting" || food.adjEn === "salty";
+      const mode: "odio" | "no-me-gusta" | "encanta" = negativeAdj ? rng.pick(["odio", "no-me-gusta"] as const) : "encanta";
       const ser = food.plural ? "son" : "es";
       const beEn = food.plural ? "they are" : "it is";
       const enOp = mode === "odio" ? "I hate" : mode === "no-me-gusta" ? "I don't like" : "I really love";
@@ -400,7 +401,7 @@ export const drills: Drill[] = [
       const lowerFirst = c.es.charAt(0).toLowerCase() + c.es.slice(1);
       const ans = `Perdone, ${lowerFirst}`;
       return {
-        prompt: `Address the waiter formally with *Perdone* and translate: **Excuse me, ${c.en.charAt(0).toLowerCase() + c.en.slice(1)}.**`,
+        prompt: `Address the waiter formally with *Perdone* and translate: **Excuse me, ${/^I\b/.test(c.en) ? c.en : c.en.charAt(0).toLowerCase() + c.en.slice(1)}.**`,
         answer: {
           type: "text",
           accept: [ans, `${ans}.`, `Perdone ${lowerFirst}`],
