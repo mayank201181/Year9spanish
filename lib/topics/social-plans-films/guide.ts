@@ -227,7 +227,7 @@ export const guide: TopicGuide = {
         problem:
           "Look carefully at the verbs and adjective endings in these two opinions:\n\n1. *Me **encanta** el cine español porque es **divertido** y **original**.*\n2. *Me **encantan** las películas de terror porque son **emocionantes** pero **espantosas**.*\n\nWhy did *encanta* become *encantan*, why did *espantosas* add **-as**, and why did *emocionantes* only add **-s** (not *-as*)?",
         idea:
-          "With **gustar / encantar / interesar**, the verb agrees with the thing liked: singular (*el cine*) → **encanta**; plural (*las películas*) → **encantan**. Adjectives ending in **-o** (*divertido, espantoso*) have 4 forms (*-o/-a/-os/-as*), whereas adjectives ending in **-e** (*emocionante, interesante*) or a consonant (*original*) don't change for feminine — they simply add **-s** or **-es** in the plural!",
+          "With **gustar / encantar / interesar**, the verb agrees with the thing liked: singular (*el cine*) → **encanta**; plural (*las películas*) → **encantan**. Adjectives ending in **-o** (*divertido, espantoso*) have 4 forms (*-o/-a/-os/-as*), whereas adjectives ending in **-e** (*emocionante, interesante*) or most consonants (*original*) don't change for feminine (exception: *-or* adjectives such as *conmovedor → conmovedora*) — they simply add **-s** or **-es** in the plural!",
       },
       body:
         "Talking about films in Year 9 means going well beyond *es buena*. Build a sharp vocabulary of **genres**, **cinema elements**, and **justified opinions**.\n\n" +
@@ -237,7 +237,7 @@ export const guide: TopicGuide = {
         "|---|---|---|\n" +
         "| *una película de acción* (action) | *una película romántica* (romantic) | *una comedia* (comedy) |\n" +
         "| *una película de terror* (horror) | *una película histórica* (historical) | *un documental* (documentary) |\n" +
-        "| *una película de ciencia ficción* (sci-fi) | *una película cómica* (comic) | *una película de dibujos animados* (cartoon) |\n" +
+        "| *una película de ciencia ficción* (sci-fi) | *una película cómica* (comic) | *unos dibujos animados* (cartoon) |\n" +
         "| *una película de animación* (animation) | *una película policiaca* (detective/crime) | *una serie* (TV series) |\n" +
         "| *una película de aventuras* (adventure) | *una película musical* (musical) | *un cortometraje* (short film) |\n\n" +
         "### 2. Cinema features & justified adjectives\n" +

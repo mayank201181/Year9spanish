@@ -17,7 +17,7 @@ export const extras: TopicExtras = {
       materials: ["A partner (or two coloured pens on paper)", "A timer set to 2 minutes"],
       steps: [
         "Player A starts by writing a complete Spanish invitation (*¿Quieres / Te gustaría…?* + day + time + place with *delante del / enfrente de la*).",
-        "Player B MUST decline politely on their first reply (*Lo siento, no puedo porque tengo que…* + infinitive) AND suggest a new day or time (*¿Qué tal…?*",
+        "Player B MUST decline politely on their first reply (*Lo siento, no puedo porque tengo que…* + infinitive) AND suggest a new day or time (*¿Qué tal…?*).",
         "Player A checks the time, adjusts the meeting point, and replies with an enthusiastic acceptance (*¡Vale, qué buena idea! Nos vemos…*).",
         "Swap roles and audit each other's messages for *al / del*, *a la una* vs *a las*, inverted *¿ ¡*, and infinitives after *tengo que*.",
       ],

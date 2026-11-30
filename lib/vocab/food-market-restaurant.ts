@@ -126,7 +126,7 @@ export const vocab: VocabGroup[] = [
     items: [
       { es: "delicioso", en: "delicious", note: "Agrees in gender/number: delicioso/a/os/as." },
       { es: "rico", en: "tasty, yummy (for food)", note: "¡Qué rico! = How tasty!" },
-      { es: "sabroso", en: "flavourful, savoury" },
+      { es: "sabroso", en: "flavourful, tasty" },
       { es: "picante", en: "spicy", note: "Same form for masc/fem singular; plural: picantes." },
       { es: "salado", en: "salty" },
       { es: "dulce", en: "sweet", note: "Same form for masc/fem singular; plural: dulces." },

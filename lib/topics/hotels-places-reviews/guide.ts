@@ -311,7 +311,7 @@ Always open politely (**Perdone… / Disculpe…**) before stating the problem a
 | **La habitación está sucia.** | The room is dirty. | *estar* + agreeing adjective (*sucia*) |
 | **El aire acondicionado está roto.** | The air conditioning is broken. | *estar* + *roto / rota* |
 | **No hay agua caliente.** | There is no hot water. | *no hay* + noun (no *ningún* needed!) |
-| **Hace demasiado ruido.** | It is too noisy. | *hay / hace demasiado ruido* |
+| **Hay demasiado ruido.** | It is too noisy. | *hay / hace demasiado ruido* |
 | **Falta una toalla / Faltan toallas.** | A towel is missing / Towels are missing. | *falta* (sg.) vs *faltan* (pl.) |
 | **Las sábanas están sucias.** | The sheets are dirty. | plural *están* + fem. pl. *sucias* |
 | **El personal es maleducado.** | The staff is rude. | *el personal* is SINGULAR (*es*)! |
@@ -403,7 +403,7 @@ Always open politely (**Perdone… / Disculpe…**) before stating the problem a
       whyItWorks:
         "**Faltar** (*to be missing*) works backwards just like **gustar**: the missing item is the grammatical subject! So one missing towel takes singular **falta** (*falta una toalla*), while multiple missing towels take plural **faltan** (*faltan toallas*).",
       thinkDeeper:
-        "Why do we say *el agua caliente* (using **el**, NOT *la*), yet *caliente* and *agua fría* (using feminine **fría**)? Clue: say *la agua* aloud quickly and listen to the two stressed *a* sounds colliding!",
+        "Why do we say *el agua caliente* (using **el**, NOT *la*), yet *el agua fría* (with the adjective still in the feminine: **fría**)? Clue: say *la agua* aloud quickly and listen to the two stressed *a* sounds colliding!",
     },
 
     // -----------------------------------------------------------------------

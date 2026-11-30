@@ -51,7 +51,7 @@ interface SymptomEntry {
 const SYMPTOMS_T1: readonly SymptomEntry[] = [
   { prompt: "I have a fever.", accept: ["Tengo fiebre", "Yo tengo fiebre"], hint: "Use *tener* + noun (no *una*).", steps: ["*Fiebre* is a noun → **Tengo fiebre**."], trap: { accept: ["Estoy fiebre"], feedback: "Use **tener** (not *estar*) with symptom nouns: **Tengo fiebre**." } },
   { prompt: "I have a cough.", accept: ["Tengo tos", "Yo tengo tos"], hint: "Use *tener* + noun (no *una*).", steps: ["*Tos* is a noun → **Tengo tos**."], trap: { accept: ["Estoy tos"], feedback: "Use **tener** with *tos*: **Tengo tos**." } },
-  { prompt: "I have the flu.", accept: ["Tengo gripe", "Yo tengo gripe"], hint: "Use *tener* + *gripe*.", steps: ["Flu = *gripe* → **Tengo gripe**."] },
+  { prompt: "I have the flu.", accept: ["Tengo gripe", "Yo tengo gripe", "Tengo la gripe", "Yo tengo la gripe"], hint: "Use *tener* + *gripe*.", steps: ["Flu = *gripe* → **Tengo gripe**."] },
   { prompt: "I have a heavy cold (using *tener*).", accept: ["Tengo catarro", "Tengo un resfriado", "Yo tengo catarro", "Yo tengo un resfriado"], hint: "Use *tener catarro* or *tener un resfriado*.", steps: ["Heavy cold with *tener* → **Tengo catarro**."] },
   { prompt: "I feel nauseous (using *tener*).", accept: ["Tengo náuseas", "Yo tengo náuseas"], hint: "Use *tener* + plural noun with an accent on the first *a*.", steps: ["Nausea = *náuseas* (accent on **á**) → **Tengo náuseas**."] },
   { prompt: "I have the chills.", accept: ["Tengo escalofríos", "Yo tengo escalofríos"], hint: "Mind the accent on *í* inside *escalofríos*.", steps: ["Chills = *escalofríos* → **Tengo escalofríos**."] },

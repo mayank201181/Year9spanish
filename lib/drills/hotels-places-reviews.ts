@@ -65,8 +65,8 @@ const ACCOM_VOCAB: ReadonlyArray<{ en: string; es: string; trap?: string; tip: s
   { en: "full board", es: "pensión completa", trap: "media pensión", tip: "*Pensión completa* = full board (all three meals)." },
   { en: "bed and breakfast", es: "alojamiento y desayuno", trap: "media pensión", tip: "B&B in Spanish = **alojamiento y desayuno**." },
   { en: "the heated swimming pool", es: "la piscina climatizada", trap: "la piscina climatizado", tip: "Feminine agreement: **climatizada**." },
-  { en: "free Wi-Fi", es: "wifi gratis", trap: "wifi gratuito", tip: "Standard hotel phrase: **wifi gratis** (or *el wifi gratis*)." },
-  { en: "air conditioning", es: "el aire acondicionado", trap: "la aire acondicionado", tip: "*El aire acondicionado* is masculine." },
+  { en: "free Wi-Fi", es: "wifi gratis", tip: "Standard hotel phrase: **wifi gratis** (or *el wifi gratis*)." },
+  { en: "the air conditioning", es: "el aire acondicionado", trap: "la aire acondicionado", tip: "*El aire acondicionado* is masculine." },
 ];
 
 const HOTEL_VERBS: ReadonlyArray<{ inf: string; en: string }> = [
@@ -123,7 +123,7 @@ const COMPLAINT_ITEMS: ReadonlyArray<{
   { prompt: "Complete (*is broken*, fem.): *La ducha ___.*", accept: ["está rota"], trap: "está roto", trapMsg: "*La ducha* is feminine → **está rota**.", tip: "Feminine agreement: **está rota**." },
   { prompt: "Complete (*is dirty*, fem.): *La habitación ___.*", accept: ["está sucia"], trap: "es sucia", trapMsg: "Temporary dirtiness uses *estar*: **está sucia**.", tip: "*Estar* + fem. *sucia* → **está sucia**." },
   { prompt: "Complete (*are dirty*, fem. pl.): *Las sábanas ___.*", accept: ["están sucias"], trap: "son sucias", trapMsg: "Plural temporary dirtiness uses *estar*: **están sucias**.", tip: "**están sucias**." },
-  { prompt: "Complete (*too much noise*): *Por la noche hace ___.*", accept: ["demasiado ruido"], trap: "muy ruido", trapMsg: "*Ruido* is a noun → **demasiado ruido**.", tip: "**demasiado ruido** = too much noise." },
+  { prompt: "Complete (*too much noise*): *Por la noche hay ___.*", accept: ["demasiado ruido"], trap: "muy ruido", trapMsg: "*Ruido* is a noun → **demasiado ruido**.", tip: "**demasiado ruido** = too much noise." },
   { prompt: "Complete (*to change rooms*): *Quiero ___, por favor.*", accept: ["cambiar de habitación"], trap: "cambiar habitación", trapMsg: "Include **de**: **cambiar de habitación**.", tip: "Set phrase: **cambiar de habitación**." },
   { prompt: "Complete (*to speak with the manager*): *Quiero ___.*", accept: ["hablar con el director", "hablar con la directora"], trap: "hablar a el director", trapMsg: "Use *con*: **hablar con el director**.", tip: "**hablar con el director**." },
   { prompt: "Complete (*is breakfast included?*): *¿___ el desayuno?*", accept: ["Está incluido"], trap: "Es incluido", trapMsg: "Use *estar*: **¿Está incluido el desayuno?**", tip: "**Está incluido**." },
@@ -152,7 +152,7 @@ const OPINION_VERBS: ReadonlyArray<{ inf: string; en: string; sg: string; pl: st
   { inf: "encantar", en: "to love / delight", sg: "encantó", pl: "encantaron" },
   { inf: "gustar", en: "to like / please", sg: "gustó", pl: "gustaron" },
   { inf: "decepcionar", en: "to disappoint", sg: "decepcionó", pl: "decepcionaron" },
-  { inf: "parecer", en: "to seem", sg: "pareció", pl: "parecieron" },
+  { inf: "impresionar", en: "to impress", sg: "impresionó", pl: "impresionaron" },
 ];
 
 const OPINION_NOUNS: ReadonlyArray<{ es: string; plural: boolean }> = [

@@ -17,7 +17,7 @@ export const guide: TopicGuide = {
       heading: "Balanced Diet & Healthy vs Unhealthy Habits",
       discovery: {
         problem:
-          "Compare these two sentences about lifestyle:\n- *Para llevar una vida sana, como **cinco raciones de fruta y verdura** y bebo **mucha agua**.*\n- *Evito **la comida basura**, **la grasa** y **los refrescos azucarados** porque son **poco saludables**.*\n\nNotice how *mucho/a/os/as* changes before *agua* vs *dulces*, and notice why Spanish says *cinco raciones de fruta* (singular!) without *la*!",
+          "Compare these two sentences about lifestyle:\n- *Para llevar una vida sana, como **cinco raciones de fruta y verdura** y bebo **mucha agua**.*\n- *Evito **la comida basura**, **la grasa** y **los refrescos azucarados** porque son **poco saludables**.*\n\nNotice how *mucho/a/os/as* agrees with feminine *agua*, and notice why Spanish says *cinco raciones de fruta* (singular!) without *la*!",
         idea:
           "(1) **Agua** is feminine, so 'a lot of water' is ***mucha* agua** (NOT *mucho agua*!), whereas 'many sweets' is ***muchos* dulces**. (2) After *raciones de* (just like market quantities!), Spanish drops the article and uses *fruta y verdura* in singular as food categories!",
       },
@@ -462,7 +462,7 @@ Open your paragraph with what went wrong recently:
     formulas: [
       { name: "Five-a-Day Balanced Diet", formula: "Como cinco raciones de fruta y verdura y bebo mucha agua.", note: "Plural raciones has no accent; mucha agrees with fem. agua." },
       { name: "Impersonal Rule", formula: "Se debe / No se debe + [INFINITIVE]", note: "Never conjugate the second verb!" },
-      { name: "Impersonal Necessity", formula: "Hay que / No hay que + [INFINITIVE]", note: "Always hay que (never cambios for person)." },
+      { name: "Impersonal Necessity", formula: "Hay que / No hay que + [INFINITIVE]", note: "Always hay que (never changes for person)." },
       { name: "Personal Polite Advice", formula: "Deberías / No deberías + [INFINITIVE]", note: "Accent on í; reflexive -se becomes -te (deberías acostarte)." },
       { name: "Value Judgement Advice", formula: "Es importante / imprescindible / aconsejable + [INFINITIVE]", note: "Follow directly with infinitive, no que!" },
       { name: "Purpose Clause", formula: "…para + [INFINITIVE] (e.g. para estar en forma / reducir el estrés)", note: "Always infinitive after para." },

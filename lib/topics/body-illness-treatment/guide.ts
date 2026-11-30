@@ -454,7 +454,7 @@ Connect your Preterite accident to **now** and **next week**:
 </svg>`,
       diagramCaption: "Linking Preterite (accident), Present (current symptoms), and Future (recovery) unlocks top marks in Year 9 writing.",
       whyItWorks:
-        "In Spanish, *ir* (*fui*), *dar* (*dio*), *poner* (*puso*) and *tener* (*tuve*) belong to the irregular preterite family, so NONE of them take written accents in the *yo* or *él/ella* forms — unlike regular *-ar / -ir* verbs (*me corté, me rompí*) and *caerse* (*me caí*).",
+        "In Spanish, *ir* (*fui*), *dar* (*dio*), *poner* (*puso*) and *tener* (*tuve*) belong to the irregular preterite family, so NONE of them take written accents in the *yo* or *él/ella* forms — unlike regular *-ar / -er* verbs (*me corté, me rompí*) and *caerse* (*me caí*).",
       keyPoints: [
         "Open a medical role-play with **¿Qué te pasa?** (doctor) and **No me encuentro bien / Me duele…** (patient).",
         "Master key accident preterites: **me caí** (*I fell*), **me rompí**, **me torcí**, **fui al hospital**, **el médico me dio…**, **tuve que descansar**.",

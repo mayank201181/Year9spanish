@@ -297,7 +297,7 @@ export const drills: Drill[] = [
         prompt: `Irregular Preterite — conjugate **${inf}** in the **Preterite** for **${PERSON_LABEL[person]}** (*${gloss}*).`,
         answer: { type: "text", accept, display: ans },
         traps,
-        hint: `Remember strong irregular preterites (*fui, tuve, hice/hizo, estuve, pude, puse, quise, vine, dije, vi, di*) carry ZERO written accents!`,
+        hint: `Remember strong irregular preterites (*fui, tuve, hice/hizo, estuve, pude, puse, quise, vine, dije, vi, di*) carry ZERO written accents — but *dormir* and *pedir* are different: they keep the regular accents (*dormí, durmió, pedí, pidió*)!`,
         solution: [
           `Recall the irregular preterite pattern of *${inf}*.`,
           `For *${person}*: **${ans}** (*${gloss}*).`,

@@ -26,7 +26,7 @@ const FOODS: readonly FoodEntry[] = [
   { art: "la", noun: "ensalada", en: "salad", plural: false, fem: true, adjM: "sano", adjF: "sana", adjMp: "sanos", adjFp: "sanas", adjEn: "healthy" },
   { art: "la", noun: "fruta", en: "fruit", plural: false, fem: true, adjM: "dulce", adjF: "dulce", adjMp: "dulces", adjFp: "dulces", adjEn: "sweet" },
   { art: "los", noun: "churros", en: "churros", plural: true, fem: false, adjM: "dulce", adjF: "dulce", adjMp: "dulces", adjFp: "dulces", adjEn: "sweet" },
-  { art: "los", noun: "mariscos", en: "seafood", plural: true, fem: false, adjM: "delicioso", adjF: "deliciosa", adjMp: "deliciosos", adjFp: "deliciosas", adjEn: "delicious" },
+  { art: "los", noun: "mariscos", en: "shellfish", plural: true, fem: false, adjM: "delicioso", adjF: "deliciosa", adjMp: "deliciosos", adjFp: "deliciosas", adjEn: "delicious" },
   { art: "los", noun: "tacos", en: "tacos", plural: true, fem: false, adjM: "picante", adjF: "picante", adjMp: "picantes", adjFp: "picantes", adjEn: "spicy" },
   { art: "los", noun: "guisantes", en: "peas", plural: true, fem: false, adjM: "asqueroso", adjF: "asquerosa", adjMp: "asquerosos", adjFp: "asquerosas", adjEn: "disgusting" },
   { art: "las", noun: "fresas", en: "strawberries", plural: true, fem: true, adjM: "dulce", adjF: "dulce", adjMp: "dulces", adjFp: "dulces", adjEn: "sweet" },

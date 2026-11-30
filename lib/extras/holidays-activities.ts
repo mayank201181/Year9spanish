@@ -111,6 +111,6 @@ export const extras: TopicExtras = {
   history: {
     title: "How *El Veraneo* Invented the Spanish Beach Holiday",
     story:
-      "In the mid-1800s, taking a summer holiday at the seaside wasn't a trend yet — people avoided intense heat until doctors prescribed sea bathing (*baños de ola*) in the cooler north of Spain for health. Queen Isabel II began travelling every August by royal train to **San Sebastián** and **Santander**, launching a national tradition called **el veraneo** (spending the summer away from the city). A century later, in the 1960s, the arrival of affordable flights (*viajar en avión*) transformed fishing villages along the Mediterranean — from Málaga to Mallorca — into some of Europe's favourite holiday destinations, giving us the modern Spanish travel vocabulary we still use today.",
+      "In the mid-1800s, taking a summer holiday at the seaside wasn't a trend yet — people avoided intense heat until doctors prescribed sea bathing (*baños de ola*) in the cooler north of Spain for health. Queen Isabel II began travelling north each summer to **San Sebastián** and **Santander**, launching a national tradition called **el veraneo** (spending the summer away from the city). A century later, in the 1960s, the arrival of affordable flights (*viajar en avión*) transformed fishing villages along the Mediterranean — from Málaga to Mallorca — into some of Europe's favourite holiday destinations, giving us the modern Spanish travel vocabulary we still use today.",
   },
 };

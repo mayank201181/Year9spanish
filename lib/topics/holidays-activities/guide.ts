@@ -627,7 +627,7 @@ One of the most frequent Year 9 slips is forgetting that **las vacaciones** is a
       {
         title: "La Costa del Sol & Las Islas Baleares",
         detail:
-          "Regions like Andalucía (*la Costa del Sol*), Mallorca, Menorca and Tenerife receive over 300 days of sunshine a year — the real reason *tomar el sol* and *hace mucho calor* dominate Spanish holiday postcards.",
+          "Regions like Andalucía (*la Costa del Sol*), Mallorca, Menorca and Ibiza receive over 300 days of sunshine a year — the real reason *tomar el sol* and *hace mucho calor* dominate Spanish holiday postcards.",
         emoji: "☀️",
       },
       {

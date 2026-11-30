@@ -306,7 +306,7 @@ export const paper: ExamPaper = {
       topicId: "hotels-places-reviews",
       guideRef: "booking-and-problems",
       question:
-        "Read this short hotel review excerpt:\n\n> *El albergue juvenil estaba limpio, pero hacía demasiado ruido por la noche y la calefacción no funcionaba.*\n\nIn English, what **two** things spoilt the guest's night? (Join with *and*.)",
+        "Read this short hotel review excerpt:\n\n> *El albergue juvenil estaba limpio, pero había demasiado ruido por la noche y la calefacción no funcionaba.*\n\nIn English, what **two** things spoilt the guest's night? (Join with *and*.)",
       answer: {
         type: "text",
         accept: [
@@ -327,12 +327,12 @@ export const paper: ExamPaper = {
         },
       ],
       hints: [
-        "*Hacía demasiado ruido* means 'it was too noisy / there was too much noise'.",
+        "*Había demasiado ruido* means 'it was too noisy / there was too much noise'.",
         "*La calefacción* means 'the heating', and *no funcionaba* means 'was not working'.",
       ],
       strategy: "Focus on the clauses after *pero* for negative points",
       solution: [
-        "*Hacía demasiado ruido* = there was too much noise.",
+        "*Había demasiado ruido* = there was too much noise.",
         "*La calefacción no funcionaba* = the heating did not work.",
       ],
     },
@@ -401,7 +401,7 @@ export const paper: ExamPaper = {
       answerIndex: 2,
       hints: [
         "Read the third row in the table (*Sudadera verde con capucha*) and notice the exclamation *(¡una ganga!)*.",
-        "Check the bottom green bar for the exchange period (*15 días*) and payment method (*con tarjeta*).",
+        "Check the bottom green bar for the exchange period (*15 días*) and the total row for the payment method (*con tarjeta*).",
       ],
       strategy: "Verify price, garment word, and idiom (*una ganga* = a bargain)",
       explanation:

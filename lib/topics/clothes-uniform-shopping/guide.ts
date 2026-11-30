@@ -14,7 +14,7 @@ export const guide: TopicGuide = {
       heading: "Clothing, Colours, Patterns & Adjective Agreement",
       discovery: {
         problem:
-          "Compare these three authentic Spanish outfit descriptions:\n\n1. **una camiseta roja de rayas**\n2. **unos vaqueros azules**\n3. **un vestido negro azul marino de algodón**\n\nLook closely at THREE rules hidden here: Where do colours sit relative to the noun? Why does *vestido* take *un* and *negro*? And why does **de rayas** NEVER become *de rayo*?",
+          "Compare these three authentic Spanish outfit descriptions:\n\n1. **una camiseta roja de rayas**\n2. **unos vaqueros azules**\n3. **un vestido negro de algodón**\n\nLook closely at THREE rules hidden here: Where do colours sit relative to the noun? Why does *vestido* take *un* and *negro*? And why does **de rayas** NEVER become *de rayo*?",
         idea:
           "1. In Spanish, colours and style adjectives come **AFTER** the noun (*camiseta roja*, NOT *roja camiseta*).\n2. **El vestido** (*dress*) is grammatically **masculine** even though women usually wear it! Match the noun’s grammatical gender (*un vestido negro*), never the wearer’s.\n3. Pattern and material phrases introduced by **de** (*de rayas, de cuadros, de lunares, de algodón*) are noun phrases, so they **NEVER change** for gender or plural!",
       },
@@ -552,7 +552,7 @@ Upgrade your paragraphs beyond *me gusta* by giving real reasons:
       {
         emoji: "👟",
         title: "Spain vs Latin America Fashion Words",
-        detail: "Spain uses **los vaqueros** (jeans), **las zapatillas** (trainers), **la sudadera** (hoodie) and **el jersey** (jumper), whereas in Mexico or Argentina you might hear *los jeans*, *los tenis*, *la playera* or *el suéter*.",
+        detail: "Spain uses **los vaqueros** (jeans), **las zapatillas** (trainers), **la sudadera** (hoodie) and **el jersey** (jumper), whereas in Mexico or Argentina you might hear *los jeans*, *los tenis*, *el buzo* or *el suéter*.",
       },
     ],
     videos: [

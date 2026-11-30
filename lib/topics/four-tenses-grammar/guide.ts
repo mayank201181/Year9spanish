@@ -166,7 +166,7 @@ export const guide: TopicGuide = {
         "Always write the accent on regular preterite **yo** (*hablé, comí, viví*) and **él/ella** (*habló, comió, vivió*) — missing an accent turns *habló* into present *hablo*!",
         "Apply **-car → -qué**, **-gar → -gué**, and **-zar → -cé** in the **yo** preterite ONLY (*jugué*, but *jugaste, jugó, jugamos*).",
         "Both **ir** (went) and **ser** (was) share the exact same preterite: *fui, fuiste, fue, fuimos, fuisteis, fueron* — context tells you which verb it is (*fui a Madrid* vs *fue genial*).",
-        "Strong irregulars (*tuve, estuve, hice/hizo, pude, quise, puse, vine, dije*) take **-e, -iste, -o, -imos, -isteis, -ieron** with **ZERO accents**.",
+        "Strong irregulars (*tuve, estuve, hice/hizo, pude, quise, puse, vine, dije*) take **-e, -iste, -o, -imos, -isteis, -ieron** with **ZERO accents** (one exception: *dije* → **dijeron**, with no *i*).",
         "Remember monosyllables **fui, fue, vi, vio, di, dio** NEVER carry a written accent.",
       ],
       strategies: [
@@ -372,13 +372,13 @@ export const guide: TopicGuide = {
         "Examiners grade grammatical range by checking whether your verbs genuinely match your time markers. One careless slip — like *✗ Ayer voy al cine* — signals a tense breakdown, whereas deliberate transitions (*Normalmente… Sin embargo, ayer… Mañana voy a… En el futuro…*) unlock top-band marks immediately.",
       keyPoints: [
         "Always check the **time marker** first (*ayer, normalmente, mañana, el próximo año*) before choosing a verb form.",
-        "Watch the **-r-** test: *compré* (no *r* before *-é* = Preterite, *I bought*) vs *compraré* (full infinitive *comprar* + *-é* = Simple Future, *I will buy*)!",
+        "Watch the **-r-** test: *compré* (stem *compr-* + *-é*, the infinitive's *-ar-* has gone = Preterite, *I bought*) vs *compraré* (full infinitive *comprar* + *-é* = Simple Future, *I will buy*)!",
         "Never mix two tenses accidentally inside the same time frame (*✗ Ayer fui al cine y como palomitas* → **comí** palomitas).",
         "Use natural pivot connectives (**sin embargo**, **por eso**, **además**, **en cambio**, **el año que viene**) to glide from one tense to the next.",
         "Always proofread three things at the end of an exam: **accents** (*hablo/habló, compré/compraré*), **boot stems** (*podemos*, not *puedemos*), and **a** inside *voy a + infinitive*.",
       ],
       strategies: [
-        "**The R-Test (Preterite vs Simple Future)**: Does the *yo* form keep the infinitive **-r-** right before *-é*? Yes (*hablaré, comeré, tendré*) = **Simple Future**; No (*hablé, comí, tuve*) = **Preterite**!",
+        "**The R-Test (Preterite vs Simple Future)**: Does the *yo* form keep the whole infinitive (or an irregular future stem such as *tendr-*) before *-é*? Yes (*hablaré, comeré, tendré*) = **Simple Future**; No (*hablé, comí, tuve*) = **Preterite**!",
         "**4-Color Audit**: Mentally underline your paragraph's verbs in 4 colours — check you have at least 1 Preterite, 1 Present, 1 Immediate Future, and 1 Simple Future!",
       ],
       thinkDeeper:
@@ -442,7 +442,7 @@ export const guide: TopicGuide = {
       { front: "Simple Future irregular stems: Drop the -e-", back: "*poder* → **podr-**, *querer* → **querr-**, *saber* → **sabr-**, *haber* → **habr-** (*habrá* = there will be)." },
       { front: "Simple Future irregular stems: Swap vowel for -d-", back: "*tener* → **tendr-**, *salir* → **saldr-**, *venir* → **vendr-**, *poner* → **pondr-**." },
       { front: "Simple Future irregular stems: Short stems", back: "*hacer* → **har-** (*haré, harás, hará…*) and *decir* → **dir-** (*diré, dirás, dirá…*)." },
-      { front: "compré vs compraré (The R-Test!)", back: "**compré** = I bought (Preterite — no *-r-* before *-é*) · **compraré** = I will buy (Simple Future — full infinitive + *-é*)." },
+      { front: "compré vs compraré (The R-Test!)", back: "**compré** = I bought (Preterite — the infinitive's *-ar-* has gone before *-é*) · **compraré** = I will buy (Simple Future — full infinitive + *-é*)." },
       { front: "Four-Tense Time Markers", back: "Present (*normalmente*), Preterite (*ayer / el año pasado*), Near Future (*mañana / este sábado*), Simple Future (*el próximo año / en el futuro*)." },
     ],
     mustKnow: [
@@ -509,8 +509,8 @@ export const guide: TopicGuide = {
       },
       {
         topic: "Preterite vs Simple Future Yo Form",
-        device: "No R = Past (compré) · Keep the R = Future (compraré)",
-        explanation: "Look right before *-é*: if the infinitive **-r-** is gone (*hablé, compré, estudié*), it's Preterite; if the **-r-** is right there (*hablaré, compraré, estudiaré*), it's Simple Future!",
+        device: "Infinitive ending gone = Past (compré) · Whole infinitive kept = Future (compraré)",
+        explanation: "Look right before *-é*: if the infinitive ending (*-ar / -er / -ir*) is gone (*hablé, compré, estudié*), it's Preterite; if the whole infinitive is still there (*hablaré, compraré, estudiaré*), it's Simple Future!",
       },
     ],
     realWorld: [

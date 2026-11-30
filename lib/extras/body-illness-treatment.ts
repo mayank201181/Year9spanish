@@ -47,7 +47,7 @@ export const extras: TopicExtras = {
   <text x="264" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="var(--brand)">Remedio</text>
   <text x="444" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="var(--brand)">Consejo (Tienes que…)</text>
   <line x1="20" y1="106" x2="540" y2="106" stroke="var(--line)" stroke-width="1"/>
-  <text x="28" y="94" font-size="11.5" fill="var(--ink)">Tengo tos &amp; garganta</text>
+  <text x="28" y="94" font-size="11.5" fill="var(--ink)">Tos &amp; dolor de garganta</text>
   <text x="202" y="94" font-size="11.5" font-weight="600" fill="var(--good)">el jarabe</text>
   <text x="356" y="94" font-size="11.5" fill="var(--ink)">tomar dos veces al día</text>
   <line x1="20" y1="140" x2="540" y2="140" stroke="var(--line)" stroke-width="1"/>

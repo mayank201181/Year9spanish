@@ -94,6 +94,6 @@ export const extras: TopicExtras = {
   history: {
     title: "How King Alfonso XIII Invented Spain's *Paradores* in 1928",
     story:
-      "In the 1920s, motor tourism was just beginning across Spain, yet many rural regions rich in castles, Roman ruins and mountain scenery had nowhere comfortable for travellers to stay overnight. In 1928, King Alfonso XIII personally chose a pine-covered ridge in the Sierra de Gredos to inaugurate Spain's very first **Parador Nacional** — a state-run inn designed to rescue neglected historic monuments by turning them into welcoming hotels. Nearly a century later, travellers can sleep inside Moorish fortresses, medieval castles in Sigüenza and Cardona, and Renaissance palaces in Salamanca — making Spain's *Paradores* a living bridge between *lugares de interés* and *el alojamiento*.",
+      "In the 1920s, motor tourism was just beginning across Spain, yet many rural regions rich in castles, Roman ruins and mountain scenery had nowhere comfortable for travellers to stay overnight. In 1928, King Alfonso XIII personally chose a pine-covered ridge in the Sierra de Gredos to inaugurate Spain's very first **Parador Nacional** — a state-run inn designed to rescue neglected historic monuments by turning them into welcoming hotels. Nearly a century later, travellers can sleep inside Moorish fortresses, medieval castles in Sigüenza and Cardona, and a Renaissance palace in Úbeda — making Spain's *Paradores* a living bridge between *lugares de interés* and *el alojamiento*.",
   },
 };
