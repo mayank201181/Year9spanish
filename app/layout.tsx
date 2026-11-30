@@ -10,7 +10,7 @@ const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", display: 
 export const metadata: Metadata = {
   title: { default: "Year 9 Spanish", template: "%s · Year 9 Spanish" },
   description:
-    "Tanglin Trust School Year 9 Spanish study guide & question bank for Vanshika — AoPS discovery lessons, 800+ audio vocab items, Year 9 mark-savers, 8-tense drills, mock exams & narrated sitcoms.",
+    "Tanglin Trust School Year 9 Spanish study guide & question bank — AoPS discovery lessons, 800+ audio vocab items, Year 9 mark-savers, 8-tense drills, mock exams & narrated sitcoms.",
   applicationName: "Year 9 Spanish",
   appleWebApp: { capable: true, statusBarStyle: "default", title: "Year 9 Spanish" },
   formatDetection: { telephone: false },

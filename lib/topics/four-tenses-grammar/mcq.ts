@@ -2466,7 +2466,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Check the ending of each word: unaccented *-o* = Present *yo*; accented *-ó* = Preterite *él/ella*; *-é* without *r* = Preterite *yo*; *-aré* with *r* = Simple Future *yo*.",
+          "Check the ending of each word: unaccented *-o* = Present *yo*; accented *-ó* = Preterite *él/ella*; *-é* added to the stem = Preterite *yo*; infinitive + *-é* (*-aré*) = Simple Future *yo*.",
           "Pay special attention to the middle pair: **habló** comes BEFORE **hablé**!",
         ],
         explanation:
