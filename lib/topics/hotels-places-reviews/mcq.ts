@@ -830,7 +830,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "places-of-interest",
         strategy: "Apply c → qu in yo preterite of sacar and contract de + el",
         question:
-          "Complete both gaps accurately: *En Segovia ___ muchas fotos ___ palacio real.*",
+          "Complete both gaps accurately: *Ayer en Segovia ___ muchas fotos ___ palacio real.*",
         options: [
           "sacé … del",
           "saqué … de el",
@@ -1676,7 +1676,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "places-of-interest",
         strategy: "Keep future va a haber singular even before plural nouns",
         question:
-          "Complete accurately for a future city festival: *El próximo sábado ___ conciertos gratuitos y mercados en la plaza mayor.*",
+          "Complete accurately in the **immediate future** (*there are going to be*) for a city festival: *El próximo sábado ___ conciertos gratuitos y mercados en la plaza mayor.*",
         options: [
           "van a haber",
           "va a haber",
@@ -1742,7 +1742,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "booking-and-problems",
         strategy: "Audit a Spanish hotel booking message for PARA vs POR",
         question:
-          "A student wrote this hotel email: *«Hola, quisiera reservar una habitación doble con dos camas por cinco noches. ¿Tiene ducha y balcón?»* What is the ONLY grammar fix needed?",
+          "A student wrote this hotel email: *«Hola, quisiera reservar una habitación doble con dos camas por cinco noches. ¿Tiene ducha y balcón?»* Which ONE change is needed to follow the course booking rule (**para** + length of stay)?",
         options: [
           "Change «por cinco noches» to «para cinco noches».",
           "Change «quisiera reservar» to «quisiera reservo».",
@@ -1880,7 +1880,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "booking-and-problems",
         strategy: "Separate ser (defining trait) from estar (temporary state)",
         question:
-          "Choose the accurate present verbs: *Este hotel ___ muy barato, pero hoy el restaurante ___ cerrado.*",
+          "Choose the accurate present verbs: *Este hotel ___ un edificio histórico, pero hoy el restaurante ___ cerrado.*",
         options: [
           "está … es",
           "es … es",
@@ -1889,11 +1889,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Being cheap (*barato*) is a defining trait of the hotel.",
+          "*Un edificio histórico* is a noun phrase saying what the hotel is.",
           "Being closed today (*hoy… cerrado*) is a temporary state!",
         ],
         explanation:
-          "Defining traits take **ser** (**es muy barato**), while temporary conditions like being closed today take **estar** (**está cerrado**). Swapping *ser* and *estar* or using *es* for both is the classic hotel-description trap.",
+          "Identifying what something is (verb + noun phrase) takes **ser** (**es un edificio histórico**), while temporary conditions like being closed today take **estar** (**está cerrado**). Swapping *ser* and *estar* or using *es* for both is the classic hotel-description trap.",
       },
       {
         id: "hotels-places-reviews-m5-q06",
@@ -1993,7 +1993,7 @@ export const mcqPapers: Paper[] = [
           "Complete accurately in the present tense: *Aunque el hotel es antiguo, el personal ___ muy amable y siempre ___ a los huéspedes.*",
         options: [
           "son … ayudan",
-          "es … ayudan",
+          "es … ayudas",
           "está … ayuda",
           "es … ayuda",
         ],
@@ -2503,7 +2503,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "writing-hotel-reviews",
         strategy: "Keep regular simple future stem on volver (no o → ue)",
         question:
-          "Complete the family's positive review verdict using the **simple future** of *volver*: *Nos encantó este apartamento turístico; ___ el verano que viene sin duda.*",
+          "Complete the family's positive review verdict using the **nosotros** simple future of *volver* (*we will return*): *Nos encantó este apartamento turístico; ___ el verano que viene sin duda.*",
         options: [
           "vuelveremos",
           "volveré",

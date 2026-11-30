@@ -565,7 +565,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "With *desde hace* for an ongoing illness, Spanish does NOT use the preterite, perfect or future.",
+          "With *desde hace* for an ongoing illness, Spanish does NOT use the preterite or future.",
           "Lock the verb *estar* into the Present tense.",
         ],
         explanation:
@@ -1451,7 +1451,7 @@ export const mcqPapers: Paper[] = [
         question: "How do you say **'I have had chills for two hours'** using *desde hace*?",
         options: [
           "Tuve escalofríos desde hace dos horas.",
-          "He tenido escalofríos desde hace dos horas.",
+          "He tengo escalofríos desde hace dos horas.",
           "Tengo escalofríos desde hace dos horas.",
           "Tendré escalofríos desde hace dos horas.",
         ],
@@ -1461,7 +1461,7 @@ export const mcqPapers: Paper[] = [
           "With *desde hace* for an ongoing symptom, always lock *tener* into the Present tense.",
         ],
         explanation:
-          "**Tengo escalofríos desde hace dos horas** locks **tener** into the **Present tense** before *desde hace* because the symptom is still live. The classic Year 9 trap is translating English 'have had' literally as *he tenido* or using the Preterite *tuve*.",
+          "**Tengo escalofríos desde hace dos horas** locks **tener** into the **Present tense** before *desde hace* because the symptom is still live. Classic Year 9 traps are building a broken perfect from English 'have had' (*he tengo*) or using the Preterite *tuve*.",
       },
       {
         id: "body-illness-treatment-m4-q13",
@@ -2265,7 +2265,7 @@ export const mcqPapers: Paper[] = [
           "Estoy cansada desde hace una semana.",
           "Estuve cansada desde hace una semana.",
           "Estaré cansada desde hace una semana.",
-          "He estado cansada desde hace una semana.",
+          "Soy cansada desde hace una semana.",
         ],
         answerIndex: 0,
         hints: [
@@ -2273,7 +2273,7 @@ export const mcqPapers: Paper[] = [
           "Keep *estar* in the Present tense (*estoy*), NOT past or future.",
         ],
         explanation:
-          "**Estoy cansada desde hace una semana** is the exact equivalent of *Hace una semana que estoy cansada*, locking **estoy** in the Present tense. Switching to *he estado*, *estuve* or *estaré* breaks Spanish's ongoing-duration rule.",
+          "**Estoy cansada desde hace una semana** is the exact equivalent of *Hace una semana que estoy cansada*, locking **estoy** in the Present tense. Switching to *ser* (*soy cansada*), *estuve* or *estaré* does not work here.",
       },
       {
         id: "body-illness-treatment-m6-q13",

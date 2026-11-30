@@ -87,7 +87,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Check whether *los refrescos azucarados* is singular or plural.",
-          "Remember that *el azúcar* is masculine singular!",
+          "Treat *azúcar* as masculine singular (*el azúcar*), the standard form expected in exams, even though feminine use also exists.",
         ],
         explanation:
           "Plural *los refrescos azucarados* requires plural **perjudiciales**, and masculine *el azúcar* takes **demasiado azúcar**.",
@@ -163,9 +163,9 @@ export const mcqPapers: Paper[] = [
         strategy: "Use es imprescindible + infinitive without extra prepositions",
         question: "Complete the top-band sentence: *Para mantenerte en forma, ______ hacer ejercicio regularmente.*",
         options: [
-          "es imprescindible que hacer",
-          "es imprescindible de hacer",
-          "es imprescindible haces",
+          "es imprescindible que",
+          "es imprescindible de",
+          "es imprescindible a",
           "es imprescindible",
         ],
         answerIndex: 3,
@@ -495,7 +495,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Notice the word **que** at the end of one choice — *que* introduces a new clause with a conjugated verb!",
+          "Look at the choice where **que** follows a conjugated verb of recommending — that *que* introduces a new clause with its own conjugated verb (the *que* in *hay que* is different: it is part of a fixed phrase).",
           "*Es aconsejable*, *vale la pena* and *hay que* all connect straight to an infinitive.",
         ],
         explanation:
@@ -1411,10 +1411,10 @@ export const mcqPapers: Paper[] = [
         strategy: "Form negative impersonal rules with no se debe + infinitive",
         question: "A Spanish school canteen wants an impersonal rule meaning 'One must not consume excess salt.' Which notice is 100% accurate?",
         options: [
-          "No se debe consumes el exceso de sal.",
-          "No tienes que consumir el exceso de sal.",
-          "No se debe consumiendo el exceso de sal.",
-          "No se debe consumir el exceso de sal.",
+          "No se debe consumes sal en exceso.",
+          "No tienes que consumir sal en exceso.",
+          "No se debe consumiendo sal en exceso.",
+          "No se debe consumir sal en exceso.",
         ],
         answerIndex: 3,
         hints: [
@@ -1422,7 +1422,7 @@ export const mcqPapers: Paper[] = [
           "Distinguish 'must not' from *no tienes que* ('you don't have to').",
         ],
         explanation:
-          "**No se debe consumir el exceso de sal** pairs impersonal *no se debe* with the infinitive *consumir*. Common traps include conjugating *consumes*, using *-ndo* (*consumiendo*), or writing *no tienes que* ('you don't have to').",
+          "**No se debe consumir sal en exceso** pairs impersonal *no se debe* with the infinitive *consumir*. Common traps include conjugating *consumes*, using *-ndo* (*consumiendo*), or writing *no tienes que* ('you don't have to').",
       },
       {
         id: "healthy-living-diet-m4-q07",
@@ -1789,7 +1789,7 @@ export const mcqPapers: Paper[] = [
           "Remember that *el azúcar* is masculine singular, unlike *la grasa* and *la sal*!",
         ],
         explanation:
-          "Feminine *la fruta* takes **mucha fruta**, while masculine *el azúcar* takes **mucho azúcar**. A common exam trap is assuming *azúcar* is feminine like *grasa* and *sal* and writing *mucha azúcar*.",
+          "Feminine *la fruta* takes **mucha fruta**, while masculine *el azúcar* takes **mucho azúcar**. Feminine *mucha azúcar* is heard in some regions, but *azúcar* is normally masculine and exams expect **mucho azúcar**.",
       },
       {
         id: "healthy-living-diet-m5-q04",

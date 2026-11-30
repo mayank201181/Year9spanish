@@ -429,7 +429,7 @@ export const practice: TopicPractice = {
           kind: "short",
           difficulty: "core",
           guideRef: "future-holiday-plans",
-          strategy: "Immediate future with reflexive verb",
+          strategy: "Immediate future: voy a + infinitive",
           question:
             "Translate into Spanish using the **immediate future**: *Tomorrow I am going to swim in the sea.*",
           answer: {

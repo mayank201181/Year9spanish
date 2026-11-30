@@ -319,7 +319,7 @@ export const mcqPapers: Paper[] = [
           "Where does a direct object pronoun sit relative to a conjugated verb like *recomiendo*?",
         ],
         explanation:
-          "**La recomiendo a todos los aficionados a la animación.** places feminine direct object pronoun **la** (*it* = *la película*) directly **before** conjugated *recomiendo*. *lo* would be for a masculine noun (*el documental*), and pronouns never follow a conjugated verb.",
+          "**La recomiendo a todos los aficionados a la animación.** places feminine direct object pronoun **la** (*it* = *la película*) directly **before** conjugated *recomiendo*. *lo* would be for a masculine noun (*el documental*), and in a statement the pronoun does not follow the conjugated verb.",
       },
       {
         id: "social-plans-films-m1-q16",
@@ -624,7 +624,7 @@ export const mcqPapers: Paper[] = [
           "Which preposition translates 'to' in 'prefer X **to** Y'?",
         ],
         explanation:
-          "**prefiero / a** is correct: *preferir* changes *e→ie* in *yo* (**prefiero**) and takes the preposition **a** (*prefer X to Y*), never *que*.",
+          "**prefiero / a** is correct: *preferir* changes *e→ie* in *yo* (**prefiero**) and takes the preposition **a** between two nouns (*prefer X to Y*), not *que*.",
       },
       {
         id: "social-plans-films-m2-q10",
@@ -1112,7 +1112,7 @@ export const mcqPapers: Paper[] = [
         strategy: "Check comparatives más/menos… que and mejor que",
         question: "Which sentence accurately says \"In my opinion, action films are better than romantic comedies\"?",
         options: [
-          "En mi opinión, las películas de acción son más buenas que las comedias románticas.",
+          "En mi opinión, las películas de acción son más mejores que las comedias románticas.",
           "En mi opinión, las películas de acción son mejores que las comedias románticas.",
           "En mi opinión, las películas de acción son mejor que las comedias románticas.",
           "En mi opinión, las películas de acción son mejores de las comedias románticas.",
@@ -1123,7 +1123,7 @@ export const mcqPapers: Paper[] = [
           "Check both plural agreement (*mejores* for *las películas*) and the comparative word *que* ('than').",
         ],
         explanation:
-          "**En mi opinión, las películas de acción son mejores que las comedias románticas.** uses plural **mejores** (agreeing with *las películas*) + **que** (*than*). *más buenas* is non-standard and singular *mejor* fails to agree.",
+          "**En mi opinión, las películas de acción son mejores que las comedias románticas.** uses plural **mejores** (agreeing with *las películas*) + **que** (*than*). *más mejores* is an incorrect double comparative and singular *mejor* fails to agree.",
       },
       {
         id: "social-plans-films-m3-q13",
@@ -1236,7 +1236,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "film-genres-opinions",
         strategy: "Use irregular comparative peor que with singular nouns",
-        question: "Complete the film critique accurately: *«En esta comedia, el guion es ___ ___ los efectos especiales.»* (worse than)",
+        question: "Complete the film critique accurately: *«En esta comedia, la banda sonora es ___ ___ los efectos especiales.»* (worse than)",
         options: [
           "peor que",
           "más malo que",
@@ -1246,10 +1246,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Just like *bueno → mejor*, the irregular comparative of *malo* for quality is *peor* (not *más malo*).",
-          "Agree the comparative with the subject *el guion* (singular!) and use *que* for 'than'.",
+          "Agree the comparative with the subject *la banda sonora* (feminine singular!) and use *que* for 'than'.",
         ],
         explanation:
-          "**peor que** uses the irregular singular comparative **peor** (agreeing with singular *el guion*) plus **que** (*than*). Writing *más malo que* is a literal English error, *peores* wrongly matches the plural noun after *que*, and *de* cannot replace *que* in this comparison.",
+          "**peor que** uses the irregular singular comparative **peor** (agreeing with singular *la banda sonora*) plus **que** (*than*). Writing *más malo que* fails to agree with feminine *la banda sonora*, *peores* wrongly matches the plural noun after *que*, and *de* cannot replace *que* in this comparison.",
       },
       {
         id: "social-plans-films-m3-q19",
@@ -1413,7 +1413,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "arranging-a-meeting",
         strategy: "Contrast non-reflexive quedar vs reflexive quedarse across subjects",
-        question: "Complete both gaps accurately: *«Mis primos ___ delante del parque a las cinco, pero yo ___ en casa.»*",
+        question: "Complete both gaps accurately: *«Mis primos ___ delante del parque a las cinco, pero yo ___ en casa.»* (My cousins are meeting up in front of the park at five, but I am staying at home.)",
         options: [
           "quedan / me quedo",
           "se quedan / quedo",
@@ -2249,7 +2249,7 @@ export const mcqPapers: Paper[] = [
           "Check whether *querer*, *deber*, or *poder* ever takes *que* directly before an infinitive.",
         ],
         explanation:
-          "**No quiero que llegar tarde al estreno de la película.** is flawed because **querer** goes straight to the infinitive (**No quiero llegar tarde**) with NO *que* when the subject does not change. Only **tener que** requires *que* before an infinitive.",
+          "**No quiero que llegar tarde al estreno de la película.** is flawed because **querer** goes straight to the infinitive (**No quiero llegar tarde**) with NO *que* when the subject does not change. Of these modal verbs, only **tener que** requires *que* before an infinitive.",
       },
       {
         id: "social-plans-films-m6-q05",
@@ -2355,7 +2355,7 @@ export const mcqPapers: Paper[] = [
           "How do you say 'prefer X **to** Y' in Spanish?",
         ],
         explanation:
-          "**Prefiero las películas de animación que las películas románticas.** is flawed because **preferir** always takes **a** (*Prefiero X **a** Y*), never *que*. Mixing up comparative *más… que* with *preferir… a* is a classic exam slip.",
+          "**Prefiero las películas de animación que las películas románticas.** is flawed because **preferir** takes **a** between two nouns (*Prefiero X **a** Y*), not *que*. Mixing up comparative *más… que* with *preferir… a* is a classic exam slip.",
       },
       {
         id: "social-plans-films-m6-q10",

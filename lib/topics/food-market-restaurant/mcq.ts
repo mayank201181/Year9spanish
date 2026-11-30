@@ -227,7 +227,7 @@ export const mcqPapers: Paper[] = [
         question: "Which set of prepositions completes this restaurant order? *______ primer plato quiero sopa y ______ beber quiero agua.*",
         options: [
           "De / para",
-          "Para / de",
+          "A / con",
           "En / por",
           "Por / para",
         ],
@@ -237,7 +237,7 @@ export const mcqPapers: Paper[] = [
           "Drinks switch to the preposition meaning 'in order to'.",
         ],
         explanation:
-          "Courses take **de** (*de primer plato, de segundo plato, de postre*), whereas drinks take **para** (*para beber*). Swapping them (*para primer plato*) sounds unnatural in Spanish.",
+          "This guide introduces courses with **de** (*de primer plato, de segundo plato, de postre*) and drinks with **para** (*para beber*; *de beber* is also common). Prepositions like *en*, *por*, *a* or *con* do not work here.",
       },
       {
         id: "food-market-restaurant-m1-q12",
@@ -373,18 +373,18 @@ export const mcqPapers: Paper[] = [
         strategy: "Pair para beber with accurate water vocabulary",
         question: "How do you politely order sparkling water to drink at a Spanish restaurant?",
         options: [
-          "De beber, agua con gas, por favor.",
+          "Por beber, agua con gas, por favor.",
           "Para beber, agua sin gas, por favor.",
           "De beber, agua sin gas, por favor.",
           "Para beber, agua con gas, por favor.",
         ],
         answerIndex: 3,
         hints: [
-          "Drinks always switch from *de* to *para*.",
+          "This guide orders drinks with *para beber*.",
           "Check *con gas* ('with fizz/sparkling') versus *sin gas* ('still').",
         ],
         explanation:
-          "**Para beber, agua con gas, por favor** uses the drink preposition **para** and **con gas** (sparkling). Using *de beber* copies the course preposition by mistake, while *sin gas* means still water.",
+          "**Para beber, agua con gas, por favor** uses the drink preposition **para** and **con gas** (sparkling). *Por beber* uses the wrong preposition, while *sin gas* means still water (*de beber* is also heard in Spain).",
       },
       {
         id: "food-market-restaurant-m1-q19",
@@ -898,7 +898,7 @@ export const mcqPapers: Paper[] = [
         question: "You only need six eggs and 500 grams of cheese. Which order is completely accurate?",
         options: [
           "Quisiera medio docena de huevos y media kilo de queso.",
-          "Quisiera una media docena de huevos y medio kilo de queso.",
+          "Quisiera media docena de huevos y medio kilos de queso.",
           "Quisiera media docena de huevos y medio kilo de queso.",
           "Quisiera media docena huevos y medio kilo de queso.",
         ],
@@ -1351,7 +1351,7 @@ export const mcqPapers: Paper[] = [
           "Prefiero el pescado a la carne.",
           "Prefiero el pescado que la carne.",
           "Prefiero el pez a la carne.",
-          "Prefiero pescado a carne.",
+          "Prefiero el pescado de la carne.",
         ],
         answerIndex: 0,
         hints: [
@@ -1359,7 +1359,7 @@ export const mcqPapers: Paper[] = [
           "Keep both definite articles and choose the word for fish prepared as food.",
         ],
         explanation:
-          "**Prefiero el pescado a la carne** uses **a** ('to') after *preferir*, retains both mandatory articles for general food preferences, and picks **el pescado** (food). Writing *que* instead of *a* or *el pez* (living fish) are common traps.",
+          "**Prefiero el pescado a la carne** uses **a** ('to') after *preferir*, keeps both articles, as usual for general food preferences, and picks **el pescado** (food). Writing *que* instead of *a* or *el pez* (living fish) are common traps.",
       },
       {
         id: "food-market-restaurant-m4-q04",
@@ -1579,7 +1579,7 @@ export const mcqPapers: Paper[] = [
         strategy: "Use de segundo plato and para mí accurately",
         question: "How do you say 'For the main course, I'll have the roast chicken with potatoes' using *para mí*?",
         options: [
-          "Para segundo plato, para mí el pollo asado con patatas.",
+          "En segundo plato, para mí el pollo asado con patatas.",
           "De primer plato, para mí el pollo asado con patatas.",
           "De segundo plato, para yo el pollo asado con patatas.",
           "De segundo plato, para mí el pollo asado con patatas.",
@@ -1590,7 +1590,7 @@ export const mcqPapers: Paper[] = [
           "After the preposition *para*, use the pronoun *mí* (with an accent), not *yo*.",
         ],
         explanation:
-          "**De segundo plato, para mí el pollo asado con patatas** uses **de** for the main course and accented **mí** after *para*. Writing *para segundo plato* breaks the course-preposition rule, and *para yo* uses the wrong pronoun form.",
+          "**De segundo plato, para mí el pollo asado con patatas** uses **de** for the main course and accented **mí** after *para*. Writing *en segundo plato* uses the wrong preposition, and *para yo* uses the wrong pronoun form.",
       },
       {
         id: "food-market-restaurant-m4-q15",
@@ -1925,18 +1925,18 @@ export const mcqPapers: Paper[] = [
         strategy: "Combine de postre with voy a tomar in restaurant orders",
         question: "Which sentence accurately translates 'For dessert, I am going to have flan'?",
         options: [
-          "Para postre, voy a tomar flan.",
+          "En postre, voy a tomar flan.",
           "De postre, voy tomar flan.",
           "De segundo plato, voy a tomar flan.",
           "De postre, voy a tomar flan.",
         ],
         answerIndex: 3,
         hints: [
-          "Check the course preposition for dessert (*de*, not *para*).",
+          "Check the course preposition for dessert (*de*, not *en*).",
           "Remember Immediate Future requires *a* between *voy* and the infinitive *tomar*.",
         ],
         explanation:
-          "**De postre, voy a tomar flan** uses **de** for the dessert course and includes mandatory **a** in *voy a tomar*. Writing *para postre* confuses courses with drinks, and *voy tomar* drops *a*.",
+          "**De postre, voy a tomar flan** uses **de** for the dessert course and includes mandatory **a** in *voy a tomar*. Writing *en postre* uses the wrong preposition, and *voy tomar* drops *a*.",
       },
       {
         id: "food-market-restaurant-m5-q11",

@@ -93,13 +93,13 @@ export const mcqPapers: Paper[] = [
         question: "Which sentence uses the noun **la ropa** (*clothes*) with 100% accurate grammar?",
         options: [
           "La ropa de marca es muy cara.",
-          "Las ropas de marca son muy caras.",
+          "Las ropa de marca son muy caras.",
           "La ropa de marca son muy caras.",
           "El ropa de marca es muy caro.",
         ],
         answerIndex: 0,
         hints: [
-          "Unlike English 'clothes', *la ropa* is ALWAYS singular in Spanish!",
+          "Unlike English 'clothes', *la ropa* is normally singular in Spanish!",
           "Keep the article, verb and adjective feminine singular.",
         ],
         explanation:
@@ -132,7 +132,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "school-uniform-debate",
         question: "Which sentence accurately states a school rule: **'It is forbidden to wear jewellery'**?",
         options: [
-          "Es prohibido llevar joyas.",
+          "Está prohibido de llevar joyas.",
           "Está prohibido llevo joyas.",
           "Está prohibido llevar joyas.",
           "Está prohibida llevar joyas.",
@@ -729,7 +729,7 @@ export const mcqPapers: Paper[] = [
           "Check the definite article (*el* vs *la*) in front of both items in each pair.",
         ],
         explanation:
-          "**El pijama y el bañador** are both masculine singular (*el pijama* is a Greek-origin *-ma* masculine noun and stays singular in Spain, unlike plural English *pyjamas*). Students often get tricked by *la falda* or *la blusa* paired with a masculine noun.",
+          "**El pijama y el bañador** are both masculine singular (*el pijama* is masculine in Spain despite ending in *-a*, and stays singular, unlike plural English *pyjamas*). Students often get tricked by *la falda* or *la blusa* paired with a masculine noun.",
       },
       {
         id: "clothes-uniform-shopping-m2-q17",
@@ -778,7 +778,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "shopping-demonstratives",
         question: "At the checkout (*la caja*), you only have bank notes and coins. How do you ask **'Can I pay in cash?'**",
         options: [
-          "¿Puedo pagar con efectivo?",
+          "¿Puedo pagar a efectivo?",
           "¿Puedo pagar en tarjeta?",
           "¿Puedo pagar en efectivo?",
           "¿Puedo pagar por efectivo?",
@@ -789,7 +789,7 @@ export const mcqPapers: Paper[] = [
           "Think of the literal English phrase *in cash*.",
         ],
         explanation:
-          "**¿Puedo pagar en efectivo?** uses the exact Spanish preposition **en** (*in cash*), contrasted with **con tarjeta** (*by card*). Students frequently swap the prepositions and write *con efectivo* or *en tarjeta*.",
+          "**¿Puedo pagar en efectivo?** uses the exact Spanish preposition **en** (*in cash*), contrasted with **con tarjeta** (*by card*). Students frequently write *en tarjeta* or pick another preposition such as *a efectivo* or *por efectivo*.",
       },
       {
         id: "clothes-uniform-shopping-m2-q20",
@@ -1135,7 +1135,7 @@ export const mcqPapers: Paper[] = [
           "Notice the reflexive pronoun *-se* on *vestirse* (doing an action to yourself).",
         ],
         explanation:
-          "**Llevar** means *to wear* specific items (*llevo unos vaqueros*), whereas reflexive **vestirse** means *to get dressed* (*me visto rápido*). A frequent exam trap is using *vestir* directly before garments to translate English *'to wear'*.",
+          "**Llevar** means *to wear* specific items (*llevo unos vaqueros*), whereas reflexive **vestirse** means *to get dressed* (*me visto rápido*). *Vestir* + garment (*viste un traje*) also exists but is more formal; *llevar* is the everyday verb for *'to wear'*.",
       },
       {
         id: "clothes-uniform-shopping-m3-q17",
@@ -1667,7 +1667,7 @@ export const mcqPapers: Paper[] = [
           "Use feminine *una bufanda* + invariable material **de lana**.",
         ],
         explanation:
-          "**Unos pantalones cortos azul claro y una bufanda de lana** freezes compound shade **azul claro** and keeps **de lana** singular and invariable. Students often over-agree compound shades to *azules claros* or drop *de* before *lana*.",
+          "**Unos pantalones cortos azul claro y una bufanda de lana** freezes compound shade **azul claro** and keeps **de lana** singular and invariable. Students often pluralise the material (*de lanas*) or drop *de* before *lana*.",
       },
       {
         id: "clothes-uniform-shopping-m5-q03",
@@ -1916,18 +1916,18 @@ export const mcqPapers: Paper[] = [
         guideRef: "shopping-demonstratives",
         question: "A customer wants to try a bigger size in boots (*las botas*). Which question is **100% accurate**?",
         options: [
-          "¿Tiene estas botas en una talla más grande?",
+          "¿Tiene estas botas en una número más grande?",
           "¿Tiene estas botas en un número más grande?",
           "¿Tiene estos botas en un número más grande?",
           "¿Tiene esto botas en un número más grande?",
         ],
         answerIndex: 1,
         hints: [
-          "Footwear uses **el número** (*un número*), NOT *la talla* (which is for clothes)!",
+          "Shoe size is usually **el número** in Spain — check its gender (*un número*)!",
           "Match feminine plural **estas** to *las botas*.",
         ],
         explanation:
-          "**¿Tiene estas botas en un número más grande?** uses feminine plural **estas** for *las botas* and masculine **un número** for footwear sizing. The classic exam trap is using *una talla* (clothes size) for shoes/boots or masculine *estos / esto*.",
+          "**¿Tiene estas botas en un número más grande?** uses feminine plural **estas** for *las botas* and masculine **un número** for footwear sizing. Traps are feminine *una número* or masculine *estos / esto*.",
       },
       {
         id: "clothes-uniform-shopping-m5-q16",
@@ -2089,7 +2089,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "**La ropa** (*clothes*) is ALWAYS feminine singular in Spanish!",
+          "**La ropa** (*clothes*) is feminine singular in Spanish!",
           "Check the article, verb (**es**), and ALL THREE adjectives (*deportiva, cómoda, moderna*).",
         ],
         explanation:

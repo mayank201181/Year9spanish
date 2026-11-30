@@ -1553,7 +1553,7 @@ export const mcqPapers: Paper[] = [
         strategy: "Contrast past hubo with present hay for weather",
         question:
           "Complete this two-day weather contrast accurately: *Anoche ___ tormenta en la montaña, pero hoy ___ mucha niebla en el lago.*",
-        options: ["hay … hubo", "hizo … hace", "hubo … hace", "hubo … hay"],
+        options: ["hay … hubo", "hizo … hace", "hubo … es", "hubo … hay"],
         answerIndex: 3,
         hints: [
           "Both *tormenta* (storm) and *niebla* (fog) use the verb **haber** (*there is / there was*), not *hacer*.",
