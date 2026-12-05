@@ -4,7 +4,7 @@ import Link from "next/link";
 import type { Topic } from "@/lib/types";
 import { useStore } from "@/lib/store";
 import { SHOW_TITLE, sitcomEpisodeFor } from "@/lib/sitcom";
-import { EpisodePlayer, formatDuration, useWatchedEpisodes } from "./EpisodePlayer";
+import { EpisodePlayer, formatDuration, markEpisodeWatched, useWatchedEpisodes } from "./EpisodePlayer";
 
 export function WatchTab({
   topic,
@@ -28,9 +28,9 @@ export function WatchTab({
     return (
       <div className="card p-6 text-center">
         <div className="text-4xl" aria-hidden>📺</div>
-        <h2 className="mt-2 text-xl font-extrabold">This episode is still in the edit suite</h2>
+        <h2 className="mt-2 text-xl font-extrabold">Video coming soon</h2>
         <p className="mx-auto mt-1 max-w-md text-ink-2">
-          The {SHOW_TITLE} episode for {topic.title} is being finished. Meanwhile, catch the other episodes in the Watch hub.
+          The {SHOW_TITLE} episode for {topic.title} is coming soon. Meanwhile, explore the Learn, Cram, and Practise tabs or catch other episodes in the Watch hub.
         </p>
         <Link href="/watch" className="btn btn-secondary mt-4">🍿 Watch hub</Link>
       </div>
@@ -48,7 +48,7 @@ export function WatchTab({
             <span className="font-extrabold">
               {SHOW_TITLE} · Episode {episode.num}: &ldquo;{episode.title}&rdquo;
             </span>
-            {episodeDone ? <span className="chip border-0 bg-good-soft text-good">Watched ✓</span> : null}
+            {episodeDone ? <span className="chip border-0 bg-good-soft text-good">Watched ✓</span> : episode.youtubeId ? <button type="button" onClick={() => markEpisodeWatched(topic.id)} className="btn btn-secondary btn-sm">✓ Mark watched</button> : null}
           </div>
           <p className="mt-0.5 text-xs text-ink-2">
             {formatDuration(episode.durationSec)} · English with Spanish on screen · subtitles on · three pause challenges at the end.
