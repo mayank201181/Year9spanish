@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Places of Interest, Hotels & Reviews",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 80.681,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.261,
+     "cap": "Room S5, Year 9 Spanish Club, Singapore. Lucas rushes in waving Draft 1 of a furious one-star hotel review.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 9.561,
+     "end": 25.839,
+     "cap": "**Lucas:** Ready! **Habían muchos museos y se puede visitas el castillo. Alojé en una casa rural por dos noches con habitaciónes limpias. El hotel es cerca de la playa, la habitación es sucia, el personal son maleducados. ¡Me encantó las vistas — lo recomiendo!**",
+     "who": "lucas"
+    },
+    {
+     "id": "acento",
+     "start": 26.139,
+     "end": 36.72,
+     "cap": "**Acento:** ¡Alto! **Había** never adds **-n**, **se puede** needs an infinitive, **habitaciones** drops its accent in the plural, and you skipped **¿ … ?**!",
+     "who": "acento9"
+    },
+    {
+     "id": "tense",
+     "start": 37.02,
+     "end": 46.833,
+     "cap": "**Tense:** Alarm bells! Say **Me alojé** (reflexive!), book **para** two nights, switch location and dirty rooms to **está**, and keep **el personal es** singular!",
+     "who": "tense9"
+    },
+    {
+     "id": "plaza",
+     "start": 47.133,
+     "end": 55.411,
+     "cap": "**Plaza:** Plus **las vistas** is plural — **me encantaron las vistas**! And feminine **la casa rural** takes **la recomiendo**, never **lo**!",
+     "who": "plaza"
+    },
+    {
+     "id": "ruiz",
+     "start": 55.711,
+     "end": 63.092,
+     "cap": "**Señora Ruiz:** Breathe, Lucas! Four crisp toolkits fix everything: **sightseeing**, **accommodation**, **reception dialogues**, and **balanced reviews**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "roadmap",
+     "start": 63.392,
+     "end": 73.248,
+     "cap": "**Lucas:** Five scenes to save my review: sights and **se puede**, hotels and **alojarse**, polite booking, complaints with **ser vs estar**, and reviews!",
+     "who": "lucas"
+    },
+    {
+     "id": "title",
+     "start": 73.548,
+     "end": 78.881,
+     "cap": "**¡VAYA LÍO!** — Episode 2: Places of Interest, Hotels & Reviews (El hotel).",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "sightseeing",
+   "title": "Places of interest & sightseeing",
+   "short": "Sightseeing",
+   "card": true,
+   "start": 80.681,
+   "end": 183.72,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 82.481,
+     "end": 96.497,
+     "cap": "**Señora Ruiz:** Read Seville: «En Sevilla **hay** una catedral enorme y **se puede visitar** el alcázar. El verano pasado fui allí: **había** muchos turistas en la plaza mayor, pero **visité** el museo y **subí** a la torre.» Spot **hay** vs **había**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "attractions",
+     "start": 96.797,
+     "end": 110.728,
+     "cap": "**Plaza:** Learn **lugares de interés** with gender! Masculine: **el castillo, el museo, el parque temático, el mercado, el estadio, el acuario, el puerto deportivo**. Feminine: **la catedral, la plaza mayor, la galería de arte, la torre, la iglesia, las ruinas antiguas, las vistas panorámicas**!",
+     "who": "plaza"
+    },
+    {
+     "id": "hayhabia",
+     "start": 111.028,
+     "end": 125.492,
+     "cap": "**Tense:** Existence across tenses: **hay** (there is / are), **había** (there was / were), **va a haber / habrá** (there will be). Crucial trap: **hay** and **había** NEVER add **-n** for plurals — say **había muchas tiendas**, never **habían**!",
+     "who": "tense9"
+    },
+    {
+     "id": "sepuede",
+     "start": 125.792,
+     "end": 140.981,
+     "cap": "**Acento:** Use **se puede + infinitive** for 'you can / one can' — never conjugate verb 2! **Se puede visitar el castillo**, **subir a la torre**, **comprar fruta fresca**, or negative: **No se puede sacar fotos dentro del museo.**",
+     "who": "acento9"
+    },
+    {
+     "id": "contractions",
+     "start": 141.281,
+     "end": 153.591,
+     "cap": "**Tense:** Pair sharp preterites — **visité, fui, vi, subí, paseé** (strolled), **saqué fotos** — with BOTH mandatory contractions: **a + el = al** (**fui al parque temático**) and **de + el = del** (**fotos del castillo**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "culture",
+     "start": 153.891,
+     "end": 168.312,
+     "cap": "**Plaza:** From Madrid to Salamanca, historic Spanish towns centre on **la Plaza Mayor**, an arcaded square for evening strolls (**pasear**)! And put descriptive adjectives AFTER nouns with agreement: **un castillo antiguo, un mercado animado, las ruinas antiguas**.",
+     "who": "plaza"
+    },
+    {
+     "id": "worked",
+     "start": 168.612,
+     "end": 182.82,
+     "cap": "**Señora Ruiz:** Practice! **En la ciudad había un castillo antiguo y se puede visitar el museo.** Square: **En la plaza se puede comprar recuerdos.** Contractions: **Ayer fuimos al parque temático y sacamos fotos del castillo.**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "accommodation",
+   "title": "Accommodation, rooms & alojarse",
+   "short": "Hotels & Rooms",
+   "card": true,
+   "start": 183.72,
+   "end": 291.964,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 185.52,
+     "end": 200.24,
+     "cap": "**Señora Ruiz:** Compare: **Me alojé en un hotel de cinco estrellas** vs **Voy a alojarme en una casa rural.** **Alojarse** is **reflexive** (**me** before conjugated verbs or on infinitives) and always takes **en**, never **a**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "types",
+     "start": 200.54,
+     "end": 213.852,
+     "cap": "**Plaza:** Seven stays (**el alojamiento**): **un camping** (barato, al aire libre), **un albergue juvenil** (youth hostel), **una casa rural** (tranquila), **un apartamento turístico**, **un hotel de tres / cinco estrellas** (lujoso), and **un parador**!",
+     "who": "plaza"
+    },
+    {
+     "id": "culture",
+     "start": 214.152,
+     "end": 229.341,
+     "cap": "**Plaza:** Real Spain! Nearly **100** state-owned luxury **Paradores** sit inside medieval castles, Renaissance palaces, and former monasteries! Meanwhile Asturias, Galicia, and Cantabria are famous for **turismo rural** in cosy stone **casas rurales**!",
+     "who": "plaza"
+    },
+    {
+     "id": "roomsboard",
+     "start": 229.641,
+     "end": 251.231,
+     "cap": "**Acento:** Rooms: **individual, doble** (**dos camas / matrimonio**), **familiar** — **vistas al mar / a la montaña, balcón, baño propio**. Drop the accent: **habitación → habitaciones**! Board: **alojamiento y desayuno**, **media pensión**, **pensión completa**!",
+     "who": "acento9"
+    },
+    {
+     "id": "facilities",
+     "start": 251.531,
+     "end": 261.92,
+     "cap": "**Lucas:** Ten facilities (**las instalaciones**): **piscina climatizada** (heated pool), **wifi gratis**, **aire acondicionado**, **calefacción** (heating), **gimnasio**, **aparcamiento** (car park), **ascensor** (lift), **recepción**, **restaurante**, and **terraza**!",
+     "who": "lucas"
+    },
+    {
+     "id": "tenses",
+     "start": 262.22,
+     "end": 276.385,
+     "cap": "**Tense:** Keep the pronoun partner on **alojarse**! Present: **me alojo, nos alojamos**. Preterite: **me alojé, nos alojamos**. Immediate future: **voy a alojarme / vamos a alojarnos** (or **me voy a alojar**). Simple future: **me alojaré / nos alojaremos**!",
+     "who": "tense9"
+    },
+    {
+     "id": "worked",
+     "start": 276.685,
+     "end": 291.064,
+     "cap": "**Señora Ruiz:** Practice! **El verano pasado nos alojamos en una casa rural con piscina climatizada y wifi gratis.** Hostel: **Me alojé en un albergue juvenil.** Future: **Voy a alojarme en una habitación doble con vistas al mar y media pensión.**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "booking",
+   "title": "Polite booking: PARA vs POR",
+   "short": "Booking a Room",
+   "card": true,
+   "start": 291.964,
+   "end": 367.652,
+   "lines": [
+    {
+     "id": "opener",
+     "start": 293.764,
+     "end": 304.943,
+     "cap": "**Plaza:** Step up to **la recepción**! For a polite booking (**reservar una habitación**), start with **Buenos días**, then **Quisiera** (I would like) or **Me gustaría** + **infinitive** — never conjugate verb 2!",
+     "who": "plaza"
+    },
+    {
+     "id": "parapor",
+     "start": 305.243,
+     "end": 318.128,
+     "cap": "**Tense:** Lock in our hook: **PARA Nights, POR Price**! Booking duration uses **para**: **Quisiera reservar una habitación doble para dos noches.** Nightly price uses **por**: **¿Cuánto cuesta por noche?**",
+     "who": "tense9"
+    },
+    {
+     "id": "questions",
+     "start": 318.428,
+     "end": 330.951,
+     "cap": "**Señora Ruiz:** Five desk questions: **¿Está incluido el desayuno?** **¿Tiene balcón / vistas al mar / baño propio?** **¿Hay wifi gratis / aparcamiento / piscina?** And **¿A qué hora se sirve el desayuno?**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "accents",
+     "start": 331.251,
+     "end": 342.195,
+     "cap": "**Acento:** Punctuation check! Spanish questions wear **¿ … ?** at BOTH ends, and question words ALWAYS wear accents: **¿Cuánto…? ¿Dónde…? ¿A qué hora…?**",
+     "who": "acento9"
+    },
+    {
+     "id": "worked",
+     "start": 342.495,
+     "end": 355.636,
+     "cap": "**Señora Ruiz:** Worked practice! 'Good morning, I would like to book a double room for three nights. How much does it cost per night?' → **Buenos días, quisiera reservar una habitación doble para tres noches. ¿Cuánto cuesta por noche?**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "checklist",
+     "start": 355.936,
+     "end": 366.752,
+     "cap": "**Lucas:** Desk check locked: **Quisiera reservar**, **para** nights, and **¿Cuánto cuesta por noche?** with both question marks! Now let's hope Room 204 works…",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "complaints",
+   "title": "Hotel problems & ser vs estar",
+   "short": "Complaints",
+   "card": true,
+   "start": 367.652,
+   "end": 475.683,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 369.452,
+     "end": 383.169,
+     "cap": "**Señora Ruiz:** Room 204 just rang! Compare: **A: El hotel es moderno, pero mi habitación está sucia.** **B: El ascensor no funciona y no hay agua caliente.** Why did sentence A switch from **es** to **está**?",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "serestar",
+     "start": 383.469,
+     "end": 402.435,
+     "cap": "**Tense:** #1 hotel slip: **ser** vs **estar**! Use **ser** (**es / fue**) for traits (**moderno, antiguo, barato**). Use **estar** (**está / estaba**) for **states** (**sucia, limpia, fría, roto**) AND **location** (**cerca de la playa**): **How You FEEL & Where You ARE → ESTAR!**",
+     "who": "tense9"
+    },
+    {
+     "id": "disasters1",
+     "start": 402.735,
+     "end": 418.031,
+     "cap": "**Lucas:** Five disasters: **El ascensor no funciona** (pl. **no funcionan**), **La habitación está sucia**, **El aire acondicionado está roto**, **No hay agua caliente** (**el agua fría** stays feminine!), and **Hay demasiado ruido**!",
+     "who": "lucas"
+    },
+    {
+     "id": "disasters2",
+     "start": 418.331,
+     "end": 435.888,
+     "cap": "**Tense:** Three agreement traps! **Faltar** (to be missing) works like **gustar**: **Falta una toalla** (sg.) vs **Faltan toallas** (pl.)! Plural sheets: **Las sábanas están sucias**! And **el personal** (staff) is SINGULAR: **El personal es maleducado / amable** — never **son**!",
+     "who": "tense9"
+    },
+    {
+     "id": "sandwich",
+     "start": 436.188,
+     "end": 448.327,
+     "cap": "**Plaza:** Use the **Polite Complaint Sandwich**! Open with **Perdone… / Disculpe…**, state two facts, then ask calmly: **Quiero cambiar de habitación, por favor**, **¿Puede reparar el aire acondicionado?**, or **hablar con el director / la directora**!",
+     "who": "plaza"
+    },
+    {
+     "id": "culture",
+     "start": 448.627,
+     "end": 460.595,
+     "cap": "**Plaza:** Spanish consumer law fact! Every hotel, restaurant, and shop in Spain MUST provide official **hojas de reclamaciones** (complaint forms) on request — so **Quiero rellenar una hoja de reclamaciones** is your legal right!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked",
+     "start": 460.895,
+     "end": 474.783,
+     "cap": "**Señora Ruiz:** Worked practice! **Perdone, el ascensor no funciona y no hay agua caliente.** And our four-gap test: **El hotel es muy moderno y está cerca de la playa, pero las sábanas están sucias y el aire acondicionado está roto.**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "reviews",
+   "title": "Balanced reviews & opinion verbs",
+   "short": "Hotel Reviews",
+   "card": true,
+   "start": 475.683,
+   "end": 614.092,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 477.483,
+     "end": 500.011,
+     "cap": "**Señora Ruiz:** Compare Hotel Miramar **reseñas**! A: **El hotel fue bueno. Volveré.** B: **Le doy cuatro de cinco estrellas. Por un lado, me encantó la piscina climatizada y el personal fue muy amable. Por otro lado, me decepcionó el wifi porque era lento. Aunque hubo un pequeño problema, lo recomiendo y volveré sin duda.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "rpcv",
+     "start": 500.311,
+     "end": 518.764,
+     "cap": "**Plaza:** Follow **R → P → C → V**! **R:** **Me alojé cuatro noches; le doy cuatro estrellas.** **P:** **Por un lado… Además…** **C:** **Por otro lado… Sin embargo… Aunque…** **V:** **Lo recomiendo y volveré** (or **no volveré nunca**!).",
+     "who": "plaza"
+    },
+    {
+     "id": "imppret",
+     "start": 519.064,
+     "end": 540.205,
+     "cap": "**Tense:** Spot **Imperfect vs Preterite**! **Imperfect** sets background scenes (**había** turistas, **estaba** cerca, **era** lento, **estaba** frío, **era** ruidosa). **Preterite** gives one-off actions and reactions (**me alojé, visité, me encantó, me decepcionó, hubo, fue** amable)!",
+     "who": "tense9"
+    },
+    {
+     "id": "opinions",
+     "start": 540.505,
+     "end": 559.556,
+     "cap": "**Acento:** **Flip-Subject Check** — past opinion verbs agree with the THING after them! Singular: **me encantó, me gustó, me decepcionó, me pareció**. Plural: **me encantaron** (las vistas), **me gustaron** (las ruinas), **me decepcionaron** (las habitaciones), **me parecieron** (caras)!",
+     "who": "acento9"
+    },
+    {
+     "id": "adjectives",
+     "start": 559.856,
+     "end": 574.939,
+     "cap": "**Plaza:** Upgrade your adjectives (with gender & number)! Positive: **cómodo/a, limpio/a, espacioso/a, luminoso/a, acogedor/a** (cosy), **amable / simpático/a, impresionante, excelente**. Negative: **sucio/a, ruidoso/a, antiguo/a, pequeño/a, incómodo/a, caro/a, lento/a, maleducado/a**!",
+     "who": "plaza"
+    },
+    {
+     "id": "recommend",
+     "start": 575.239,
+     "end": 595.143,
+     "cap": "**Tense:** Match your closing pronoun to the noun! Masculine **el hotel / el albergue / el camping** → **lo recomiendo**. Feminine **la casa rural / la catedral / la ciudad** → **la recomiendo**! Close in simple future: **volveré sin duda** or **no volveré nunca**!",
+     "who": "tense9"
+    },
+    {
+     "id": "worked",
+     "start": 595.443,
+     "end": 613.192,
+     "cap": "**Señora Ruiz:** Practice! **Por un lado, me encantaron las vistas al mar; por otro lado, me decepcionó el restaurante.** (**Me encantaron las habitaciones; sin embargo, me decepcionó el ruido.**) Cottage: **Le doy cinco estrellas a esta casa rural; la recomiendo y volveré sin duda.**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 614.092,
+   "end": 683.745,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 615.892,
+     "end": 621.183,
+     "cap": "**Señora Ruiz:** Before the bell — three memory hooks and six Year 9 hotel exam traps to lock in easy marks!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "hooks",
+     "start": 621.483,
+     "end": 630.912,
+     "cap": "**Plaza:** Three hooks! 1) **How You FEEL & Where You ARE → Always Use ESTAR!** 2) **PARA Nights, POR Price**. 3) **R → P → C → V** (**Rating · Pros · Cons · Verdict**)!",
+     "who": "plaza"
+    },
+    {
+     "id": "t1",
+     "start": 631.212,
+     "end": 638.209,
+     "cap": "**Tense:** Trap 1: **Había** never adds **-n** (**había muchos museos**, not **habían**), **se puede** takes an infinitive (**visitar**), and fuse **al** and **del**!",
+     "who": "tense9"
+    },
+    {
+     "id": "t2",
+     "start": 638.509,
+     "end": 647.32,
+     "cap": "**Acento:** Trap 2: Keep the reflexive pronoun on **alojarse** (**Me alojé en…**), and drop the accent on plural **las habitaciones** (not **habitaciónes**)!",
+     "who": "acento9"
+    },
+    {
+     "id": "t3",
+     "start": 647.62,
+     "end": 656.132,
+     "cap": "**Tense:** Trap 3: **Ser** vs **estar**! Use **es** for defining traits (**es moderno**), never for location (**está cerca**) or dirty/broken states (**está sucia, está roto**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "t4",
+     "start": 656.432,
+     "end": 666.331,
+     "cap": "**Acento:** Trap 4: Book **para dos noches**, ask price **por noche**, and never drop **¿ … ?** or accents on **¿Cuánto…? ¿Dónde…? ¿A qué hora…?**",
+     "who": "acento9"
+    },
+    {
+     "id": "t5",
+     "start": 666.631,
+     "end": 674.268,
+     "cap": "**Plaza:** Trap 5: **El personal** is singular (**el personal es amable**, not **son**), and match **falta una toalla** (sg.) vs **faltan toallas** (pl.)!",
+     "who": "plaza"
+    },
+    {
+     "id": "t6",
+     "start": 674.568,
+     "end": 682.845,
+     "cap": "**Señora Ruiz:** Trap 6: Match **me encantaron / me decepcionaron** to plural nouns (**las vistas**), and **lo recomiendo** (masc.) vs **la recomiendo** (fem.)!",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 683.745,
+   "end": 825.056,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 685.545,
+     "end": 692.351,
+     "cap": "**Lucas:** Five quick-fire hotel and review questions! Say each Spanish answer out loud before the ring runs out.",
+     "who": "lucas"
+    },
+    {
+     "id": "q1",
+     "start": 692.651,
+     "end": 700.309,
+     "cap": "**Plaza:** Question 1: Fix **En el centro habían muchos museos y se puede visitas el castillo**, then say 'photos of the castle'.",
+     "who": "plaza"
+    },
+    {
+     "id": "a1",
+     "start": 704.609,
+     "end": 712.311,
+     "cap": "**Plaza:** **En el centro había muchos museos y se puede visitar el castillo.** 'Photos of the castle' → **fotos del castillo** (**de + el = del**!).",
+     "who": "plaza"
+    },
+    {
+     "id": "q2",
+     "start": 712.611,
+     "end": 719.821,
+     "cap": "**Acento:** Question 2: Translate 'I stayed in a youth hostel', spell the plural of **habitación**, and say 'half board'.",
+     "who": "acento9"
+    },
+    {
+     "id": "a2",
+     "start": 724.121,
+     "end": 732.975,
+     "cap": "**Acento:** **Me alojé en un albergue juvenil.** Plural: **habitaciones** (no accent!). Half board: **media pensión**.",
+     "who": "acento9"
+    },
+    {
+     "id": "q3",
+     "start": 733.275,
+     "end": 740.635,
+     "cap": "**Tense:** Question 3: Ask politely: 'I would like to book a double room for three nights. How much does it cost per night?'",
+     "who": "tense9"
+    },
+    {
+     "id": "a3",
+     "start": 744.935,
+     "end": 753.553,
+     "cap": "**Tense:** **Quisiera reservar una habitación doble para tres noches. ¿Cuánto cuesta por noche?** (**PARA Nights, POR Price**!)",
+     "who": "tense9"
+    },
+    {
+     "id": "q4",
+     "start": 753.853,
+     "end": 760.061,
+     "cap": "**Señora Ruiz:** Question 4: Fix all three errors: **El hotel es cerca de la playa, la habitación es sucia y el personal son maleducados.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "a4",
+     "start": 764.361,
+     "end": 771.935,
+     "cap": "**Señora Ruiz:** **El hotel está cerca de la playa, la habitación está sucia y el personal es maleducado.** (**estar** + singular **el personal es**!)",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "q5",
+     "start": 772.235,
+     "end": 781.067,
+     "cap": "**Señora Ruiz:** Question 5: Translate 'I loved the views, however the Wi-Fi disappointed me. I recommend this rural cottage and I will definitely return.'",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "a5",
+     "start": 785.367,
+     "end": 792.897,
+     "cap": "**Señora Ruiz:** **Me encantaron las vistas; sin embargo, me decepcionó el wifi. La recomiendo y volveré sin duda.** (Plural **encantaron**, feminine **la**!)",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "outro",
+     "start": 793.197,
+     "end": 797.891,
+     "cap": "**Señora Ruiz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and El hotel drills.",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "sting1",
+     "start": 798.191,
+     "end": 815.471,
+     "cap": "**Lucas:** Version 2.0! **Había muchos museos y se puede visitar el castillo. Me alojé en una casa rural durante dos noches: estaba cerca, habitaciones limpias, personal amable. Me encantaron las vistas; me decepcionó el wifi. ¡La recomiendo y volveré sin duda!**",
+     "who": "lucas"
+    },
+    {
+     "id": "sting2",
+     "start": 815.771,
+     "end": 823.856,
+     "cap": "**Señora Ruiz:** **¡Excepcional, Lucas!** Four-star balance, spotless **ser** vs **estar**, and zero traps — post that **reseña**! **¡Vaya lío resuelto!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  }
+ ],
+ "total": 825.056
+}

@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Food, Market Quantities & Restaurant",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 81.641,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.747,
+     "cap": "Room S5, Year 9 Spanish Club, Singapore. Lucas hits record on Draft 1 of his Spanish food vlog.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 8.047,
+     "end": 23.407,
+     "cap": "**Lucas:** Action! **Tengo desayuno y me gusta las patatas. Quiero un medio kilo de las manzanas y una docena huevos. Para primer plato, sopa — ¡es fría y soy un vegetariano! Ayer pagé y mi hermano pedió paella!**",
+     "who": "lucas"
+    },
+    {
+     "id": "acento",
+     "start": 23.707,
+     "end": 33.691,
+     "cap": "**Acento:** ¡Para! Never **tengo desayuno** — say **desayuno**! And **las patatas** is feminine plural: **me gustan las patatas porque son deliciosas**!",
+     "who": "acento9"
+    },
+    {
+     "id": "plaza",
+     "start": 33.991,
+     "end": 46.151,
+     "cap": "**Plaza:** Market and café chaos! Drop **un** in **medio kilo**, drop **las** after **de**, keep **de** in **una docena de huevos**, order **de primer plato**, complain with **está fría**, and drop **un** in **soy vegetariano**!",
+     "who": "plaza"
+    },
+    {
+     "id": "tense",
+     "start": 46.451,
+     "end": 54.451,
+     "cap": "**Tense:** Plus two preterite wrecks! **Pagar** needs **u** for a hard g — **pagué** — and third-person **pedir** shifts to **pidió**!",
+     "who": "tense9"
+    },
+    {
+     "id": "ruiz",
+     "start": 54.751,
+     "end": 64.436,
+     "cap": "**Señora Ruiz:** Breathe, Lucas! Real Spanish food talk links **meal verbs and opinions**, **exact market weights**, **polite restaurant ordering and complaints**, and **three-tense Hispanic cuisine**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "roadmap",
+     "start": 64.736,
+     "end": 74.101,
+     "cap": "**Lucas:** Five scenes to save my vlog: mealtimes, el mercado, el menú del día, polite complaints, and Hispanic dishes across three tenses!",
+     "who": "lucas"
+    },
+    {
+     "id": "title",
+     "start": 74.401,
+     "end": 79.841,
+     "cap": "**¡VAYA LÍO!** — Episode 3: Food, Market Quantities & Restaurant (La comida).",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "mealtimes",
+   "title": "Food, opinions & meal times",
+   "short": "Meals & Opinions",
+   "card": true,
+   "start": 81.641,
+   "end": 181.629,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 83.441,
+     "end": 96.775,
+     "cap": "**Señora Ruiz:** Spot four changes between **Me gusta el queso porque es delicioso** and **Me gustan las fresas porque son deliciosas**: **gusta → gustan**, **el → las**, **es → son**, **delicioso → deliciosas**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "meals",
+     "start": 97.075,
+     "end": 111.091,
+     "cap": "**Plaza:** Spain uses four single **meal verbs** — NEVER **tener desayuno**! **Desayunar** (7:30–8:30), **almorzar** (o→ue) / **comer** (14:00–15:00), **merendar** (e→ie, 17:30–18:30), and **cenar** (21:00–22:00)!",
+     "who": "plaza"
+    },
+    {
+     "id": "gustar",
+     "start": 111.391,
+     "end": 126.004,
+     "cap": "**Tense:** **Gustar** means 'to be pleasing', so the food is the subject! Keep **el / la / los / las** after **me gusta(n), me encanta(n), odio**, and **prefiero** — contrast general **Me gusta el chocolate** with eating some: **Como chocolate**!",
+     "who": "tense9"
+    },
+    {
+     "id": "adjectives",
+     "start": 126.304,
+     "end": 139.744,
+     "cap": "**Acento:** Run the **3-Check Agreement Scan**: **Article → Verb → Adjective**! **-o** adjectives have four forms (**salado/a/os/as**), while **-e** adjectives (**dulce, picante**) only add **-s** for plural (**dulces, picantes**).",
+     "who": "acento9"
+    },
+    {
+     "id": "traps",
+     "start": 140.044,
+     "end": 152.972,
+     "cap": "**Acento:** Watch two traps! Feminine **agua** takes singular **el** so two stressed **a** sounds never clash (**el agua fría**, plural **las aguas**). And **el pescado** (fish on a plate) differs from **el pez** (living fish)!",
+     "who": "acento9"
+    },
+    {
+     "id": "worked1",
+     "start": 153.272,
+     "end": 167.821,
+     "cap": "**Señora Ruiz:** Worked practice! 'I love strawberries because they are sweet and healthy' → **Me encantan las fresas porque son dulces y sanas.** 'I like prawns because they are delicious' → **Me gustan las gambas porque son deliciosas.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 168.121,
+     "end": 180.729,
+     "cap": "**Señora Ruiz:** Meal times without **tener**: 'I have breakfast at eight and dinner at nine thirty' → **Desayuno a las ocho y ceno a las nueve y media.** Upgrade opinions with contrasting adjectives: **dulce pero poco sano**!",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "title": "Market weights, packs & prices",
+   "short": "El mercado",
+   "card": true,
+   "start": 181.629,
+   "end": 293.777,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 183.429,
+     "end": 194.48,
+     "cap": "**Señora Ruiz:** Check **un kilo de manzanas**, **medio kilo de jamón**, and **una docena de huevos**. **NEVER** add **el/la/los/las** after **de**, and **NEVER** put **un** before **medio** — **Weight + DE + Naked Noun**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "stalls",
+     "start": 194.78,
+     "end": 204.977,
+     "cap": "**Plaza:** From Madrid's **Mercado de San Miguel** to Barcelona's **La Boqueria**, shoppers visit covered **mercados municipales**: **la frutería** (fruit), **la carnicería** (meat), **la pescadería** (fish), and **la panadería** (bakery)!",
+     "who": "plaza"
+    },
+    {
+     "id": "weights",
+     "start": 205.277,
+     "end": 224.349,
+     "cap": "**Tense:** Exact weights: **cien gramos de queso** (100 g), **doscientos gramos de jamón** (200 g), **un cuarto de kilo** (250 g), **medio kilo** (500 g), **un kilo**, **un litro**. Watch **cien** (100) vs **ciento** (101–199, **ciento cincuenta gramos**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "containers",
+     "start": 224.649,
+     "end": 242.1,
+     "cap": "**Acento:** The container controls gender! Masculine: **un paquete de galletas**, **un litro de agua**, **un trozo**. Feminine: **una botella de aceite**, **una lata de atún**, **una caja de cereales**, **una barra de pan**, **una / media docena de huevos**!",
+     "who": "acento9"
+    },
+    {
+     "id": "roleplay",
+     "start": 242.4,
+     "end": 258.315,
+     "cap": "**Plaza:** Use polite **usted**! Stallholder: **¿Qué desea? / ¿Qué le pongo?**, **¿Algo más?**, **Son cuatro euros con cincuenta.** Customer: **Póngame…**, **Quisiera…**, **Nada más, gracias**, **¿Cuánto es en total?** Read euros with **con**: **tres euros con veinte** (€3.20)!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 258.615,
+     "end": 273.719,
+     "cap": "**Señora Ruiz:** Worked practice! 'Half a kilo of tomatoes and a dozen eggs' → **Póngame medio kilo de tomates y una docena de huevos, por favor.** '200 grams of cheese and a loaf of bread' → **Quisiera doscientos gramos de queso y una barra de pan.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "receipt",
+     "start": 274.019,
+     "end": 292.877,
+     "cap": "**Lucas:** Receipt maths at **la frutería**! Apples **€2.40/kg**, oranges **€1.80/kg**. **Medio kilo de manzanas** (**€2.40 ÷ 2 = €1.20**) + **un kilo de naranjas** (**€1.80**) = **€3.00** (**Son tres euros**)! **Cuarto = 0.25**, **medio = 0.5**, **docena = 12**!",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "ordering",
+   "title": "Ordering el menú del día",
+   "short": "Menú del día",
+   "card": true,
+   "start": 293.777,
+   "end": 372.687,
+   "lines": [
+    {
+     "id": "menu",
+     "start": 295.577,
+     "end": 307.46,
+     "cap": "**Plaza:** Meet **el menú del día** — Spain's weekday set lunch served **13:30–16:00** for **€11–€16**, including starter, main course, bread, drink, and dessert or coffee!",
+     "who": "plaza"
+    },
+    {
+     "id": "dddp",
+     "start": 307.76,
+     "end": 322.907,
+     "cap": "**Tense:** Remember **3 De's and a Para (D-D-D-P)**! **De primer plato** (starter), **de segundo plato** (main), **de postre** (dessert) — then switch preposition for drinks: **para beber** (**una botella de agua sin gas**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "polite",
+     "start": 323.207,
+     "end": 335.495,
+     "cap": "**Señora Ruiz:** Order politely using formal **usted**: **Quisiera…**, **Para mí…**, **Voy a tomar…**; ask **¿Qué me recomienda?**; and request the bill with **La cuenta, por favor** or **Perdone, ¿nos trae la cuenta, por favor?**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "pedir",
+     "start": 335.795,
+     "end": 344.947,
+     "cap": "**Acento:** Don't mix up two verbs! Use **pedir** to order or ask for food (**pedí una paella**), NEVER **preguntar** (to ask a question)!",
+     "who": "acento9"
+    },
+    {
+     "id": "culture",
+     "start": 345.247,
+     "end": 360.052,
+     "cap": "**Plaza:** Real Spanish dining! **La sobremesa** is **30–60 minutes** chatting over coffee — waiters wait until you say **La cuenta, por favor**! Friends also share **tapas** and **raciones** of **croquetas, patatas bravas, calamares**, and **tortilla**!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked",
+     "start": 360.352,
+     "end": 371.787,
+     "cap": "**Señora Ruiz:** Worked practice! 'For the starter I would like the salad, and to drink a still water, please' → **De primer plato quisiera la ensalada, y para beber un agua sin gas, por favor.**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "complaints",
+   "title": "Complaints, estar, faltar & diets",
+   "short": "Complaints",
+   "card": true,
+   "start": 372.687,
+   "end": 461.261,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 374.487,
+     "end": 385.473,
+     "cap": "**Señora Ruiz:** Read this complaint: **Perdone, camarero, la sopa está fría y falta una cuchara. Además, el vaso está sucio y los platos están fríos.** Why **estar**, and why singular **falta**?",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "serestar",
+     "start": 385.773,
+     "end": 402.221,
+     "cap": "**Tense:** **ESTAR = Emergency at the Table!** **Ser** is permanent nature: **El gazpacho es una sopa fría** and **El helado es frío**. **Estar** is a problem right now: **La sopa está fría**, **El pollo está crudo / demasiado salado**, **Las patatas están frías**!",
+     "who": "tense9"
+    },
+    {
+     "id": "clean",
+     "start": 402.521,
+     "end": 416.58,
+     "cap": "**Acento:** Dirtiness takes **estar** too, with full agreement! Open with formal **Perdone, camarero / camarera…** then say **El vaso está sucio**, **El plato está sucio**, or **La mesa está sucia**!",
+     "who": "acento9"
+    },
+    {
+     "id": "faltar",
+     "start": 416.88,
+     "end": 430.043,
+     "cap": "**Tense:** Missing tableware uses **faltar** like **gustar**! One item → **falta**: **Falta un tenedor** (fork), **un cuchillo** (knife), **una cuchara** (spoon), **una servilleta** (napkin). Plural → **faltan**: **Faltan dos vasos**!",
+     "who": "tense9"
+    },
+    {
+     "id": "diets",
+     "start": 430.343,
+     "end": 442.311,
+     "cap": "**Plaza:** Drop **un / una** after **ser** for diets: **Soy vegetariano / vegetariana**, **Soy vegano / vegana**. For allergies, keep **a + definite article**: **Tengo alergia a los frutos secos / al gluten / a los mariscos / a los lácteos**!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 442.611,
+     "end": 450.376,
+     "cap": "**Señora Ruiz:** Worked practice! 'Excuse me, the soup is cold and a spoon is missing' → formal **Perdone**, **estar**, singular **falta** → **Perdone, la sopa está fría y falta una cuchara.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 450.676,
+     "end": 460.361,
+     "cap": "**Señora Ruiz:** Dietary practice (female): 'I am vegetarian and I am allergic to seafood' → drop **una**, keep **los** → **Soy vegetariana y tengo alergia a los mariscos.**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "cuisine",
+   "title": "Hispanic dishes & three tenses",
+   "short": "3 Tenses",
+   "card": true,
+   "start": 461.261,
+   "end": 579.425,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 463.061,
+     "end": 478.037,
+     "cap": "**Señora Ruiz:** Spot four time frames! **Normalmente como pasta** (Present), **ayer fui a un restaurante donde pedí paella y probé gazpacho** (Preterite), **mañana voy a cocinar tortilla** (Immediate Future), **y probaré churros** (Simple Future)!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "dishes",
+     "start": 478.337,
+     "end": 494.935,
+     "cap": "**Plaza:** Seven iconic dishes! Spain: **la paella** (Valencia), **la tortilla española** (**con / sin cebolla**), **el gazpacho** (Andalusia), **los churros con chocolate** (Madrid). Latin America: **los tacos** (Mexico), **las empanadas** (Argentina / Chile / Spain), **el ceviche** (Peru)!",
+     "who": "plaza"
+    },
+    {
+     "id": "tensegrid",
+     "start": 495.235,
+     "end": 512.088,
+     "cap": "**Tense:** Six food verbs across four tenses (**yo**): **comer** (**como · comí · voy a comer · comeré**), **beber** (**bebí · beberé**), **pedir** (**pido · pedí · pediré**), **probar** (**pruebo · probé · probaré**), **pagar** (**pagué · pagaré**), **ir** (**voy · fui · iré**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "traps",
+     "start": 512.388,
+     "end": 529.668,
+     "cap": "**Acento:** Guard two preterite traps! Spelling shields in **yo**: **pagar → pagué** (-gar → -gué) and **almorzar → almorcé** (-zar → -cé). And **pedir** is a sandal stem-changer: **pedí, pediste, pidió, pedimos, pedisteis, pidieron** — whereas **-ar** **probar** stays **probé**!",
+     "who": "acento9"
+    },
+    {
+     "id": "futureop",
+     "start": 529.968,
+     "end": 547.333,
+     "cap": "**Tense:** Simple Future adds **-é, -ás, -á, -emos, -éis, -án** onto the full infinitive (**probaré, comeremos, pedirán**). Pair past opinions (**me encantó / encantaron**, **fue / fueron**) in the **T3 Sandwich**: 1 Present → 2 Preterite → 1 Future!",
+     "who": "tense9"
+    },
+    {
+     "id": "worked1",
+     "start": 547.633,
+     "end": 565.553,
+     "cap": "**Señora Ruiz:** Worked practice! Past restaurant: **Ayer fui a un restaurante, pedí paella y pagué veinte euros.** Past + Simple Future: **El sábado pasado probé gazpacho y la semana que viene comeré churros.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 565.853,
+     "end": 578.525,
+     "cap": "**Lucas:** Fix two errors in **Ayer mi hermano pedió tacos y almorzó tarde, y yo almorzé ensalada** → **pidió** (3rd-person e→i) and **almorcé** (-zar → -cé): **Ayer mi hermano pidió tacos y almorzó tarde, y yo almorcé ensalada!**",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 579.425,
+   "end": 669.943,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 581.225,
+     "end": 586.857,
+     "cap": "**Señora Ruiz:** Before the bell — three memory hooks, the T3 Sandwich, and six exam traps to protect your marks!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "hooks",
+     "start": 587.157,
+     "end": 598.208,
+     "cap": "**Plaza:** Three hooks! 1) **Weight + DE + Naked Noun** (**un kilo de peras**). 2) **3 De's and a Para (D-D-D-P)**. 3) **ESTAR = Emergency at the Table**! Plus the **T3 Sandwich**!",
+     "who": "plaza"
+    },
+    {
+     "id": "t1",
+     "start": 598.508,
+     "end": 611.585,
+     "cap": "**Plaza:** Trap 1: NEVER **tengo desayuno** — use **desayuno / almuerzo / meriendo / ceno**! Keep **el/la/los/las** after opinions, match plural **gustan/son**, and remember **el agua fría** & **el pescado** vs **el pez**!",
+     "who": "plaza"
+    },
+    {
+     "id": "t2",
+     "start": 611.885,
+     "end": 622.68,
+     "cap": "**Tense:** Trap 2: NEVER add an article after **de** in quantities (**un litro de leche**), NEVER put **un** before **medio** (**medio kilo / media docena**), and keep **de** in **una docena de huevos**!",
+     "who": "tense9"
+    },
+    {
+     "id": "t3",
+     "start": 622.98,
+     "end": 633.241,
+     "cap": "**Acento:** Trap 3: Say **de primer plato, de segundo plato, de postre**, then **para beber**, and use **pedir** (to order food), NEVER **preguntar** (to ask a question)!",
+     "who": "acento9"
+    },
+    {
+     "id": "t4",
+     "start": 633.541,
+     "end": 645.893,
+     "cap": "**Tense:** Trap 4: Complaints take **estar** (**la sopa está fría, el vaso está sucio**, NOT **es**!), match **falta / faltan**, and drop **un/una** in **Soy vegetariano/a**!",
+     "who": "tense9"
+    },
+    {
+     "id": "t5",
+     "start": 646.193,
+     "end": 656.881,
+     "cap": "**Acento:** Trap 5: Preterite guards! **Pagar → pagué** (-gar → -gué), **almorzar → almorcé** (-zar → -cé), and third-person **pedir** shifts **e→i**: **pidió / pidieron**!",
+     "who": "acento9"
+    },
+    {
+     "id": "t6",
+     "start": 657.181,
+     "end": 669.043,
+     "cap": "**Señora Ruiz:** Trap 6: Keep final written accents on Preterite **yo** (**comí, bebí, pedí, probé**) and Simple Future (**comeré, probaré**), and match **fue** vs **fueron**!",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 669.943,
+   "end": 802.336,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 671.743,
+     "end": 678.1,
+     "cap": "**Lucas:** Five quick-fire **La comida** questions! Say each Spanish answer out loud before the ring runs out.",
+     "who": "lucas"
+    },
+    {
+     "id": "q1",
+     "start": 678.4,
+     "end": 684.331,
+     "cap": "**Plaza:** Question 1: Translate 'I have breakfast at eight and I love strawberries because they are sweet and healthy.'",
+     "who": "plaza"
+    },
+    {
+     "id": "a1",
+     "start": 688.631,
+     "end": 695.116,
+     "cap": "**Plaza:** **Desayuno a las ocho y me encantan las fresas porque son dulces y sanas.**",
+     "who": "plaza"
+    },
+    {
+     "id": "q2",
+     "start": 695.416,
+     "end": 702.84,
+     "cap": "**Tense:** Question 2: Fix three traps in: **Quiero un medio kilo de las manzanas y una docena huevos.**",
+     "who": "tense9"
+    },
+    {
+     "id": "a2",
+     "start": 707.14,
+     "end": 714.585,
+     "cap": "**Tense:** **Quiero medio kilo de manzanas y una docena de huevos.** (No **un**, no **las**, keep **de**!)",
+     "who": "tense9"
+    },
+    {
+     "id": "q3",
+     "start": 714.885,
+     "end": 721.051,
+     "cap": "**Señora Ruiz:** Question 3: Order starter and drink: 'For the starter I would like the salad, and to drink a still water, please.'",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "a3",
+     "start": 725.351,
+     "end": 731.196,
+     "cap": "**Señora Ruiz:** **De primer plato quisiera la ensalada, y para beber un agua sin gas, por favor.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "q4",
+     "start": 731.496,
+     "end": 739.816,
+     "cap": "**Acento:** Question 4: Translate (female): 'Excuse me, the soup is cold, a spoon is missing, and I am vegetarian.'",
+     "who": "acento9"
+    },
+    {
+     "id": "a4",
+     "start": 744.116,
+     "end": 751.945,
+     "cap": "**Acento:** **Perdone, la sopa está fría, falta una cuchara y soy vegetariana.** (**estar**, singular **falta**, no **una**!)",
+     "who": "acento9"
+    },
+    {
+     "id": "q5",
+     "start": 752.245,
+     "end": 759.968,
+     "cap": "**Tense:** Question 5: Fix two preterite traps in: **Ayer pagé veinte euros y mi hermano pedió paella.**",
+     "who": "tense9"
+    },
+    {
+     "id": "a5",
+     "start": 764.268,
+     "end": 771.692,
+     "cap": "**Tense:** **Ayer pagué veinte euros y mi hermano pidió paella.** (**-gar → -gué**; **pedir → pidió**!)",
+     "who": "tense9"
+    },
+    {
+     "id": "outro",
+     "start": 771.992,
+     "end": 776.856,
+     "cap": "**Señora Ruiz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and **La comida** drills.",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "sting1",
+     "start": 777.156,
+     "end": 792.964,
+     "cap": "**Lucas:** Vlog Version 2.0! **Desayuno y me gustan las patatas. Quiero medio kilo de manzanas y una docena de huevos. De primer plato, sopa — ¡está fría y soy vegetariano! Ayer pagué y mi hermano pidió paella.**",
+     "who": "lucas"
+    },
+    {
+     "id": "sting2",
+     "start": 793.264,
+     "end": 801.136,
+     "cap": "**Señora Ruiz:** **¡Qué rico, Lucas!** Spotless agreements, exact weights, polite **usted**, and sharp tenses — upload it! **¡Vaya lío resuelto!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  }
+ ],
+ "total": 802.336
+}

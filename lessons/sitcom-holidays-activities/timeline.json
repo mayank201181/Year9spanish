@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Holidays: Destinations & Activities",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 79.807,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.661,
+     "cap": "Room S5, Year 9 Spanish Club, Singapore. Lucas rushes in with Draft 1 of his holiday blog.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 7.961,
+     "end": 24.452,
+     "cap": "**Lucas:** Ready to post! **En Verano voy a el campo en pie con mi amigos. El verano pasado fuí en Grecia, mi hermana tomo el sol, sacé fotos y jugé al tenis. Hace muy calor, voy visitar a Italia, ¡y las vacaciones fue divertido y fue bien!**",
+     "who": "lucas"
+    },
+    {
+     "id": "acento",
+     "start": 24.752,
+     "end": 32.197,
+     "cap": "**Acento:** ¡Para! Illegal accent on **fuí**, missing accent on **tomó** (now 'I take'!), and capitalised **Verano**!",
+     "who": "acento9"
+    },
+    {
+     "id": "tense",
+     "start": 32.497,
+     "end": 41.159,
+     "cap": "**Tense:** **Sacé** and **jugé** break the sounds, **hace muy calor** fails tense and grammar, and **voy visitar** dropped **a**!",
+     "who": "tense9"
+    },
+    {
+     "id": "plaza",
+     "start": 41.459,
+     "end": 52.701,
+     "cap": "**Plaza:** Plus **a el → al**, walking is **a pie**, **fui a Grecia**, and **las vacaciones** is feminine plural — NEVER **fue divertido** or **fue bien**!",
+     "who": "plaza"
+    },
+    {
+     "id": "ruiz",
+     "start": 53.001,
+     "end": 61.513,
+     "cap": "**Señora Ruiz:** Relax, Lucas! One holiday story joins **three time frames**: **present** habits, **preterite** past trips, and **immediate and simple future** plans!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "roadmap",
+     "start": 61.813,
+     "end": 71.648,
+     "cap": "**Lucas:** Five scenes to save my blog: destinations and transport, regular preterite, sound shield and irregulars, future and weather, and three-tense narratives!",
+     "who": "lucas"
+    },
+    {
+     "id": "title",
+     "start": 71.948,
+     "end": 78.007,
+     "cap": "**¡VAYA LÍO!** — Episode 1: Holidays: Destinations & Activities (Las vacaciones).",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "destinations",
+   "title": "Destinations, transport & companions",
+   "short": "Destinations",
+   "card": true,
+   "start": 79.807,
+   "end": 190.419,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 81.607,
+     "end": 93.404,
+     "cap": "**Señora Ruiz:** Spot two rules: **Voy a España en avión.** **Voy a la playa en coche.** **Voy al campo en tren.** **Voy a la montaña a pie.** Why **al**, and why **a pie**?",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "blueprint",
+     "start": 93.704,
+     "end": 103.517,
+     "cap": "**Plaza:** Use the **4-Slot Blueprint**: **1. ¿Cuándo?** **2. ¿Adónde?** **3. ¿Cómo?** **4. ¿Con quién?** E.g. **En verano, voy de vacaciones al extranjero en avión con mi familia.**",
+     "who": "plaza"
+    },
+    {
+     "id": "places",
+     "start": 103.817,
+     "end": 125.193,
+     "cap": "**Tense:** **¿Adónde?** pairs with **a**! Countries take no article (**a España, a Grecia, a Japón**); feminine takes **a la** (**a la costa, a la playa**); masculine contracts **a + el → al** (**al campo, al extranjero**); plurals take **a los / a las** (**a las Islas Baleares, a los Pirineos, a los Estados Unidos**).",
+     "who": "tense9"
+    },
+    {
+     "id": "transport",
+     "start": 125.493,
+     "end": 139.957,
+     "cap": "**Plaza:** Vehicles use **en** + bare noun (NO **el / la**!): **en avión, en tren, en barco, en ferri, en coche, en autocar** (coach, vs **autobús**), **en metro, en bici**. Exceptions use **a**: **a pie** (on foot) and **a caballo** (on horseback) — NEVER **en pie**!",
+     "who": "plaza"
+    },
+    {
+     "id": "companions",
+     "start": 140.257,
+     "end": 156.471,
+     "cap": "**Acento:** Match **mi** (sg.) vs **mis** (pl.): **con mi familia** vs **con mis padres / amigos**, plus **con el colegio** or **solo / sola**. Keep months and seasons **lowercase**: **en verano, en invierno, en agosto, en Semana Santa**!",
+     "who": "acento9"
+    },
+    {
+     "id": "culture",
+     "start": 156.771,
+     "end": 172.664,
+     "cap": "**Plaza:** In Spain, high-speed **AVE** trains (**rápido y ecológico**) link Madrid to Barcelona or Seville in ~2.5 hours. Families take **un puente** (long-weekend bridge) **a la costa**, and walkers trek **El Camino de Santiago** **a pie** or **en bicicleta**!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked",
+     "start": 172.964,
+     "end": 189.519,
+     "cap": "**Señora Ruiz:** Worked practice! **Normalmente en verano voy de vacaciones al campo en tren con mis amigos.** Coast by coach → **En verano voy a la costa en autocar con mi familia.** Gap-fill: **vamos al extranjero en barco, pero nos movemos a pie.**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "preterite",
+   "title": "Regular preterite & the accent rule",
+   "short": "Regular Past",
+   "card": true,
+   "start": 190.419,
+   "end": 290.279,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 192.219,
+     "end": 208.368,
+     "cap": "**Acento:** Spot one tiny mark! **A:** **Nado en el mar y tomo el sol.** **B:** **Nadó en el mar y tomó el sol.** **A** = **I** swim/sunbathe (present); **B** = **he/she** swam/sunbathed (past)! Without the accent, **nade** isn't past at all!",
+     "who": "acento9"
+    },
+    {
+     "id": "whatis",
+     "start": 208.668,
+     "end": 216.796,
+     "cap": "**Señora Ruiz:** The **preterite** (**pretérito indefinido**) reports **completed past holiday actions** on a specific trip — triggered by **el verano pasado, el año pasado, ayer**, and **la semana pasada**.",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "arendings",
+     "start": 217.096,
+     "end": 234.397,
+     "cap": "**Tense:** Regular **-ar** (**visitar**): drop **-ar** and add **-é, -aste, -ó, -amos, -asteis, -aron** — **visité, visitaste, visitó, visitamos, visitasteis, visitaron**! Accents ONLY on **yo (-é)** and **él/ella (-ó)**; NO **-s** on **tú**!",
+     "who": "tense9"
+    },
+    {
+     "id": "erirendings",
+     "start": 234.697,
+     "end": 249.439,
+     "cap": "**Tense:** Regular **-er** and **-ir** share the **exact same** endings: **-í, -iste, -ió, -imos, -isteis, -ieron**! **Comer** → **comí, comiste, comió, comimos, comisteis, comieron**; **subir** → **subí, subiste, subió, subimos, subisteis, subieron**!",
+     "who": "tense9"
+    },
+    {
+     "id": "spotlight",
+     "start": 249.739,
+     "end": 263.541,
+     "cap": "**Acento:** Preterite accents carry BOTH **tense** and **person**! **Nado / tomo** = I (present); **nadó / tomó** = he/she (past); **nadé / tomé** = I (past)!",
+     "who": "acento9"
+    },
+    {
+     "id": "nosotros",
+     "start": 263.841,
+     "end": 275.575,
+     "cap": "**Señora Ruiz:** Check **nosotros**! Regular **-ar** and **-ir** match present (**visitamos, salimos**), so time markers (**ayer, el verano pasado**) clarify. Meanwhile **-er** changes: **comemos** (we eat) vs **comimos** (we ate)!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked",
+     "start": 275.875,
+     "end": 289.379,
+     "cap": "**Señora Ruiz:** Worked practice! 'My sister swam in the sea, we ate paella, and I had a fantastic time' → **Mi hermana nadó en el mar, comimos paella y lo pasé fenomenal** (or **lo pasé bomba**; negative: **lo pasé fatal / mal**).",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "irregulars",
+   "title": "Sound shield & irregular superstars",
+   "short": "Shield & Twins",
+   "card": true,
+   "start": 290.279,
+   "end": 391.12,
+   "lines": [
+    {
+     "id": "whyshield",
+     "start": 292.079,
+     "end": 297.839,
+     "cap": "**Lucas:** Wait — why cross out **sacé** and **jugé**? Aren't **sacar** and **jugar** regular **-ar** verbs?",
+     "who": "lucas"
+    },
+    {
+     "id": "shield",
+     "start": 298.139,
+     "end": 317.872,
+     "cap": "**Tense:** Spanish is phonetic! Before **e**, **c** goes soft and **g** goes raspy, so **sacé** sounds wrong! In **yo** ONLY, raise the Sound Shield: **-car → -qué** (**saqué, practiqué, busqué**), **-gar → -gué** (**jugué, llegué, pagué**), **-zar → -cé** (**crucé, empecé, organicé**). **CAR-GAR-ZAR → QUÉ-GUÉ-CÉ!**",
+     "who": "tense9"
+    },
+    {
+     "id": "yoonly",
+     "start": 318.172,
+     "end": 333.532,
+     "cap": "**Acento:** ONLY **yo (-é)** changes! Every other person stays regular: **sacaste, sacó, jugamos, llegaron**. And NO **u→ue** boot in **jugar**: present **JUE-go** stresses the stem, while past **ju-GUÉ** stresses the ending!",
+     "who": "acento9"
+    },
+    {
+     "id": "twins",
+     "start": 333.832,
+     "end": 350.557,
+     "cap": "**Tense:** Meet the **identical twins**: **ir** (to go) and **ser** (to be) share **fui, fuiste, fue, fuimos, fuisteis, fueron**! Context decides: **Fui a Málaga** (I went to Málaga) vs **Fue increíble** (It was incredible)!",
+     "who": "tense9"
+    },
+    {
+     "id": "others",
+     "start": 350.857,
+     "end": 365.513,
+     "cap": "**Tense:** Three more superstars! **Hacer**: **hice, hiciste, hizo, hicimos, hicisteis, hicieron** (**Hice turismo, Hizo sol**). **Ver**: **vi, viste, vio, vimos, visteis, vieron** (**Vi monumentos**). **Tener**: **tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron** (**Tuve un problema**).",
+     "who": "tense9"
+    },
+    {
+     "id": "noaccents",
+     "start": 365.813,
+     "end": 378.912,
+     "cap": "**Acento:** Accent Alarm! ZERO written accents on **fui, fue, vi, vio, hice, hizo, tuve, tuvo** — NEVER **fuí** or **ví**! Pair **fue** with bold reactions: **Fue inolvidable / increíble / un desastre!**",
+     "who": "acento9"
+    },
+    {
+     "id": "worked",
+     "start": 379.212,
+     "end": 390.22,
+     "cap": "**Señora Ruiz:** Worked practice for Tenerife (**ir, tomar, sacar, jugar** in **yo**): **El verano pasado fui a Tenerife, tomé el sol, saqué muchas fotos y jugué al tenis en la playa.** And **practicar** (yo) → **practiqué**!",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "futureweather",
+   "title": "Future plans & 3-tense weather",
+   "short": "Future & Weather",
+   "card": true,
+   "start": 391.12,
+   "end": 503.247,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 392.92,
+     "end": 404.376,
+     "cap": "**Señora Ruiz:** Compare: **1. El año que viene voy a viajar a México.** **2. Viajaré a México.** **3. Mañana va a hacer mucho calor.** Why **mucho calor** instead of **muy calor**?",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "immfuture",
+     "start": 404.676,
+     "end": 419.14,
+     "cap": "**Tense:** **Immediate future** ('going to') = 3-brick **V-A-I** chain: **[ir] + a + [infinitive]**! **voy a visitar, vas a nadar, va a tomar el sol, vamos a viajar, vais a comprar recuerdos, van a esquiar**. NEVER drop **a** (**voy visitar** ✗) or conjugate verb 2 (**va a llueve** ✗)!",
+     "who": "tense9"
+    },
+    {
+     "id": "simplefuture",
+     "start": 419.44,
+     "end": 437.445,
+     "cap": "**Tense:** **Simple future** ('will') = **full infinitive** + **-é, -ás, -á, -emos, -éis, -án** (accent on every ending except **-emos**, from fusing with **haber**!): **viajaré a Italia, comeremos tapas, iré a la playa**! Irregular stems: **haré, tendré, saldré**!",
+     "who": "tense9"
+    },
+    {
+     "id": "wishes",
+     "start": 437.745,
+     "end": 449.521,
+     "cap": "**Plaza:** Add wishes with **me gustaría + infinitive**: **Me gustaría ir a Costa Rica porque hay playas preciosas.** Future triggers: **el año que viene, el próximo año, el verano que viene, mañana, en el futuro**!",
+     "who": "plaza"
+    },
+    {
+     "id": "weathergrid",
+     "start": 449.821,
+     "end": 468.232,
+     "cap": "**Plaza:** Switch **el tiempo** across three tenses! **hizo / hace / va a hacer (hará)** + **sol, calor, frío, buen/mal tiempo, viento**; **llovió / llueve / va a llover**; **nevó / nieva / va a nevar**; **estuvo / está / va a estar nublado**; **hubo / hay / va a haber tormenta**!",
+     "who": "plaza"
+    },
+    {
+     "id": "muchomuy",
+     "start": 468.532,
+     "end": 487.455,
+     "cap": "**Acento:** Noun-or-Adjective Test! **Calor, frío, sol, viento** are **nouns** → **mucho** (**hace mucho calor**)! Only **adjectives** (**muy caluroso / nublado / soleado**) take **muy**! And **la Costa del Sol** & **las Islas Baleares** get over **300 sunny days** a year!",
+     "who": "acento9"
+    },
+    {
+     "id": "worked",
+     "start": 487.755,
+     "end": 502.347,
+     "cap": "**Señora Ruiz:** Worked practice! **El año que viene vamos a viajar a Grecia porque va a hacer mucho sol y me gustaría nadar en el mar.** Rain tomorrow → **Mañana va a llover.** Simple future → **Visitaré Madrid y haré muchas fotos.**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "narratives",
+   "title": "Opinions & 3-tense narratives",
+   "short": "3-Tense Bridge",
+   "card": true,
+   "start": 503.247,
+   "end": 631.565,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 505.047,
+     "end": 524.545,
+     "cap": "**Señora Ruiz:** Compare two answers! Student 1: **Fui a España. Nadé. Fue bien.** Student 2: **Normalmente voy a la playa, sin embargo el verano pasado fui a los Pirineos. Lo mejor fue que hice senderismo y fue emocionante. El próximo año voy a volver porque me encanta la montaña.** Three tenses + connectives + reasons!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "bridge",
+     "start": 524.845,
+     "end": 547.245,
+     "cap": "**Tense:** Build 60–90 words across **N → P → F**! **N (Present):** **Normalmente voy a la costa con mi familia porque me encanta nadar.** **P (Preterite):** **Sin embargo, el año pasado fui a Italia, saqué fotos y comí mucha pizza.** **F (Future):** **El próximo año viajaré a Japón y me gustaría ver Tokio y Kioto.**",
+     "who": "tense9"
+    },
+    {
+     "id": "connectives",
+     "start": 547.545,
+     "end": 564.932,
+     "cap": "**Plaza:** Power links! Contrast: **sin embargo, pero, aunque**. Addition: **además, también**. Consequence: **por eso, así que**. Views: **en mi opinión, creo que, diría que** + **porque / ya que**. Highlights: **lo mejor fue que… / lo peor fue que…** + preterite!",
+     "who": "plaza"
+    },
+    {
+     "id": "agreement",
+     "start": 565.232,
+     "end": 585.477,
+     "cap": "**Acento:** Huge trap! **Las vacaciones** is **FEMININE PLURAL**: **Las vacaciones fueron fantásticas / divertidas / relajantes / inolvidables** (NEVER **fue fantástico**!). Compare **El viaje fue largo / cómodo** (m. sg.) and **La playa fue preciosa / tranquila** (f. sg.)!",
+     "who": "acento9"
+    },
+    {
+     "id": "buenobien",
+     "start": 585.777,
+     "end": 599.303,
+     "cap": "**Señora Ruiz:** Watch **bueno** vs **bien**! **Ser** describes a **noun**, so use an **adjective**: **El viaje fue bueno / genial / increíble** — NEVER **fue bien**! **Bien** is an **adverb**, paired with **lo pasé**: **¡Lo pasé bien!**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked1",
+     "start": 599.603,
+     "end": 614.963,
+     "cap": "**Señora Ruiz:** Fix 3 errors in **fui en Grecia, las vacaciones fue fantástico y voy viajar a Portugal** → **fui a Grecia, las vacaciones fueron fantásticas y voy a viajar a Portugal**! And 'The holidays were fun' → **Las vacaciones fueron divertidas.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 615.263,
+     "end": 630.665,
+     "cap": "**Lucas:** Contrast **Hizo sol. Perdí mi maleta.** → **Lo mejor fue que hizo mucho sol; sin embargo, lo peor fue que perdí mi maleta.** Then run the **T-C-O Audit** (**T**enses, **C**onnectives, **O**pinions) and an **Agree-Back Check**!",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 631.565,
+   "end": 711.672,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 633.365,
+     "end": 638.336,
+     "cap": "**Señora Ruiz:** Before the bell — three memory hooks and six exam traps that protect easy Year 9 marks!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "hooks",
+     "start": 638.636,
+     "end": 650.561,
+     "cap": "**Plaza:** Three hooks! 1) **CAR-GAR-ZAR → QUÉ-GUÉ-CÉ** (**yo** only!). 2) **V-A-I** (**Voy + A + Infinitive**). 3) **N → P → F** (**Normalmente · Pasado · Futuro**) + **T-C-O Audit**!",
+     "who": "plaza"
+    },
+    {
+     "id": "t1",
+     "start": 650.861,
+     "end": 661.315,
+     "cap": "**Plaza:** Trap 1: Contract **a + el → al** (**al campo**), say **a pie** (NOT **en pie**), use **fui a España** (NOT **en**), and keep months and seasons lowercase (**en agosto, en verano**)!",
+     "who": "plaza"
+    },
+    {
+     "id": "t2",
+     "start": 661.615,
+     "end": 670.703,
+     "cap": "**Acento:** Trap 2: Keep regular preterite accents — **nadé** (NOT **nade**) and **mi hermana tomó el sol** (NOT **tomo**, which flips to 'I take'!).",
+     "who": "acento9"
+    },
+    {
+     "id": "t3",
+     "start": 671.003,
+     "end": 682.8,
+     "cap": "**Tense:** Trap 3: ZERO accents on **fui, fue, vi, vio, hice, hizo** (NEVER **fuí / ví**), separate **fui** (I) vs **fue** (he/she/it), and guard **yo** with **saqué, jugué, crucé**!",
+     "who": "tense9"
+    },
+    {
+     "id": "t4",
+     "start": 683.1,
+     "end": 692.273,
+     "cap": "**Tense:** Trap 4: NEVER drop **a** (**vamos a viajar**, NOT **vamos viajar**) and NEVER conjugate verb 2 (**voy a ir, me gustaría visitar**, NOT **voy a voy / me gustaría visito**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "t5",
+     "start": 692.573,
+     "end": 701.021,
+     "cap": "**Acento:** Trap 5: Weather takes **mucho** (NEVER **muy**) with nouns (**hace mucho calor / sol**), and shifts tense: **hizo** (past), **hace** (present), **va a hacer** (future)!",
+     "who": "acento9"
+    },
+    {
+     "id": "t6",
+     "start": 701.321,
+     "end": 710.772,
+     "cap": "**Señora Ruiz:** Trap 6: **Las vacaciones** is feminine plural (**fueron divertidas / fantásticas**), and use **fue bueno / genial** with **ser** vs **lo pasé bien**!",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 711.672,
+   "end": 846.135,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 713.472,
+     "end": 719.488,
+     "cap": "**Lucas:** Five quick-fire holiday questions! Say each Spanish answer out loud before the ring runs out.",
+     "who": "lucas"
+    },
+    {
+     "id": "q1",
+     "start": 719.788,
+     "end": 725.185,
+     "cap": "**Plaza:** Question 1: Translate 'Normally in summer I go to the countryside on foot with my friends.'",
+     "who": "plaza"
+    },
+    {
+     "id": "a1",
+     "start": 729.485,
+     "end": 736.44,
+     "cap": "**Plaza:** **Normalmente en verano voy al campo a pie con mis amigos.** (**al**, **a pie**, **mis**, lowercase **verano**!)",
+     "who": "plaza"
+    },
+    {
+     "id": "q2",
+     "start": 736.74,
+     "end": 744.121,
+     "cap": "**Acento:** Question 2: Explain **Nado en el mar** vs **Nadó en el mar**, then say 'We ate paella.'",
+     "who": "acento9"
+    },
+    {
+     "id": "a2",
+     "start": 748.421,
+     "end": 756.699,
+     "cap": "**Acento:** **Nado** = I swim (present); **Nadó** = he/she swam (past). 'We ate paella' → **Comimos paella.**",
+     "who": "acento9"
+    },
+    {
+     "id": "q3",
+     "start": 756.999,
+     "end": 765.511,
+     "cap": "**Tense:** Question 3: Put **ir, sacar, jugar** in **yo** preterite: 'I went to Tenerife, took photos, and played volleyball.'",
+     "who": "tense9"
+    },
+    {
+     "id": "a3",
+     "start": 769.811,
+     "end": 777.896,
+     "cap": "**Tense:** **Fui a Tenerife, saqué fotos y jugué al voleibol.** (No accent on **fui**; **-car → -qué**, **-gar → -gué**!)",
+     "who": "tense9"
+    },
+    {
+     "id": "q4",
+     "start": 778.196,
+     "end": 784.916,
+     "cap": "**Señora Ruiz:** Question 4: Fix **El año que viene voy viajar a Grecia porque va a hacer muy sol y mañana va a llueve.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "a4",
+     "start": 789.216,
+     "end": 795.211,
+     "cap": "**Señora Ruiz:** **El año que viene voy a viajar a Grecia porque va a hacer mucho sol y mañana va a llover.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "q5",
+     "start": 795.511,
+     "end": 802.316,
+     "cap": "**Señora Ruiz:** Question 5: Fix **El verano pasado fui en Italia; las vacaciones fue fantástico y fue bien.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "a5",
+     "start": 806.616,
+     "end": 814.083,
+     "cap": "**Señora Ruiz:** **El verano pasado fui a Italia; las vacaciones fueron fantásticas y lo pasé bien** (or **y fue genial**!).",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "outro",
+     "start": 814.383,
+     "end": 819.759,
+     "cap": "**Señora Ruiz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Las vacaciones drills.",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "sting1",
+     "start": 820.059,
+     "end": 837.189,
+     "cap": "**Lucas:** Blog Version 2.0! **En verano voy al campo a pie con mis amigos. El verano pasado fui a Grecia: mi hermana tomó el sol, saqué fotos y jugué al tenis. Hizo mucho calor, las vacaciones fueron muy divertidas — ¡lo pasé bien! — y el próximo año voy a visitar Italia.**",
+     "who": "lucas"
+    },
+    {
+     "id": "sting2",
+     "start": 837.489,
+     "end": 844.935,
+     "cap": "**Señora Ruiz:** **¡Fantástico, Lucas!** Three time frames, spotless accents, and zero traps — publish that post! **¡Vaya lío resuelto!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  }
+ ],
+ "total": 846.135
+}

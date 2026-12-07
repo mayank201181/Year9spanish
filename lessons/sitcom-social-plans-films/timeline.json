@@ -1,0 +1,490 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Social Meetings, Films & Reviews",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 81.193,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.6,
+     "cap": "Room S5, Year 9 Spanish Club, Singapore. Lucas hits send on Draft 1 of his Spanish cinema chat and mini-review.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 8.9,
+     "end": 24.815,
+     "cap": "**Lucas:** Sent! **¿Me quedo en Sábado a las una delante de el cine? No puedo que salir porque tengo que hago deberes y cuidar mi hermano. Me encanta las películas de terror porque es muy excitante. Ayer ví una película; es sobre un héroe!**",
+     "who": "lucas"
+    },
+    {
+     "id": "plaza",
+     "start": 25.115,
+     "end": 34.075,
+     "cap": "**Plaza:** Chat meltdown! **Quedar** means meet up, NOT **quedarse** (stay)! Use lowercase **el sábado**, singular **a la una**, and contract **delante del cine**!",
+     "who": "plaza"
+    },
+    {
+     "id": "tense",
+     "start": 34.375,
+     "end": 43.441,
+     "cap": "**Tense:** Double modal wreck! **Poder** takes NO **que** (**no puedo salir**), **tengo que** locks an infinitive (**tengo que hacer**), and people need personal **a** (**cuidar a mi hermano**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "acento",
+     "start": 43.741,
+     "end": 55.347,
+     "cap": "**Acento:** Two review traps too! Plural films need **me encantan** and **son**, NEVER **excitante** — say **emocionante**! Drop the accent on **vi**, and say **trata de**, NOT **es sobre**!",
+     "who": "acento9"
+    },
+    {
+     "id": "ruiz",
+     "start": 55.647,
+     "end": 64.628,
+     "cap": "**Señora Ruiz:** Breathe, Lucas! Real cinema Spanish builds four skills: **arranging meetings**, **polite excuses**, **film genres and agreement**, and a **three-tense film review**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "roadmap",
+     "start": 64.928,
+     "end": 73.269,
+     "cap": "**Lucas:** Four scenes to fix my chat: **¿Quedamos…?**, polite excuses, cinema genres and opinions, and a top-band **crítica de cine**!",
+     "who": "lucas"
+    },
+    {
+     "id": "title",
+     "start": 73.569,
+     "end": 79.393,
+     "cap": "**¡VAYA LÍO!** — Episode 7: Social Meetings, Films & Reviews (Quedar y el cine).",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "quedar",
+   "title": "Arranging a meeting (¿Quedamos…?)",
+   "short": "¿Quedamos…?",
+   "card": true,
+   "start": 81.193,
+   "end": 193.149,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 82.993,
+     "end": 96.668,
+     "cap": "**Señora Ruiz:** Without a reflexive pronoun, **quedar** means arrange to meet (**¿Quedamos el sábado a las seis y media delante del cine?**). With **me**, **quedarse** means stay (**Me quedo en casa**). Always weld **a + el → al** and **de + el → del**, never **a la** or **de la**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "invite",
+     "start": 96.968,
+     "end": 109.085,
+     "cap": "**Plaza:** Invite friends with **¿Quieres ir al cine?**, politer **¿Te gustaría ir a la bolera?**, **¿Quedamos el viernes?**, or **¿Vamos a tomar un helado?** Days of the week take lowercase **el** (**el sábado**, **los domingos**), NEVER **en**!",
+     "who": "plaza"
+    },
+    {
+     "id": "time",
+     "start": 109.385,
+     "end": 132.468,
+     "cap": "**Tense:** Time matches feminine **hora**: singular **a la una** (1:00), **y cuarto** (1:15), **y media** (1:30), then plural **a las seis en punto** (6:00). Past half-past, step up and subtract: **a las siete menos cuarto** (6:45), **a las ocho menos cuarto** (7:45)! Add **de la mañana / tarde / noche**, and keep **a** in **¿A qué hora quedamos?** (unlike **¿Qué hora es?**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "place",
+     "start": 132.768,
+     "end": 149.045,
+     "cap": "**Acento:** Pin the meeting place with prepositions plus **de** or **del**: **delante del cine**, **delante de la estación**, **enfrente del parque**, **detrás de la cafetería**, **al lado de mi casa**, **en la entrada del centro comercial**. Frame questions with **¿ … ?** and accents on **¿A qué hora?** and **¿Dónde?**!",
+     "who": "acento9"
+    },
+    {
+     "id": "culture",
+     "start": 149.345,
+     "end": 162.359,
+     "cap": "**Plaza:** Two real Spanish cinema nights! Cinemas slash prices every Wednesday for **«El día del espectador»**. And in July and August, towns host open-air **«Cine de Verano»** in plazas at 10 p.m. (**a las diez de la noche**) with folding chairs and **pipas** (sunflower seeds)!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 162.659,
+     "end": 178.232,
+     "cap": "**Señora Ruiz:** Worked practice! 'Would you like to go to the cinema on Saturday at 6:45 p.m.? Let's meet in front of the shopping centre.' → **¿Te gustaría ir al cine el sábado a las siete menos cuarto de la tarde? Quedamos delante del centro comercial.** Friday at 5:30 in front of the station → **¿Quedamos el viernes a las cinco y media delante de la estación?**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 178.532,
+     "end": 192.249,
+     "cap": "**Lucas:** Fix three errors in **¿Quieres ir a el parque en domingo a las una y cuarto?** Weld **al parque**, swap **en** to **el domingo**, and use singular **a la una y cuarto** → **¿Quieres ir al parque el domingo a la una y cuarto?** Same for 1:30 opposite the park: **a la una y media enfrente del parque**!",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "excuses",
+   "title": "Accepting & making polite excuses",
+   "short": "Polite Excuses",
+   "card": true,
+   "start": 193.149,
+   "end": 306.449,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 194.949,
+     "end": 208.453,
+     "cap": "**Señora Ruiz:** Compare **tengo que hago mis deberes** with **tengo que hacer mis deberes**. Conjugating both verbs says 'I have to I do'! Under the **Modal + Infinitive Lock-In Rule**, Verb 1 conjugates for the person, and Verb 2 stays locked as an **infinitive** (**-ar / -er / -ir**)!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "accept",
+     "start": 208.753,
+     "end": 221.127,
+     "cap": "**Plaza:** Accept enthusiastically with **¡Sí, me encantaría!**, **¡Vale, qué buena idea!**, **¡De acuerdo!**, **¡Genial!**, **¡Por supuesto!**, or **¡Claro que sí! ¿A qué hora quedamos?** Always wrap reactions in inverted exclamation marks **¡ … !**",
+     "who": "plaza"
+    },
+    {
+     "id": "modals",
+     "start": 221.427,
+     "end": 239.347,
+     "cap": "**Tense:** Decline softly: **Lo siento, no puedo porque…**, **¡Qué pena! Me gustaría, pero no puedo**, or **estoy ocupado / ocupada**. Run the **T-Q vs P-Q-D** Que-Filter! ONLY **tener que** takes **que** (**tengo que estudiar**). Stem-changing **poder** (o→ue: **puedo, puedes, puede, podemos**), **querer** (e→ie: **quiero, quieres, quiere, queremos**), **deber**, and **me gustaría** take ZERO **que**!",
+     "who": "tense9"
+    },
+    {
+     "id": "chores",
+     "start": 239.647,
+     "end": 256.969,
+     "cap": "**Acento:** Plug infinitive excuses straight in: **hacer mis deberes**, **ordenar mi dormitorio**, **lavar los platos**, **ayudar en casa**, **estudiar para un examen**, **salir esta noche**, **llegar tarde**. Never drop the **personal a** before people or family pets: **cuidar a mi hermano pequeño**, **pasear al perro** (**a + el → al**)!",
+     "who": "acento9"
+    },
+    {
+     "id": "sandwich",
+     "start": 257.269,
+     "end": 276.085,
+     "cap": "**Acento:** Build a **Sandwich Refusal**: Apology + Excuse + Counter-Proposal (**¿Qué tal el domingo por la tarde?**, **¿Podemos quedar mañana?**, **Quizá otro día.**). Guard accents! **¿Por qué?** (two words!) and **¡Qué pena!** carry accents; **porque** and **tengo que** have NONE!",
+     "who": "acento9"
+    },
+    {
+     "id": "worked1",
+     "start": 276.385,
+     "end": 292.449,
+     "cap": "**Señora Ruiz:** Worked practice! Refuse bowling because you must walk the dog and study for Maths, suggesting Sunday: **Lo siento, no puedo ir a la bolera porque tengo que pasear al perro y estudiar para un examen de matemáticas. ¿Qué tal el domingo?** Looking after your brother: **Lo siento, no puedo porque tengo que cuidar a mi hermano pequeño.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 292.749,
+     "end": 305.549,
+     "cap": "**Lucas:** Four quick choices! Question 'Why?' needs two words plus accent (**¿Por qué…?**), **poder** drops **que** (**puedes venir**), 'Because' has no accent (**Porque**), and **tener** keeps **que** (**tengo que ordenar**): **¿Por qué no puedes venir? — Porque tengo que ordenar mi dormitorio.**",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "genres",
+   "title": "Film genres, features & opinions",
+   "short": "Genres & Opinions",
+   "card": true,
+   "start": 306.449,
+   "end": 434.939,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 308.249,
+     "end": 324.74,
+     "cap": "**Señora Ruiz:** Compare **Me encanta el cine español porque es divertido y original** with **Me encantan las películas de terror porque son emocionantes pero espantosas**. **Gustar** and **encantar** agree with the film! Always keep the definite article (**el / la / los / las**), singular vs plural verb, and matching adjectives!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "genres",
+     "start": 325.04,
+     "end": 343.408,
+     "cap": "**Plaza:** Three genre patterns! Invariable **una película de + noun**: **acción**, **terror**, **ciencia ficción**, **animación**, **aventuras**. Adjectives agreeing with feminine **película**: **romántica**, **histórica**, **cómica**, **policiaca**, **musical**. Standalone nouns: **una comedia**, **un documental**, **unos dibujos animados**, **una serie**, **un cortometraje**!",
+     "who": "plaza"
+    },
+    {
+     "id": "features",
+     "start": 343.708,
+     "end": 354.14,
+     "cap": "**Plaza:** Upgrade past **es buena** by naming cinema features: **el argumento** (plot), **el guion** (script), **el final** (ending), **los efectos especiales** (special effects), **la banda sonora** (soundtrack), **el / la protagonista** (main character), **los actores**, and **el director / la directora**!",
+     "who": "plaza"
+    },
+    {
+     "id": "adjectives",
+     "start": 354.44,
+     "end": 380.403,
+     "cap": "**Acento:** Agreement Quick-Check! **-o** adjectives have 4 forms (**entretenido / a / os / as**); **-e** (**emocionante / s**) and consonants (**original / es**) just add **-s / -es** in plural — exception: **-or** adds **-a** (**conmovedor → conmovedora**)! Mix positives (**divertido, impresionante, inolvidable**) and negatives (**aburrido, predecible, lento, tonto, espantoso, decepcionante**)!",
+     "who": "acento9"
+    },
+    {
+     "id": "traps",
+     "start": 380.703,
+     "end": 399.604,
+     "cap": "**Tense:** Dodge two traps! NEVER use false friend **excitante** — ALWAYS **emocionante**! Use **ser** for film qualities (**la película es aburrida**), and **estar** for feelings (**estoy aburrido** = I am bored)! Compare with **preferir** (e→ie) + **a**: **Prefiero las comedias a las películas de terror**, **más … que**, **mejores que**, or **me dan miedo**!",
+     "who": "tense9"
+    },
+    {
+     "id": "worked1",
+     "start": 399.904,
+     "end": 419.744,
+     "cap": "**Señora Ruiz:** Worked practice! 'I love science-fiction films because the special effects are impressive and the plot is exciting.' → **Me encantan las películas de ciencia ficción porque los efectos especiales son impresionantes y el argumento es emocionante.** Hating horror films: **Odio las películas de terror porque son aburridas y predecibles.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 420.044,
+     "end": 434.039,
+     "cap": "**Lucas:** Comparing genres! 'I prefer animated films to documentaries because they are funnier' → **Prefiero las películas de animación a los documentales porque son más divertidas.** Match feminine **la banda sonora** too: **La banda sonora es entretenida**!",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "reviews",
+   "title": "Writing a film review (Crítica de cine)",
+   "short": "Film Reviews",
+   "card": true,
+   "start": 434.939,
+   "end": 582.267,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 436.739,
+     "end": 455.725,
+     "cap": "**Señora Ruiz:** Count three tenses in this Dune review! **El sábado pasado fui al cine y vi «Dune»** (Preterite). **Es una película de ciencia ficción que trata de un joven héroe** (Present). **Por un lado, los efectos especiales fueron impresionantes, aunque el final fue lento.** **La recomiendo y el año que viene veré la próxima parte** (Future). That's **V-P-B-F**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "viewing",
+     "start": 456.025,
+     "end": 475.524,
+     "cap": "**Tense:** Block 1 — **V**iewed (Preterite)! **El fin de semana pasado fui al cine y vi…**, **Ayer la vi en casa con palomitas**, **Compré las entradas por internet y comimos palomitas.** Memorise the **4 Short Kings, Zero Accents**: **fui, fue, vi, vio** are one syllable — NEVER put a written accent on them!",
+     "who": "tense9"
+    },
+    {
+     "id": "plot",
+     "start": 475.824,
+     "end": 491.653,
+     "cap": "**Acento:** Block 2 — **P**lot & Genre (Present tense!). Film plots ALWAYS stay in the present: **Es una película de aventuras que se titula…**, **Trata de un grupo de amigos que viajan por el espacio**, **Tiene lugar en Madrid / en el futuro.** Use **trata de**, NEVER **es sobre**!",
+     "who": "acento9"
+    },
+    {
+     "id": "balance",
+     "start": 491.953,
+     "end": 506.759,
+     "cap": "**Señora Ruiz:** Block 3 — **B**alanced Critique! Weigh both sides: **Por un lado, me encantó porque los actores actuaron muy bien y la banda sonora fue genial; sin embargo / aunque el argumento fue un poco predecible.** Sparkle with **Lo mejor fue el final inesperado, pero lo peor fue la duración!**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "future",
+     "start": 507.059,
+     "end": 530.653,
+     "cap": "**Tense:** Block 4 — Stars, Pronoun & **F**uture! **Le doy cuatro estrellas de cinco.** Stop repeating **la película** — put feminine **la** before the verb: **la vi**, **la recomiendo**, **no la recomiendo porque me decepcionó mucho**, **la volveré a ver**! For masculine **un documental**, swap **la** to **lo** (**lo vi**, **lo recomiendo**)! Finish with **voy a ver** or **veré la segunda parte**!",
+     "who": "tense9"
+    },
+    {
+     "id": "culture",
+     "start": 530.953,
+     "end": 549.535,
+     "cap": "**Plaza:** Two Spanish cinema facts! Spain loves dubbing (**películas dobladas**), so look for **VOSE** (**Versión Original Subtitulada al Español**) for original voices with Spanish subtitles. And Spain's Oscars are **Los Premios Goya**, honouring directors like **Pedro Almodóvar, Alejandro Amenábar**, and **J.A. Bayona**!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 549.835,
+     "end": 568.757,
+     "cap": "**Señora Ruiz:** Worked review! **El fin de semana pasado fui al cine con mi hermana y vi una película de aventuras que trata de una isla misteriosa. Por un lado, me encantó porque los efectos especiales fueron impresionantes, aunque el final fue un poco predecible. La recomiendo a todos y el mes que viene veré la segunda parte.** Short version: **La vi ayer y la recomiendo.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 569.057,
+     "end": 581.367,
+     "cap": "**Lucas:** Best, worst & stars! 'The best thing was the soundtrack, but the worst thing was the ending. I give it three stars out of five.' → **Lo mejor fue la banda sonora, pero lo peor fue el final. Le doy tres estrellas de cinco.** Plot starter: **La película trata de un detective valiente.**",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 582.267,
+   "end": 668.517,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 584.067,
+     "end": 589.08,
+     "cap": "**Señora Ruiz:** Before the credits roll — three memory hooks and six exam traps to protect every mark!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "hooks",
+     "start": 589.38,
+     "end": 601.412,
+     "cap": "**Plaza:** Three hooks! 1) **T-Q vs P-Q-D** (**tener que** takes **que**; **poder, querer, deber** stand alone!). 2) **V-P-B-F** (**V**iewed → **P**lot → **B**alance → **F**uture). 3) **FUI · FUE · VI · VIO — 4 Short Kings, Zero Accents!**",
+     "who": "plaza"
+    },
+    {
+     "id": "t1",
+     "start": 601.712,
+     "end": 611.291,
+     "cap": "**Plaza:** Trap 1: NEVER **en sábado** or capital **Sábado** — say **el sábado**! Contract **a + el → al** and **de + el → del**, use **a la una** for 1:00, and separate **quedar** (meet up) from **quedarse** (stay)!",
+     "who": "plaza"
+    },
+    {
+     "id": "t2",
+     "start": 611.591,
+     "end": 624.369,
+     "cap": "**Tense:** Trap 2: NEVER conjugate Verb 2 after a modal (**✗ tengo que hago** → **✓ tengo que hacer**), NEVER drop **que** after **tengo**, and NEVER add **que** after **poder / querer / deber**!",
+     "who": "tense9"
+    },
+    {
+     "id": "t3",
+     "start": 624.669,
+     "end": 636.616,
+     "cap": "**Acento:** Trap 3: Keep **personal a** before people (**cuidar a mi hermano pequeño**, **pasear al perro**), and guard accents on **¿Por qué?**, **¿A qué hora?**, **¿Dónde?**, and **¡Qué pena!** (none on **porque** or **tengo que**)!",
+     "who": "acento9"
+    },
+    {
+     "id": "t4",
+     "start": 636.916,
+     "end": 648.031,
+     "cap": "**Tense:** Trap 4: Match plural **me gustan / me encantan** + article **las películas / los efectos especiales** + **son**, and NEVER write false friend **excitante** — ALWAYS **emocionante**!",
+     "who": "tense9"
+    },
+    {
+     "id": "t5",
+     "start": 648.331,
+     "end": 657.227,
+     "cap": "**Acento:** Trap 5: Put ZERO written accents on monosyllables **fui, fue, vi, vio**, and summarise film plots in the present tense with **trata de** (NEVER **es sobre**)!",
+     "who": "acento9"
+    },
+    {
+     "id": "t6",
+     "start": 657.527,
+     "end": 667.617,
+     "cap": "**Señora Ruiz:** Trap 6: Upgrade repeated **la película** to pronoun **la** (**la vi**, **la recomiendo**, or **lo** for **un documental**), balance with **por un lado… aunque…**, and close with a future plan (**voy a ver / veré**)!",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 668.517,
+   "end": 802.511,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 670.317,
+     "end": 677.485,
+     "cap": "**Lucas:** Five quick-fire **Quedar y el cine** questions! Say each Spanish answer out loud before the ring runs out.",
+     "who": "lucas"
+    },
+    {
+     "id": "q1",
+     "start": 677.785,
+     "end": 683.524,
+     "cap": "**Plaza:** Question 1: Fix three traps in: **¿Quieres ir a el parque en domingo a las una y cuarto?**",
+     "who": "plaza"
+    },
+    {
+     "id": "a1",
+     "start": 687.824,
+     "end": 693.008,
+     "cap": "**Plaza:** **¿Quieres ir al parque el domingo a la una y cuarto?** (**a+el → al**, **el domingo**, singular **a la una**!)",
+     "who": "plaza"
+    },
+    {
+     "id": "q2",
+     "start": 693.308,
+     "end": 700.177,
+     "cap": "**Tense:** Question 2: Translate politely: 'I'm sorry, I can't because I have to look after my little brother.'",
+     "who": "tense9"
+    },
+    {
+     "id": "a2",
+     "start": 704.477,
+     "end": 712.264,
+     "cap": "**Tense:** **Lo siento, no puedo porque tengo que cuidar a mi hermano pequeño.** (Infinitive **cuidar** + personal **a**!)",
+     "who": "tense9"
+    },
+    {
+     "id": "q3",
+     "start": 712.564,
+     "end": 719.049,
+     "cap": "**Acento:** Question 3: Fix three errors in: **Me encanta las películas de terror porque es muy excitante.**",
+     "who": "acento9"
+    },
+    {
+     "id": "a3",
+     "start": 723.349,
+     "end": 732.16,
+     "cap": "**Acento:** **Me encantan las películas de terror porque son muy emocionantes.** (Plural **encantan + son**, **emocionantes**!)",
+     "who": "acento9"
+    },
+    {
+     "id": "q4",
+     "start": 732.46,
+     "end": 738.135,
+     "cap": "**Señora Ruiz:** Question 4: Translate: 'I saw it yesterday and I recommend it.' (referring to **la película**).",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "a4",
+     "start": 742.435,
+     "end": 749.112,
+     "cap": "**Señora Ruiz:** **La vi ayer y la recomiendo.** (Pronoun **la** before each verb, zero accent on **vi**!)",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "q5",
+     "start": 749.412,
+     "end": 758.009,
+     "cap": "**Tense:** Question 5: Translate: 'The best thing was the soundtrack, but the worst thing was the ending. I give it three stars out of five.'",
+     "who": "tense9"
+    },
+    {
+     "id": "a5",
+     "start": 762.309,
+     "end": 769.605,
+     "cap": "**Tense:** **Lo mejor fue la banda sonora, pero lo peor fue el final. Le doy tres estrellas de cinco.**",
+     "who": "tense9"
+    },
+    {
+     "id": "outro",
+     "start": 769.905,
+     "end": 775.26,
+     "cap": "**Señora Ruiz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and **Quedar y el cine** drills.",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "sting1",
+     "start": 775.56,
+     "end": 792.563,
+     "cap": "**Lucas:** Cinema Chat Version 2.0! **¿Quedamos el sábado a la una delante del cine? No puedo salir porque tengo que hacer deberes y cuidar a mi hermano. Me encantan las películas de terror porque son muy emocionantes. Ayer vi una película; trata de un héroe y la recomiendo!**",
+     "who": "lucas"
+    },
+    {
+     "id": "sting2",
+     "start": 792.863,
+     "end": 801.311,
+     "cap": "**Señora Ruiz:** **¡De película, Lucas!** Spotless contractions, locked infinitives, sharp agreement, and three-tense flair — five stars! **¡Vaya lío resuelto!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  }
+ ],
+ "total": 802.511
+}

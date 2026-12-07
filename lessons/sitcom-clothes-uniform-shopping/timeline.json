@@ -1,0 +1,521 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Clothes, School Uniform & Shopping",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 88.895,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.173,
+     "cap": "Room S5, Year 9 Spanish Club, Singapore. Lucas hits record on Draft 1 of his Spanish fashion vlog.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 8.473,
+     "end": 24.388,
+     "cap": "**Lucas:** Action! **Las ropas son caras y llevo una roja camiseta con una vestido negra. El uniforme es práctico y iguala los alumnos. ¿Tiene esto jersey en un número más grande? Estos vaqueros me queda bien. Ayer pagé y me poneré zapatos marrónes!**",
+     "who": "lucas"
+    },
+    {
+     "id": "acento",
+     "start": 24.688,
+     "end": 38.448,
+     "cap": "**Acento:** ¡Para! **La ropa** is always singular (**La ropa es cara**)! Colours go AFTER the noun (**camiseta roja**), **el vestido** is masculine (**un vestido negro**), and plural **marrones** drops the accent!",
+     "who": "acento9"
+    },
+    {
+     "id": "plaza",
+     "start": 38.748,
+     "end": 50.375,
+     "cap": "**Plaza:** Uniform and shop chaos! Say **práctico e iguala a los alumnos**, NEVER **esto** before a noun (**este jersey**), ask for **una talla** for clothes, and plural **me quedan bien**!",
+     "who": "plaza"
+    },
+    {
+     "id": "tense",
+     "start": 50.675,
+     "end": 60.851,
+     "cap": "**Tense:** Plus two tense wrecks! Preterite **pagar** needs **u** for a hard g — **pagué** — and Simple Future **ponerse** uses **pondr-**: **me pondré**!",
+     "who": "tense9"
+    },
+    {
+     "id": "ruiz",
+     "start": 61.151,
+     "end": 70.921,
+     "cap": "**Señora Ruiz:** Breathe, Lucas! Real **La ropa** Spanish links **colour agreement**, **balanced uniform debates**, **este / ese and quedar shopping**, and **four-tense fashion stories**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "roadmap",
+     "start": 71.221,
+     "end": 81.675,
+     "cap": "**Lucas:** Five scenes to save my vlog: clothes and colours, school uniform debate, demonstratives and sizes, fitting-room shopping, and outfits across four tenses!",
+     "who": "lucas"
+    },
+    {
+     "id": "title",
+     "start": 81.975,
+     "end": 87.095,
+     "cap": "**¡VAYA LÍO!** — Episode 6: Clothes, School Uniform & Shopping (La ropa).",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "clothes",
+   "title": "Clothes, colours & patterns",
+   "short": "La ropa",
+   "card": true,
+   "start": 88.895,
+   "end": 180.817,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 90.695,
+     "end": 103.345,
+     "cap": "**Señora Ruiz:** Compare **una camiseta roja de rayas**, **unos vaqueros azules**, and **un vestido negro de algodón**. Colours sit **AFTER** the noun, **el vestido** is masculine, and **de + pattern** never changes!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "vocab",
+     "start": 103.645,
+     "end": 118.216,
+     "cap": "**Plaza:** Use **llevar** (to wear) or reflexive **ponerse** (to put on) — never bare **vestir** — and keep **la ropa** singular! Spain uses **la sudadera** (hoodie), **el jersey** (pl. **los jerséis**), **los vaqueros**, **las zapatillas**, masculine **el vestido**, and **el chándal**!",
+     "who": "plaza"
+    },
+    {
+     "id": "colours",
+     "start": 118.516,
+     "end": 135.199,
+     "cap": "**Acento:** Three colour groups! **-o** takes 4 forms (**rojo/roja/rojos/rojas**); **-e**/consonant takes 2 (**azul/azules**, **gris/grises**, **marrón → marrones**, accent drops on natural stress!); and **azul marino**, **verde oscuro**, **naranja**, **rosa** stay frozen!",
+     "who": "acento9"
+    },
+    {
+     "id": "patterns",
+     "start": 135.499,
+     "end": 152.885,
+     "cap": "**Plaza:** Run the **Article-First Audit** and **Two-Word Freeze**! **De + pattern or fabric** never changes: **de rayas, de cuadros, de lunares, de flores, de algodón, lana, cuero, seda** — only **liso/a** agrees! Spanish also allows **un pantalón gris** OR **unos pantalones grises**!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 153.185,
+     "end": 168.524,
+     "cap": "**Señora Ruiz:** Worked practice! 'A striped blue T-shirt, black jeans and white trainers' → **Llevo una camiseta azul de rayas, unos vaqueros negros y unas zapatillas blancas.** And 'a red dress and brown shoes' → **Llevo un vestido rojo y unos zapatos marrones.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 168.824,
+     "end": 179.917,
+     "cap": "**Lucas:** Fix three traps in **Las ropas son muy cara y llevo una falda azula marina de cuadras** → **La ropa es muy cara y llevo una falda azul marino de cuadros!**",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "uniform",
+   "title": "Debating school uniform",
+   "short": "El uniforme",
+   "card": true,
+   "start": 180.817,
+   "end": 292.88,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 182.617,
+     "end": 194.991,
+     "cap": "**Señora Ruiz:** **Por un lado, el uniforme ahorra tiempo por la mañana e iguala a los alumnos; por otro lado, es incómodo, caro y no permite expresar tu personalidad.** Balanced connectives and specific reasons outscore **Odio el uniforme porque es feo**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "rules",
+     "start": 195.291,
+     "end": 214.107,
+     "cap": "**Tense:** Describe rules with **tengo que / tenemos que / hay que llevar**: **camisa blanca o azul claro, pantalones o falda gris, zapatos negros**, winter **chaqueta azul marino y corbata de rayas**, PE **chándal**, and **Está prohibido llevar vaqueros, maquillaje, joyas o gorras**. **El uniforme** is masculine!",
+     "who": "tense9"
+    },
+    {
+     "id": "debate",
+     "start": 214.407,
+     "end": 230.961,
+     "cap": "**Plaza:** Balance **A favor** (**iguala a los alumnos, evita la presión de las marcas, ahorra tiempo, buena imagen, disciplina**) against **En contra** (**incómodo, sin personalidad, caro, pasado de moda, calor**)! In Spain, state **institutos públicos** wear **ropa de calle**, while many **colegios privados y concertados** wear uniforms!",
+     "who": "plaza"
+    },
+    {
+     "id": "connectives",
+     "start": 231.261,
+     "end": 244.637,
+     "cap": "**Señora Ruiz:** Use **P-P-C-W**: **Pro → Pivot → Con → Wish**! Open with **En mi opinión / Estoy a favor o en contra del uniforme**, pivot with **Por un lado… por otro lado…**, **Sin embargo**, **Aunque**, or **Además**, and close with **Me gustaría llevar…**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "upgraders",
+     "start": 244.937,
+     "end": 260.937,
+     "cap": "**Acento:** Two mark-earners! First, **Y → E Radar**: before **i-** or **hi-**, switch **y** to **e** so two **i** sounds never blur (**elegante e incómodo**, **ahorra tiempo e iguala**)! Second, insert **personal a** before people as direct object: **iguala a los alumnos**!",
+     "who": "acento9"
+    },
+    {
+     "id": "worked1",
+     "start": 261.237,
+     "end": 279.52,
+     "cap": "**Señora Ruiz:** Worked practice! 'On the one hand, uniform saves time in the morning, however it is uncomfortable' → **Por un lado, el uniforme ahorra tiempo por la mañana; sin embargo, es incómodo.** And 'At my school I have to wear grey trousers and black shoes' → **En mi colegio tengo que llevar pantalones grises y zapatos negros.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 279.82,
+     "end": 291.98,
+     "cap": "**Lucas:** Upgrade **El uniforme es práctico y iguala los alumnos**! Switch **y → e** before **iguala** and add personal **a** → **El uniforme es práctico e iguala a los alumnos.**",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "demonstratives",
+   "title": "Demonstratives: este vs ese",
+   "short": "Este vs Ese",
+   "card": true,
+   "start": 292.88,
+   "end": 386.979,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 294.68,
+     "end": 308.205,
+     "cap": "**Señora Ruiz:** In Zara, a shopper holds one jacket — **¿Cuánto cuesta esta chaqueta?** — then points across the rack: **Prefiero esa chaqueta verde, y esos zapatos negros.** Golden rhyme: **This & These have T's; That & Those, no T goes!**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "grid",
+     "start": 308.505,
+     "end": 326.447,
+     "cap": "**Tense:** Demonstratives sit **BEFORE** the noun and match gender and number! Near (keep **t**): **este jersey, esta falda, estos vaqueros, estas botas**. Far (drop **t**): **ese abrigo, esa camiseta, esos zapatos, esas zapatillas** — plus bonus **aquel / aquella** for way over there!",
+     "who": "tense9"
+    },
+    {
+     "id": "trap",
+     "start": 326.747,
+     "end": 341.552,
+     "cap": "**Acento:** CRITICAL TRAP! Masculine singular ends in **-e** (**este, ese**), NEVER **-o**! **Esto** and **eso** mean 'this or that idea' and NEVER precede a noun — say **este vestido** and **ese cinturón**, NEVER **esto vestido**!",
+     "who": "acento9"
+    },
+    {
+     "id": "sizes",
+     "start": 341.852,
+     "end": 356.124,
+     "cap": "**Plaza:** Polite shop **usted** asks **¿En qué puedo ayudarle?** Use **la talla** for clothes (**¿Qué talla usa?** — **pequeña, mediana, grande**, or **36, 38, 40**) and **el número** for shoes (**¿Qué número calza?**)! Ask **¿Tiene una talla más grande?** — **Los probadores están al fondo!**",
+     "who": "plaza"
+    },
+    {
+     "id": "probar",
+     "start": 356.424,
+     "end": 372.872,
+     "cap": "**Acento:** Match trying-on pronouns to the garment: **¿Puedo probármelo / probármela / probármelos / probármelas?** Adding **me + la** adds two syllables to **probar**, so Spanish puts an accent on **á** (**probármela**) to hold stress on **pro-BAR**!",
+     "who": "acento9"
+    },
+    {
+     "id": "worked",
+     "start": 373.172,
+     "end": 386.079,
+     "cap": "**Señora Ruiz:** Fix two errors in **¿Tiene esto vestido en un número más grande?** → **¿Tiene este vestido en una talla más grande?** And 'How much does this red jacket cost?' → **¿Cuánto cuesta esta chaqueta roja?**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "shopping",
+   "title": "Fit, prices & Spanish sales",
+   "short": "De compras",
+   "card": true,
+   "start": 386.979,
+   "end": 481.248,
+   "lines": [
+    {
+     "id": "quedar",
+     "start": 388.779,
+     "end": 404.395,
+     "cap": "**Tense:** **Quedar** (to fit) works like **gustar**! Both verb and fit adjective agree with the **garment**, NOT the wearer: **Me queda bien / fenomenal**, **Esta camisa me queda pequeña / estrecha**, vs plural **Estos zapatos me quedan grandes / anchos / largos / cortos**!",
+     "who": "tense9"
+    },
+    {
+     "id": "echo",
+     "start": 404.695,
+     "end": 422.295,
+     "cap": "**Acento:** Run the **4-Part Singular/Plural Echo**! Singular: **este vestido → cuesta treinta y cinco euros → me queda bien → me lo llevo** (**me la llevo** for **la falda**). Plural: **esos vaqueros → cuestan sesenta euros → me quedan bien → me los llevo** (**me las llevo** for **las botas**)!",
+     "who": "acento9"
+    },
+    {
+     "id": "bargains",
+     "start": 422.595,
+     "end": 435.373,
+     "cap": "**Plaza:** At the till: **Es una ganga** (bargain), **Está de rebajas** (in the sales), **Tiene un descuento del veinte por ciento** (20% off), or **Es demasiado caro / cara**. Then ask: **¿Puedo pagar con tarjeta o en efectivo?**",
+     "who": "plaza"
+    },
+    {
+     "id": "culture",
+     "start": 435.673,
+     "end": 455.151,
+     "cap": "**Plaza:** Spain's fashion map! Galicia's **Inditex** (A Coruña) owns Zara, Pull&Bear, Bershka, Stradivarius, and Massimo Dutti; Barcelona has Mango and Desigual; shoppers flock to Madrid's **Gran Vía** and **Calle de Serrano** during **las rebajas** (7 January & July–August, **30%–70%** off)!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 455.451,
+     "end": 465.861,
+     "cap": "**Señora Ruiz:** Worked practice! 'How much do those jeans cost? They fit me well, I'll take them.' Four plural locks: **¿Cuánto cuestan esos vaqueros? Me quedan bien, me los llevo.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 466.161,
+     "end": 480.348,
+     "cap": "**Lucas:** Checkout check! **Este vestido** (**€35**): **cuesta, me queda bien, me lo llevo**. **Estos zapatos** (**€60**): **cuestan, me quedan bien, me los llevo** — **¿Puedo pagar con tarjeta?**",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "tenses",
+   "title": "Outfits across four tenses",
+   "short": "4 Tenses",
+   "card": true,
+   "start": 481.248,
+   "end": 592.756,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 483.048,
+     "end": 499.581,
+     "cap": "**Señora Ruiz:** Maya weaves all 4 Year 9 tenses! **Normalmente llevo** vaqueros (Present), **el sábado pasado fui** de compras, **compré** una chaqueta roja y **pagué** treinta euros (Preterite), **voy a ponerme** un vestido negro (Near Future), y **llevaré** zapatos elegantes (Simple Future)!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "matrix",
+     "start": 499.881,
+     "end": 518.207,
+     "cap": "**Tense:** Eight fashion verbs across 4 tenses (**yo**): **llevar** (**llevo · llevé · llevaré**), **comprar** (**compré**), **ponerse** (**me pongo · me puse · voy a ponerme · me pondré**), **ir de compras** (**fui · iré**), **pagar** (**pagué**), **buscar** (**busqué**), **probarse** (**me pruebo · me probé**), and **costar** (**costó / costaron**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "ponerse",
+     "start": 518.507,
+     "end": 535.189,
+     "cap": "**Tense:** Drill **Ponerse**: **ME PONGO → ME PUSE → VOY A PONERME → ME PONDRÉ**! Never **me poní** or **me poneré**! Watch accents on **compro** (I buy), **compró** (he/she bought), and **compré** (I bought), and keep **fui** accent-free!",
+     "who": "tense9"
+    },
+    {
+     "id": "guards",
+     "start": 535.489,
+     "end": 550.7,
+     "cap": "**Acento:** Why **buscar → busqué** and **pagar → pagué**? Before **-e**, **c** sounds soft and **g** turns harsh, so **qu** and **gu** keep the hard **k** and **g** sound! And plural items take **costaron**: **unos zapatos que costaron cuarenta euros**!",
+     "who": "acento9"
+    },
+    {
+     "id": "opinions",
+     "start": 551.0,
+     "end": 566.061,
+     "cap": "**Plaza:** Anchor each tense with a **Time Marker** (**normalmente · el sábado pasado · para la fiesta**) and give reasons: **Prefiero ropa cómoda y deportiva**, **No me importan las marcas**, **una chaqueta de cuero que solo costó veinticinco euros**, and **me pondré un vestido elegante y botas negras**!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 566.361,
+     "end": 580.932,
+     "cap": "**Señora Ruiz:** Worked practice! 'Last Saturday I went shopping, bought a red jacket and paid forty euros' → **El sábado pasado fui de compras, compré una chaqueta roja y pagué cuarenta euros.** Simple Future: **Para la fiesta me pondré un vestido negro.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 581.232,
+     "end": 591.856,
+     "cap": "**Lucas:** Preterite upgrade! 'Yesterday I looked for black trainers and they cost fifty euros' → **-car → -qué** (**busqué**) + plural **costaron** → **Ayer busqué unas zapatillas negras y costaron cincuenta euros.**",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 592.756,
+   "end": 671.945,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 594.556,
+     "end": 599.591,
+     "cap": "**Señora Ruiz:** Before the bell — three memory hooks and six exam traps to protect every mark in **La ropa**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "hooks",
+     "start": 599.891,
+     "end": 610.173,
+     "cap": "**Plaza:** Three hooks! 1) **This & These have T's; That & Those, no T goes!** 2) **P-P-C-W: Pro → Pivot → Con → Wish!** 3) **PONGO → PUSE → VOY A PONERME → PONDRÉ!**",
+     "who": "plaza"
+    },
+    {
+     "id": "t1",
+     "start": 610.473,
+     "end": 620.073,
+     "cap": "**Acento:** Trap 1: Put colours **AFTER** the noun (**una chaqueta negra**), remember **el vestido** and **el uniforme** are masculine, and keep **la ropa** singular (**La ropa es cara**)!",
+     "who": "acento9"
+    },
+    {
+     "id": "t2",
+     "start": 620.373,
+     "end": 629.483,
+     "cap": "**Acento:** Trap 2: Freeze two-word shades (**camisa azul marino**) and **de + pattern** (**falda de cuadros**), and DROP the accent in plural **marrones** (NEVER **marrónes**)!",
+     "who": "acento9"
+    },
+    {
+     "id": "t3",
+     "start": 629.783,
+     "end": 640.727,
+     "cap": "**Tense:** Trap 3: NEVER write **esto** or **eso** before a noun (**este abrigo, ese jersey**), and match **la talla** to clothes versus **el número** to shoes!",
+     "who": "tense9"
+    },
+    {
+     "id": "t4",
+     "start": 641.027,
+     "end": 652.163,
+     "cap": "**Plaza:** Trap 4: Echo plurals across **costar**, **quedar**, and pronouns (**Estos vaqueros cuestan… me quedan bien, me los llevo**), and use **y → e** plus **personal a** (**práctico e iguala a los alumnos**)!",
+     "who": "plaza"
+    },
+    {
+     "id": "t5",
+     "start": 652.463,
+     "end": 661.103,
+     "cap": "**Acento:** Trap 5: Guard Preterite **-car / -gar** spelling shields in **yo** (**busqué**, **pagué**) and match plural **costaron** for shoes or trainers!",
+     "who": "acento9"
+    },
+    {
+     "id": "t6",
+     "start": 661.403,
+     "end": 671.045,
+     "cap": "**Señora Ruiz:** Trap 6: Keep irregular **ponerse** sharp (**me puse**, NOT **me poní**; **me pondré**, NOT **me poneré**) and guard accents on **compro / compró / compré**!",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 671.945,
+   "end": 803.869,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 673.745,
+     "end": 679.804,
+     "cap": "**Lucas:** Five quick-fire **La ropa** questions! Say each Spanish answer out loud before the ring runs out.",
+     "who": "lucas"
+    },
+    {
+     "id": "q1",
+     "start": 680.104,
+     "end": 687.037,
+     "cap": "**Acento:** Question 1: Translate 'I wear a red dress and brown shoes.' Watch gender and the plural accent rule!",
+     "who": "acento9"
+    },
+    {
+     "id": "a1",
+     "start": 691.337,
+     "end": 698.569,
+     "cap": "**Acento:** **Llevo un vestido rojo y unos zapatos marrones.** (Masculine **vestido**; no accent on **marrones**!)",
+     "who": "acento9"
+    },
+    {
+     "id": "q2",
+     "start": 698.869,
+     "end": 704.309,
+     "cap": "**Plaza:** Question 2: Upgrade two details in: **El uniforme es práctico y iguala los alumnos.**",
+     "who": "plaza"
+    },
+    {
+     "id": "a2",
+     "start": 708.609,
+     "end": 715.137,
+     "cap": "**Plaza:** **El uniforme es práctico e iguala a los alumnos.** (**y → e** before **i-**, plus **personal a**!)",
+     "who": "plaza"
+    },
+    {
+     "id": "q3",
+     "start": 715.437,
+     "end": 721.816,
+     "cap": "**Tense:** Question 3: Fix two shopping errors in: **¿Tiene esto vestido en un número más grande?**",
+     "who": "tense9"
+    },
+    {
+     "id": "a3",
+     "start": 726.116,
+     "end": 733.348,
+     "cap": "**Tense:** **¿Tiene este vestido en una talla más grande?** (**este** before noun; **una talla** for clothes!)",
+     "who": "tense9"
+    },
+    {
+     "id": "q4",
+     "start": 733.648,
+     "end": 738.725,
+     "cap": "**Señora Ruiz:** Question 4: Translate 'How much do those jeans cost? They fit me well, I'll take them.'",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "a4",
+     "start": 743.025,
+     "end": 748.679,
+     "cap": "**Señora Ruiz:** **¿Cuánto cuestan esos vaqueros? Me quedan bien, me los llevo.** (Four plural locks!)",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "q5",
+     "start": 748.979,
+     "end": 759.432,
+     "cap": "**Tense:** Question 5: Translate (Preterite & Simple Future): 'Last Saturday I paid forty euros, and for the party I will put on a black dress.'",
+     "who": "tense9"
+    },
+    {
+     "id": "a5",
+     "start": 763.732,
+     "end": 770.559,
+     "cap": "**Tense:** **El sábado pasado pagué cuarenta euros, y para la fiesta me pondré un vestido negro.** (**pagué**, **me pondré**, **vestido negro**!)",
+     "who": "tense9"
+    },
+    {
+     "id": "outro",
+     "start": 770.859,
+     "end": 775.467,
+     "cap": "**Señora Ruiz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and **La ropa** drills.",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "sting1",
+     "start": 775.767,
+     "end": 793.303,
+     "cap": "**Lucas:** Vlog Version 2.0! **La ropa es cara y llevo una camiseta roja con un vestido negro. El uniforme es práctico e iguala a los alumnos. ¿Tiene este jersey en una talla más grande? Estos vaqueros me quedan bien. Ayer pagué y me pondré zapatos marrones!**",
+     "who": "lucas"
+    },
+    {
+     "id": "sting2",
+     "start": 793.603,
+     "end": 802.669,
+     "cap": "**Señora Ruiz:** **¡Qué estilo, Lucas!** Spotless agreements, balanced uniform debate, sharp demonstratives, and four crisp tenses — upload it! **¡Vaya lío resuelto!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  }
+ ],
+ "total": 803.869
+}

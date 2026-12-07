@@ -1,0 +1,497 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Healthy Living, Diet & Advice",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 87.444,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.792,
+     "cap": "Room S5, Year 9 Spanish Club, Singapore. Lucas hits record on Draft 1 of his Spanish health-coach podcast.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 9.092,
+     "end": 26.671,
+     "cap": "**Lucas:** Welcome to Coach Lucas! **Bebo mucho agua y como demasiado patatas fritas. Se debe comes fruta y no tienes que comer comida basura. Deberías acostarse temprano; el deporte me ayuda relajarme. ¡Haceré deporte, comerémos casera y dejaré de comiendo dulces!**",
+     "who": "lucas"
+    },
+    {
+     "id": "acento",
+     "start": 26.971,
+     "end": 36.891,
+     "cap": "**Acento:** ¡Para! **Agua** is feminine (**mucha agua**), **patatas fritas** is feminine plural (**demasiadas patatas fritas**), and **nosotros** Simple Future drops the accent: **comeremos**!",
+     "who": "acento9"
+    },
+    {
+     "id": "tense",
+     "start": 37.191,
+     "end": 51.441,
+     "cap": "**Tense:** Grammar SOS! **Se debe** takes an infinitive (**se debe comer**), **no tienes que** means 'don't have to' (use **no se debe / no deberías**!), plus **haré** and infinitive **dejaré de comer**!",
+     "who": "tense9"
+    },
+    {
+     "id": "plaza",
+     "start": 51.741,
+     "end": 61.341,
+     "cap": "**Plaza:** Two more fixes! Personal **deberías** flips **-se** to **-te** (**deberías acostarte**), and **ayudar** always needs **a** (**me ayuda a relajarme**)!",
+     "who": "plaza"
+    },
+    {
+     "id": "ruiz",
+     "start": 61.641,
+     "end": 71.028,
+     "cap": "**Señora Ruiz:** Breathe, Lucas! Top-band **la vida sana** unites **balanced diets**, **advice + infinitive**, **sport, sleep, and mental wellbeing**, and **future health resolutions**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "roadmap",
+     "start": 71.328,
+     "end": 80.203,
+     "cap": "**Lucas:** Four scenes to save my podcast: balanced diet and quantifiers, the Advice Engine, sport and sleep wellbeing, and future resolutions!",
+     "who": "lucas"
+    },
+    {
+     "id": "title",
+     "start": 80.503,
+     "end": 85.644,
+     "cap": "**¡VAYA LÍO!** — Episode 4: Healthy Living, Diet & Advice (La vida sana).",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "diet",
+   "title": "Balanced diet & healthy habits",
+   "short": "Balanced Diet",
+   "card": true,
+   "start": 87.444,
+   "end": 205.544,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 89.244,
+     "end": 105.436,
+     "cap": "**Señora Ruiz:** Compare: **Como cinco raciones de fruta y verdura y bebo mucha agua**, versus **Evito la comida basura, la grasa y los refrescos azucarados**. Feminine **mucha agua** agrees, **raciones de** drops **la**, and plural **raciones** drops the accent on **una ración**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "plate",
+     "start": 105.736,
+     "end": 122.12,
+     "cap": "**Plaza:** Balance your plate! **Hábitos sanos**: **dieta equilibrada**, **comida casera y pescado azul**, **desayunar bien**, **dormir 8 horas y hacer ejercicio**. Avoid **comida basura**, **refrescos azucarados / energéticas**, **demasiada grasa / sal / azúcar**, **picar golosinas**, **saltarse el desayuno**, and **vida sedentaria**!",
+     "who": "plaza"
+    },
+    {
+     "id": "quantifiers",
+     "start": 122.42,
+     "end": 141.535,
+     "cap": "**Acento:** Before a noun, **mucho/a/os/as** and **demasiado/a/os/as** agree like adjectives: **mucha agua**, **demasiada grasa / sal**, **demasiado azúcar** (m.), **demasiados dulces**! Before an adjective, **demasiado** never changes: **demasiada comida rápida**, yet **es demasiado grasienta**!",
+     "who": "acento9"
+    },
+    {
+     "id": "adjectives",
+     "start": 141.835,
+     "end": 159.563,
+     "cap": "**Señora Ruiz:** Upgrade 'healthy / unhealthy' with full agreement: **Las verduras son sanas y nutritivas**; **Los refrescos son perjudiciales para la salud**. Contrast habits with **en lugar de** and name nutrients: **vitaminas, proteínas, fibra, calcio, legumbres**, and **pan integral**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "mediterranean",
+     "start": 159.863,
+     "end": 179.703,
+     "cap": "**Plaza:** Recognised by **UNESCO** as Intangible Cultural Heritage, **La Dieta Mediterránea** centres on extra-virgin olive oil, fresh veg, legumes (**lentejas, garbanzos**), oily fish, and nuts. Spain's life expectancy exceeds **83 years** — linked to **comida casera**, walkable neighbourhoods, and strong social ties!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 180.003,
+     "end": 192.44,
+     "cap": "**Señora Ruiz:** Worked practice! **Como cinco raciones de fruta y verdura y bebo mucha agua, porque evito la comida basura.** Sugary drinks: **Los refrescos azucarados son poco saludables porque tienen demasiado azúcar.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 192.74,
+     "end": 204.644,
+     "cap": "**Lucas:** Fix two errors in **Mi hermano bebe mucho agua y come demasiado patatas fritas**: feminine **agua** → **mucha agua**, feminine plural **patatas fritas** → **demasiadas patatas fritas**!",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "advice",
+   "title": "Giving lifestyle advice",
+   "short": "Giving Advice",
+   "card": true,
+   "start": 205.544,
+   "end": 311.527,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 207.344,
+     "end": 221.744,
+     "cap": "**Señora Ruiz:** Spot the pattern across five advice lines: **Se debe comer**, **No se debe saltarse**, **Hay que beber**, **Deberías hacer**, and **Es imprescindible dormir**! Every advice frame takes an **INFINITIVE** — **One Conjugated Boss Per Clause**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "ladder",
+     "start": 222.044,
+     "end": 243.975,
+     "cap": "**Tense:** Climb the **Advice Ladder** using the **Variety Rule**! Impersonal: **Se debe / No se debe** and **Hay que / No hay que**. Direct: **Tienes que**. Polite personal: **Deberías / No deberías** (accent on **í**!). Judgement: **Es importante / imprescindible / necesario / aconsejable** + infinitive, no **que**!",
+     "who": "tense9"
+    },
+    {
+     "id": "purpose",
+     "start": 244.275,
+     "end": 256.392,
+     "cap": "**Plaza:** Extend every advice line with Slot 3 — **para + infinitive** ('in order to…'): **para estar en forma**, **para mantenerse en forma**, **para reducir el estrés**, **para dormir mejor**, **para cuidar tu salud**, and **para concentrarte mejor**!",
+     "who": "plaza"
+    },
+    {
+     "id": "reflexives",
+     "start": 256.692,
+     "end": 273.353,
+     "cap": "**Acento:** Reflexive infinitives (**acostarse, levantarse, relajarse, mantenerse**): impersonal frames (**se debe, hay que, es importante**) keep **-se** (**Hay que acostarse temprano**); personal **tú** frames (**deberías, tienes que**) switch **-se → -te** (**Deberías acostarte temprano**)! ",
+     "who": "acento9"
+    },
+    {
+     "id": "trap",
+     "start": 273.653,
+     "end": 285.344,
+     "cap": "**Tense:** Meaning trap! **No tienes que comer comida basura** means 'You **don't have to** eat junk food' — optional! To say 'You must not / shouldn't', always use **No se debe** or **No deberías**!",
+     "who": "tense9"
+    },
+    {
+     "id": "worked1",
+     "start": 285.644,
+     "end": 300.727,
+     "cap": "**Señora Ruiz:** Worked practice! **Se debe beber mucha agua y no se debe comer comida rápida para estar en forma.** Polite personal tip: **Deberías hacer ejercicio regularmente para reducir el estrés.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 301.027,
+     "end": 310.627,
+     "cap": "**Señora Ruiz:** Reflexive check! Impersonal 'One must go to bed early' → **Hay que acostarse temprano.** Personal 'You should go to bed early' → **Deberías acostarte temprano** (or **Te deberías acostar temprano**).",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "wellbeing",
+   "title": "Sport, sleep & mental wellbeing",
+   "short": "Sport & Sleep",
+   "card": true,
+   "start": 311.527,
+   "end": 445.095,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 313.327,
+     "end": 327.812,
+     "cap": "**Señora Ruiz:** Read two quotes: **Juego al tenis tres veces a la semana porque me ayuda a relajarme y reduce el estrés.** Yet **a menudo me acuesto tarde porque paso demasiado tiempo delante de la pantalla.** Spot **a la semana**, **me acuesto**, and **ayuda a**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "scale",
+     "start": 328.112,
+     "end": 346.117,
+     "cap": "**Plaza:** Balance **el bienestar mental** and fitness! Active benefits: **me ayuda a relajarme**, **reduce el estrés y la ansiedad**, **me da energía**, **mejora el sueño**, **despeja la mente**, **fortalece el corazón**. Sedentary drawbacks: **demasiado tiempo delante de la pantalla**, **acostarse tarde** → **cansancio y falta de concentración**!",
+     "who": "plaza"
+    },
+    {
+     "id": "ayudar",
+     "start": 346.417,
+     "end": 360.839,
+     "cap": "**Acento:** **Ayudar** ALWAYS needs **a** before an infinitive: **El deporte me ayuda a relajarme** (NEVER **me ayuda relajarme**!). Why two **me**'s? The first **me** means 'helps **me**'; the second **-me** makes **relajarse** reflexive ('relax **myself**')!",
+     "who": "acento9"
+    },
+    {
+     "id": "frequency",
+     "start": 361.139,
+     "end": 375.219,
+     "cap": "**Tense:** Frequency Scale (low → high): **nunca** → **casi nunca / rara vez** → **de vez en cuando** → **a menudo / regularmente** → **tres veces a la semana** → **todos los días / a diario**. Always use **a la / al** (**a la semana, al día, al mes**) — NEVER **en**!",
+     "who": "tense9"
+    },
+    {
+     "id": "verbs",
+     "start": 375.519,
+     "end": 396.553,
+     "cap": "**Tense:** Boot reflexives: **me acuesto** (o→ue), **me siento** (e→ie), **me levanto, me relajo, me desconecto**. Ball/team sports take **jugar a** + article (**juego al fútbol / tenis / baloncesto / a la petanca**); individual sports take **hacer** (**hago natación / ciclismo / atletismo / yoga**), plus **salgo a correr**!",
+     "who": "tense9"
+    },
+    {
+     "id": "culture",
+     "start": 396.853,
+     "end": 416.672,
+     "cap": "**Plaza:** Spanish lifestyle! Families take **el paseo** — a relaxed evening stroll along pedestrian plazas blending light exercise, social connection, and stress relief. Towns run public **polideportivos** (municipal sports centres) for affordable **natación**, athletics, basketball, and **padel**!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 416.972,
+     "end": 432.481,
+     "cap": "**Señora Ruiz:** Worked practice! **Salgo a correr tres veces a la semana porque me ayuda a relajarme y reduce el estrés.** Screen time: **A menudo me acuesto tarde porque paso demasiado tiempo delante de la pantalla.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 432.781,
+     "end": 444.195,
+     "cap": "**Lucas:** Sports check! **Los martes ______ ______ tenis y los jueves ______ natación.** Racket game → **juego al tenis**; individual sport → **hago natación**! **Los martes juego al tenis y los jueves hago natación.**",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "resolutions",
+   "title": "Future health resolutions",
+   "short": "Future Pledges",
+   "card": true,
+   "start": 445.095,
+   "end": 576.273,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 446.895,
+     "end": 463.449,
+     "cap": "**Señora Ruiz:** Three tenses in one health pledge! Preterite: **El mes pasado comí demasiados dulces y no hice ejercicio.** Immediate Future: **Mañana voy a comer más verdura y voy a acostarme temprano.** Simple Future: **El año que viene comeré menos azúcar, haré más deporte y tendré más energía!**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "immediate",
+     "start": 463.749,
+     "end": 483.888,
+     "cap": "**Tense:** **Immediate Future** (**voy/vas/va/vamos/vais/van + a + infinitive**) expresses near-term plans — NEVER drop **a**! **Mañana voy a beber dos litros de agua**; **Vamos a salir a correr.** Reflexives go either way: **Voy a acostarme temprano** = **Me voy a acostar temprano**!",
+     "who": "tense9"
+    },
+    {
+     "id": "simple",
+     "start": 484.188,
+     "end": 503.388,
+     "cap": "**Acento:** **Simple Future** adds **-é, -ás, -á, -emos, -éis, -án** onto the FULL infinitive (**comeré**, NOT **comé**)! Born from **haber** (**he, has, ha, hemos, habéis, han**), remember **Five Hats, One Bare Head (-emos)**: ONLY **nosotros** (**comeremos, beberemos**) has NO accent!",
+     "who": "acento9"
+    },
+    {
+     "id": "irregulars",
+     "start": 503.688,
+     "end": 518.067,
+     "cap": "**Tense:** Five irregular health stems — **H-T-P-S-P**: **hacer → haré**, **tener → tendré**, **poder → podré**, **salir → saldré**, **poner → me pondré en forma**! Chant it: **Haré deporte, tendré energía, podré dormir mejor, saldré a correr y me pondré en forma!**",
+     "who": "tense9"
+    },
+    {
+     "id": "dejarde",
+     "start": 518.367,
+     "end": 535.689,
+     "cap": "**Acento:** Use **dejar de + infinitive** for 'to give up / stop doing': **dejaré de comer comida rápida**, **dejaré de beber refrescos**. Golden preposition rule: after **de** or **para**, ALWAYS use the infinitive, NEVER **-ndo** (**dejaré de comer**, NEVER **comiendo**!).",
+     "who": "acento9"
+    },
+    {
+     "id": "arc",
+     "start": 535.989,
+     "end": 548.939,
+     "cap": "**Plaza:** Use the **Before → Now → Future** arc! Past: **El trimestre pasado me acosté tarde, comí demasiada comida rápida y no hice suficiente deporte.** Pivot: **Sin embargo, a partir de ahora voy a cambiar mis hábitos y llevaré una vida mucho más sana!**",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 549.239,
+     "end": 563.98,
+     "cap": "**Señora Ruiz:** Worked practice! **El mes pasado no hice ejercicio, pero el mes que viene haré más deporte y tendré más energía.** Giving up fast food: **A partir de ahora dejaré de comer comida rápida y dormiré ocho horas.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 564.28,
+     "end": 575.373,
+     "cap": "**Lucas:** Fix two errors in **El año que viene nosotros comerémos menos dulces y poderemos correr cinco kilómetros**: bareheaded **comeremos** and irregular **podremos**!",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 576.273,
+   "end": 666.62,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 578.073,
+     "end": 583.364,
+     "cap": "**Señora Ruiz:** Before the bell — three memory hooks and six exam traps from **La vida sana** to protect your marks!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "hooks",
+     "start": 583.664,
+     "end": 597.68,
+     "cap": "**Plaza:** Three hooks! 1) **One Conjugated Boss Per Clause** (advice + infinitive). 2) **H-T-P-S-P**: **Haré, Tendré, Podré, Saldré, Pondré**. 3) **Five Hats, One Bare Head (-emos)**: only **nosotros** drops the Simple Future accent!",
+     "who": "plaza"
+    },
+    {
+     "id": "t1",
+     "start": 597.98,
+     "end": 611.143,
+     "cap": "**Tense:** Trap 1: NEVER conjugate after **se debe, hay que, tienes que, deberías**, or **es imprescindible** (**Se debe comer**, NOT **comes**!). And use **no se debe / no deberías** for 'must not', NOT **no tienes que**!",
+     "who": "tense9"
+    },
+    {
+     "id": "t2",
+     "start": 611.443,
+     "end": 622.856,
+     "cap": "**Acento:** Trap 2: Agree **mucho/a/os/as** and **demasiado/a/os/as** before nouns — **mucha agua** (f.), **demasiada grasa / sal** (f.), **demasiado azúcar** (m.) — NEVER **mucho agua**!",
+     "who": "acento9"
+    },
+    {
+     "id": "t3",
+     "start": 623.156,
+     "end": 632.372,
+     "cap": "**Plaza:** Trap 3: Never drop **a** in **voy a hacer ejercicio** or **me ayuda a relajarme**, and say **tres veces a la semana** — NEVER **en una semana**!",
+     "who": "plaza"
+    },
+    {
+     "id": "t4",
+     "start": 632.672,
+     "end": 642.485,
+     "cap": "**Acento:** Trap 4: Match reflexives after advice! Impersonal **Hay que acostarse** keeps **-se**, while personal **Deberías acostarte** switches **-se → -te**!",
+     "who": "acento9"
+    },
+    {
+     "id": "t5",
+     "start": 642.785,
+     "end": 653.132,
+     "cap": "**Tense:** Trap 5: Guard **H-T-P-S-P** irregular stems — **haré, tendré, podré, saldré, pondré** — NEVER **haceré, teneré, poderé**, or **saliré**!",
+     "who": "tense9"
+    },
+    {
+     "id": "t6",
+     "start": 653.432,
+     "end": 665.72,
+     "cap": "**Señora Ruiz:** Trap 6: Keep Simple Future accents on five endings yet leave **nosotros** bareheaded (**comeremos**, NOT **comerémos**!), and ALWAYS use an infinitive after **dejar de** (**dejaré de comer**, NEVER **comiendo**)!",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 666.62,
+   "end": 808.699,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 668.42,
+     "end": 674.991,
+     "cap": "**Lucas:** Five quick-fire **La vida sana** questions! Say each Spanish answer out loud before the ring runs out.",
+     "who": "lucas"
+    },
+    {
+     "id": "q1",
+     "start": 675.291,
+     "end": 682.16,
+     "cap": "**Acento:** Question 1: Fix two gender errors in: **Mi hermano bebe mucho agua y come demasiado patatas fritas.**",
+     "who": "acento9"
+    },
+    {
+     "id": "a1",
+     "start": 686.46,
+     "end": 694.353,
+     "cap": "**Acento:** **Mi hermano bebe mucha agua y come demasiadas patatas fritas.** (**agua** = f. sg.; **patatas fritas** = f. pl.!)",
+     "who": "acento9"
+    },
+    {
+     "id": "q2",
+     "start": 694.653,
+     "end": 703.528,
+     "cap": "**Tense:** Question 2: Fix two advice errors in: **Se debe comes fruta y no tienes que comer comida basura** ('must not').",
+     "who": "tense9"
+    },
+    {
+     "id": "a2",
+     "start": 707.828,
+     "end": 717.023,
+     "cap": "**Tense:** **Se debe comer fruta y no se debe / no deberías comer comida basura.** (Infinitive + strong advice against!)",
+     "who": "tense9"
+    },
+    {
+     "id": "q3",
+     "start": 717.323,
+     "end": 724.533,
+     "cap": "**Señora Ruiz:** Question 3: Translate BOTH: (a) 'One must go to bed early' (**hay que**) and (b) 'You should go to bed early' (**deberías**).",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "a3",
+     "start": 728.833,
+     "end": 735.425,
+     "cap": "**Señora Ruiz:** (a) **Hay que acostarse temprano.** (b) **Deberías acostarte temprano.** (Impersonal **-se** vs personal **-te**!)",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "q4",
+     "start": 735.725,
+     "end": 742.573,
+     "cap": "**Plaza:** Question 4: Translate: 'I go out for a run three times a week because it helps me to relax and reduces stress.'",
+     "who": "plaza"
+    },
+    {
+     "id": "a4",
+     "start": 746.873,
+     "end": 753.017,
+     "cap": "**Plaza:** **Salgo a correr tres veces a la semana porque me ayuda a relajarme y reduce el estrés.**",
+     "who": "plaza"
+    },
+    {
+     "id": "q5",
+     "start": 753.317,
+     "end": 763.707,
+     "cap": "**Tense:** Question 5: Fix three future traps in: **El año que viene haceré deporte, nosotros comerémos comida casera y dejaré de comiendo dulces.**",
+     "who": "tense9"
+    },
+    {
+     "id": "a5",
+     "start": 768.007,
+     "end": 775.687,
+     "cap": "**Tense:** **El año que viene haré deporte, nosotros comeremos comida casera y dejaré de comer dulces.** (**haré**, bareheaded **-emos**, **dejar de + inf.**!)",
+     "who": "tense9"
+    },
+    {
+     "id": "outro",
+     "start": 775.987,
+     "end": 780.893,
+     "cap": "**Señora Ruiz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and **La vida sana** drills.",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "sting1",
+     "start": 781.193,
+     "end": 798.751,
+     "cap": "**Lucas:** Podcast Version 2.0! **Bebo mucha agua y evito demasiadas patatas fritas. Se debe comer fruta y no se debe comer comida basura. Deberías acostarte temprano; el deporte me ayuda a relajarme. ¡Haré deporte, comeremos casera y dejaré de comer dulces!**",
+     "who": "lucas"
+    },
+    {
+     "id": "sting2",
+     "start": 799.051,
+     "end": 807.499,
+     "cap": "**Señora Ruiz:** **¡En forma, Lucas!** Spotless quantifiers, varied advice, balanced wellbeing, and sharp future pledges — publish it! **¡Vaya lío resuelto!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  }
+ ],
+ "total": 808.699
+}

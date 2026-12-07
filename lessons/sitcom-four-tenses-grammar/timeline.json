@@ -1,0 +1,500 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Four-Tense Grammar Mastery",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 83.924,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.643,
+     "cap": "Room S5, Year 9 Spanish Club, Singapore. Lucas bursts in waving Draft 1 of his Four-Tense Grammar Challenge.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 8.943,
+     "end": 25.476,
+     "cap": "**Lucas:** All four tenses done! **Nosotros puedemos y juegamos al tenis. Ayer hablo, sacé, jugé, fuí a España y hico paella. Mañana voy viajar y vamos comer. El año que viene teneré tiempo, haceré deporte y hablarémos!**",
+     "who": "lucas"
+    },
+    {
+     "id": "acento",
+     "start": 25.776,
+     "end": 36.4,
+     "cap": "**Acento:** ¡Alto! **Ayer hablo** means I speak right now — not **hablé**! Illegal accent on **fuí**, and **hablarémos** NEVER takes an accent!",
+     "who": "acento9"
+    },
+    {
+     "id": "tense",
+     "start": 36.7,
+     "end": 49.052,
+     "cap": "**Tense:** Grammar emergency! **Nosotros** sits outside the boot (**podemos, jugamos**), **sacé** and **jugé** break phonics, **hacer** takes **hizo**, and future needs **tendré** and **haré**!",
+     "who": "tense9"
+    },
+    {
+     "id": "plaza",
+     "start": 49.352,
+     "end": 57.821,
+     "cap": "**Plaza:** Plus you dropped **a** from **voy a viajar** and **vamos a comer**! Master these four tenses and you unlock Spanish across **21 countries**!",
+     "who": "plaza"
+    },
+    {
+     "id": "ruiz",
+     "start": 58.121,
+     "end": 65.929,
+     "cap": "**Señora Ruiz:** Breathe, Lucas! Every top Year 9 Spanish paper runs on one engine: **Present**, **Preterite**, **Immediate Future**, and **Simple Future**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "roadmap",
+     "start": 66.229,
+     "end": 76.576,
+     "cap": "**Lucas:** Five scenes to save my essay: present boot and yo-go verbs, preterite survival map, two futures, ten irregular future stems, and four-tense paragraphs!",
+     "who": "lucas"
+    },
+    {
+     "id": "title",
+     "start": 76.876,
+     "end": 82.124,
+     "cap": "**¡VAYA LÍO!** — Episode 8: Four-Tense Grammar Mastery (Los cuatro tiempos).",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "present",
+   "title": "Present tense, boot verbs & yo-go",
+   "short": "Present Tense",
+   "card": true,
+   "start": 83.924,
+   "end": 193.148,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 85.724,
+     "end": 100.593,
+     "cap": "**Señora Ruiz:** Look at **preferir**: **prefiero, prefieres, prefiere, prefieren** change **e → ie**, while **preferimos** and **preferís** stay regular. Loop those four — a **boot**! Stress hits the stem inside (**pre-FIE-ro**), then shifts onto the ending outside!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "regular",
+     "start": 100.893,
+     "end": 120.477,
+     "cap": "**Tense:** **El presente** covers habits, opinions, and facts. **-AR**: **-o, -as, -a, -amos, -áis, -an**. **-ER** and **-IR** match everywhere EXCEPT **nosotros** (**-emos / -imos**) and **vosotros** (**-éis / -ís**) — and endings show who acts, so pronouns are optional!",
+     "who": "tense9"
+    },
+    {
+     "id": "boot",
+     "start": 120.777,
+     "end": 142.26,
+     "cap": "**Tense:** Four boot families — NEVER change **nosotros / vosotros**: **e → ie** (**querer → quiero / queremos**, **preferir, pensar**); **o → ue** (**poder → puedo / podemos**, **dormir, volver**); **u → ue** (**jugar → juego / jugamos** — the ONLY one!); **e → i** (**pedir → pido / pedimos**, **servir, vestirse**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "yogo",
+     "start": 142.56,
+     "end": 162.443,
+     "cap": "**Acento:** Lock in **yo-go** verbs (**-g-** in **yo** ONLY): **tengo, hago, salgo, pongo, vengo, digo**, plus **veo** and **voy**! Notice **tener** mixes **yo-go** (**tengo**) + boot (**tienes**)! Split **ser** (**soy, es**) from **estar** (**estoy, estás, está, estáis, están** — 4 accents!).",
+     "who": "acento9"
+    },
+    {
+     "id": "desdehace",
+     "start": 162.743,
+     "end": 176.908,
+     "cap": "**Plaza:** Present clues: **normalmente, todos los días, siempre, a menudo, ahora**. For 'have been doing for [time]', use **PRESENT + desde hace**: **Estudio español desde hace tres años** · **Vivo en Singapur desde hace dos años!**",
+     "who": "plaza"
+    },
+    {
+     "id": "worked",
+     "start": 177.208,
+     "end": 192.248,
+     "cap": "**Señora Ruiz:** Practice! Boot Check: **Normalmente juego al fútbol y dormimos ocho horas** — plus **Podemos estudiar juntos!** Yo-go + **desde hace**: **Salgo con mis amigos y estudio español desde hace tres años**, and **Todos los días hago deporte!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "preterite",
+   "title": "Preterite: regulars, -car/-gar/-zar & irregulars",
+   "short": "Preterite",
+   "card": true,
+   "start": 193.148,
+   "end": 301.668,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 194.948,
+     "end": 206.105,
+     "cap": "**Lucas:** Wait — why do **sacar → saqué**, **llegar → llegué**, and **empezar → empecé** change spelling ONLY in **yo**, while **sacaste, sacó, llegaste, llegó** stay normal?",
+     "who": "lucas"
+    },
+    {
+     "id": "regular",
+     "start": 206.405,
+     "end": 233.179,
+     "cap": "**Acento:** **El pretérito indefinido** narrates completed past actions (**ayer, anoche, el sábado pasado**). **-AR**: **-é, -aste, -ó, -amos, -asteis, -aron**; shared **-ER/-IR**: **-í, -iste, -ió, -imos, -isteis, -ieron**. Watch accents: **hablo** (I speak) ≠ **habló** (he/she spoke) — like headlines **gano** vs **El equipo ganó**!",
+     "who": "acento9"
+    },
+    {
+     "id": "cargarzar",
+     "start": 233.479,
+     "end": 251.356,
+     "cap": "**Tense:** Phonics! Before **e**, **c** turns soft, **g** turns harsh, and Spanish never writes **ze**. Only **yo (-é)** starts with **e**, so guard **yo** ONLY: **-car → -qué** (**saqué, practiqué**), **-gar → -gué** (**jugué, llegué** — no boot!), **-zar → -cé** (**empecé, almorcé**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "twins",
+     "start": 251.656,
+     "end": 267.933,
+     "cap": "**Plaza:** Identical preterite twins **ir** (went) and **ser** (was) share **fui, fuiste, fue, fuimos, fuisteis, fueron**! Medieval Spanish borrowed Latin **fui** — like English 'Have you **been** to Madrid?' Context splits **fui a Madrid** from **fue genial**!",
+     "who": "plaza"
+    },
+    {
+     "id": "irregulars",
+     "start": 268.233,
+     "end": 287.604,
+     "cap": "**Acento:** Strong irregular preterites carry **ZERO accents**: **tuve / tuvo**, **hice / hizo** (**c → z**, NEVER **hico**!), **estuve**, **vi / di**, **pude / puse / quise**, **vine**, and **dije → dijeron**! Stress hits the stem (**TU-ve, HI-ce**), and one-syllable **fui, fue, vi, di** never wear accents!",
+     "who": "acento9"
+    },
+    {
+     "id": "worked",
+     "start": 287.904,
+     "end": 300.768,
+     "cap": "**Señora Ruiz:** Practice! **Ayer jugué al baloncesto, hice mis deberes y fui al cine**, plus **saqué muchas fotos**. And for **ella**: **El sábado pasado mi hermana tuvo una fiesta e hizo un pastel!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "futures",
+   "title": "Immediate future vs regular simple future",
+   "short": "Two Futures",
+   "card": true,
+   "start": 301.668,
+   "end": 410.188,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 303.468,
+     "end": 320.535,
+     "cap": "**Señora Ruiz:** Compare two Valencia plans: **1. El sábado voy a viajar a Valencia** (going to — **Immediate Future**) vs **2. El año que viene viajaré a Valencia** (will — **Simple Future**). Unlike **viajo** and **viajé**, **viajaré** keeps the **ENTIRE infinitive** intact!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "immediate",
+     "start": 320.835,
+     "end": 338.904,
+     "cap": "**Tense:** **El futuro próximo** = **ir (present) + a + infinitive**: **voy a estudiar, vas a comer, va a vivir, vamos a viajar, vais a salir, van a ver**. Zero irregular infinitives! NEVER drop **a** (**✗ voy viajar**) or conjugate verb 2!",
+     "who": "tense9"
+    },
+    {
+     "id": "simple",
+     "start": 339.204,
+     "end": 359.897,
+     "cap": "**Tense:** **El futuro simple** glues **-é, -ás, -á, -emos, -éis, -án** onto the **FULL infinitive** for ALL **-AR, -ER, -IR** verbs: **hablaré, comerás, vivirá, hablaremos**! Spanish fused **infinitive + haber**. Bonus: **ir (iré)** and **ser (seré)** are 100% regular!",
+     "who": "tense9"
+    },
+    {
+     "id": "fiveaccents",
+     "start": 360.197,
+     "end": 378.757,
+     "cap": "**Acento:** Remember **5 Accents, 1 Free Pass**! Accent **5 of 6** Simple Future endings (**-é, -ás, -á, -éis, -án**) — ONLY **nosotros (-emos)** needs NO accent (**hablaremos, tendremos**), because stress falls naturally on the second-to-last syllable!",
+     "who": "acento9"
+    },
+    {
+     "id": "culture",
+     "start": 379.057,
+     "end": 394.396,
+     "cap": "**Plaza:** Spain tip! Teens in Madrid or Valencia use **Immediate Future** (**esta tarde voy a ver una peli**) for near plans, while newspapers, weather forecasts (**lloverá mañana**), and promises (**te llamaré**) use **Simple Future**! Use BOTH for the **Two-Future Upgrade**!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked",
+     "start": 394.696,
+     "end": 409.288,
+     "cap": "**Señora Ruiz:** Contrast **tener (nosotros)**: Immediate Future → **Vamos a tener un pícnic** (infinitive untouched!). Simple Future → **Tendremos más tiempo libre** (irregular stem **tendr-** + accent-free **-emos**!). Let's learn all ten stems next!",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "irrfuture",
+   "title": "Irregular simple future stems (3 groups)",
+   "short": "Future Stems",
+   "card": true,
+   "start": 410.188,
+   "end": 485.256,
+   "lines": [
+    {
+     "id": "hook",
+     "start": 411.988,
+     "end": 426.217,
+     "cap": "**Tense:** Only **10 key verbs** change their **stem** in Simple Future — the 6 endings (**-é, -ás, -á, -emos, -éis, -án**) stay **100% identical**! Split them into **3 groups**: **Drop-E (Po-Que-Sa-Ha)** · **Add-D (Te-Sa-Ve-Po)** · **Short-2 (Ha-Di)**!",
+     "who": "tense9"
+    },
+    {
+     "id": "drope",
+     "start": 426.517,
+     "end": 440.384,
+     "cap": "**Tense:** **Group 1 — Drop -e- (Po-Que-Sa-Ha)**: **poder → podr-** (**podré / podremos**), **querer → querr-** (**querré / querremos**), **saber → sabr-** (**sabré / sabremos**), **haber → habr-** (**habrá** = there will be!). Watch double **rr** in **querré**!",
+     "who": "tense9"
+    },
+    {
+     "id": "addd",
+     "start": 440.684,
+     "end": 456.279,
+     "cap": "**Tense:** **Group 2 — Swap vowel for -d- (Te-Sa-Ve-Po)**: **tener → tendr-** (**tendré / tendremos**), **salir → saldr-** (**saldré / saldremos**), **venir → vendr-** (**vendré / vendremos**), **poner → pondr-** (**pondré / pondremos**). NEVER **teneré** or **saliré**!",
+     "who": "tense9"
+    },
+    {
+     "id": "shorttwo",
+     "start": 456.579,
+     "end": 473.496,
+     "cap": "**Acento:** **Group 3 — Short-2 (Ha-Di)**: **hacer → har-** (**haré / haremos**) and **decir → dir-** (**diré / diremos**)! Watch regular fake-outs: **ir (iré)** and **ser (seré)** stay **100% regular**, still obeying **5 Accents, 1 Free Pass**!",
+     "who": "acento9"
+    },
+    {
+     "id": "worked",
+     "start": 473.796,
+     "end": 484.356,
+     "cap": "**Señora Ruiz:** Practice! **El año que viene haré más ejercicio.** **Mañana mis amigos saldrán temprano y tú podrás venir también.** And 'there will be' → **En la fiesta habrá buena música!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "mixing",
+   "title": "Weaving all four tenses in exams",
+   "short": "4-Tense Mastery",
+   "card": true,
+   "start": 485.256,
+   "end": 606.491,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 487.056,
+     "end": 501.989,
+     "cap": "**Señora Ruiz:** Watch **ir (yo)** shift across four lines: **Normalmente voy a España.** **El año pasado fui a Valencia.** **Este sábado voy a ir al cine.** **El próximo año iré a México.** What signals the tense BEFORE the verb? **Time-frame signposts!**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "timeline",
+     "start": 502.289,
+     "end": 523.921,
+     "cap": "**Tense:** Decode the **Four-Tense Timeline** (**hacer / comer**): **Preterite** (**ayer, el año pasado**) → **hice / comimos**; **Present** (**normalmente, desde hace**) → **hago / comemos**; **Immediate Future** (**mañana, este sábado**) → **voy a hacer / vamos a comer**; **Simple Future** (**el próximo año, en el futuro**) → **haré / comeremos**!",
+     "who": "tense9"
+    },
+    {
+     "id": "rtest",
+     "start": 524.221,
+     "end": 548.968,
+     "cap": "**Acento:** High-alert pairs! **hablo ≠ habló**, **compro ≠ compró**, and run **The R-Test**: **compré** (**-ar-** gone = I bought) vs **compraré** (full infinitive + **-é** = I will buy), **viví / viviré**, and **fui / iré / seré**! Context splits **compramos**, while **-ER** splits **comemos / comimos**!",
+     "who": "acento9"
+    },
+    {
+     "id": "frame",
+     "start": 549.268,
+     "end": 571.284,
+     "cap": "**Plaza:** Drop ANY topic into our **4-Sentence Frame** (**sin embargo, por eso, además**): **Normalmente hago deporte y como sano.** **Sin embargo, el sábado pasado fui a un restaurante y comí pizza.** **Por eso, mañana voy a correr y beber agua.** **En el futuro, llevaré una vida equilibrada y tendré más energía!**",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 571.584,
+     "end": 589.781,
+     "cap": "**Señora Ruiz:** Transform **tener (yo)** across all four tenses: **Normalmente tengo deberes.** **Ayer tuve un examen.** **Esta tarde voy a tener tenis.** **El año que viene tendré más vacaciones.** And **ir** (Preterite, Simple Future) → **fui, iré**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 590.081,
+     "end": 605.591,
+     "cap": "**Lucas:** Fix 3 tense clashes: **Normalmente juego al tenis, pero ayer jugué al fútbol y mañana voy a jugar con mi primo!** Plus **El año pasado compré una chaqueta azul.** Run the **4-Color Audit**: check accents, boot stems, and **a**!",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 606.491,
+   "end": 697.2,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 608.291,
+     "end": 613.325,
+     "cap": "**Señora Ruiz:** Before the bell — three memory hooks and six Year 9 four-tense traps to lock in easy marks!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "hooks",
+     "start": 613.625,
+     "end": 628.175,
+     "cap": "**Plaza:** Three hooks! 1) **Irregular Future Stems**: **Drop-E (Po-Que-Sa-Ha)** · **Add-D (Te-Sa-Ve-Po)** · **Short-2 (Ha-Di)**. 2) **5 Accents, 1 Free Pass (-emos!)**. 3) **The R-Test** (**compré / compraré**) + **4-Color Audit**!",
+     "who": "plaza"
+    },
+    {
+     "id": "t1",
+     "start": 628.475,
+     "end": 639.483,
+     "cap": "**Tense:** Trap 1: NEVER stem-change **nosotros** or **vosotros** in the present boot — write **podemos, jugamos, queréis** (NEVER **puedemos, juegamos, quieréis**!).",
+     "who": "tense9"
+    },
+    {
+     "id": "t2",
+     "start": 639.783,
+     "end": 649.852,
+     "cap": "**Acento:** Trap 2: Keep regular preterite accents on **yo (-é / -í)** and **él/ella (-ó / -ió)** — dropping one turns **compró** into **compro** and **habló** into **hablo**!",
+     "who": "acento9"
+    },
+    {
+     "id": "t3",
+     "start": 650.152,
+     "end": 662.44,
+     "cap": "**Acento:** Trap 3: ZERO written accents on strong irregular preterites — write **fui, fue, vi, vio, tuve, hice, hizo** (NEVER **fuí, fué, ví, tuvé, hicé**, or **hico**!).",
+     "who": "acento9"
+    },
+    {
+     "id": "t4",
+     "start": 662.74,
+     "end": 673.705,
+     "cap": "**Tense:** Trap 4: Apply **-car → -qué**, **-gar → -gué**, and **-zar → -cé** in **yo** preterite ONLY (**jugué, saqué, empecé** — NEVER **juguaste** or **lleguó**!).",
+     "who": "tense9"
+    },
+    {
+     "id": "t5",
+     "start": 674.005,
+     "end": 685.76,
+     "cap": "**Plaza:** Trap 5: NEVER drop **a** in Immediate Future (**voy a viajar, vamos a comer**) and NEVER chop off the infinitive in Simple Future (**hablaré**, NOT **hablé**!).",
+     "who": "plaza"
+    },
+    {
+     "id": "t6",
+     "start": 686.06,
+     "end": 696.3,
+     "cap": "**Señora Ruiz:** Trap 6: Use irregular future stems (**tendré, haré, podré, saldré, habrá** — NEVER **teneré, poderé, haberá**!) and put NO accent on **-emos** (**hablaremos, comeremos**!).",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 697.2,
+   "end": 835.247,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 699.0,
+     "end": 705.016,
+     "cap": "**Lucas:** Five quick-fire four-tense questions! Say each Spanish answer out loud before the ring runs out.",
+     "who": "lucas"
+    },
+    {
+     "id": "q1",
+     "start": 705.316,
+     "end": 714.297,
+     "cap": "**Tense:** Question 1: Present tense — conjugate **jugar (yo)** and **poder (nosotros)**, then say 'I have studied Spanish for three years.'",
+     "who": "tense9"
+    },
+    {
+     "id": "a1",
+     "start": 718.597,
+     "end": 725.979,
+     "cap": "**Tense:** **juego**, **podemos** (outside the boot!), and **Estudio español desde hace tres años.**",
+     "who": "tense9"
+    },
+    {
+     "id": "q2",
+     "start": 726.279,
+     "end": 734.215,
+     "cap": "**Acento:** Question 2: Preterite — put **sacar (yo)**, **jugar (yo)**, **ir (yo)**, and **hacer (él/ella)** into the past.",
+     "who": "acento9"
+    },
+    {
+     "id": "a2",
+     "start": 738.515,
+     "end": 746.408,
+     "cap": "**Acento:** **saqué, jugué, fui, hizo**! (**-car/-gar** accents in **yo**; ZERO accents on **fui** and **hizo**!)",
+     "who": "acento9"
+    },
+    {
+     "id": "q3",
+     "start": 746.708,
+     "end": 752.553,
+     "cap": "**Plaza:** Question 3: With **tener (nosotros)**, say 'we are going to have' and 'we will have', plus 'there will be' (1 word).",
+     "who": "plaza"
+    },
+    {
+     "id": "a3",
+     "start": 756.853,
+     "end": 762.763,
+     "cap": "**Plaza:** **vamos a tener** (keep **a**!), **tendremos** (stem **tendr-**, NO accent!), and **habrá**.",
+     "who": "plaza"
+    },
+    {
+     "id": "q4",
+     "start": 763.063,
+     "end": 771.489,
+     "cap": "**Acento:** Question 4: Spot the tense! Explain **hablo** vs **habló**, and **compré** vs **compraré**.",
+     "who": "acento9"
+    },
+    {
+     "id": "a4",
+     "start": 775.789,
+     "end": 785.133,
+     "cap": "**Acento:** **hablo** = I speak vs **habló** = he/she spoke; **compré** = I bought (past) vs **compraré** = I will buy (future)!",
+     "who": "acento9"
+    },
+    {
+     "id": "q5",
+     "start": 785.433,
+     "end": 793.775,
+     "cap": "**Señora Ruiz:** Question 5: Fix all 3 tense errors: **Normalmente jugué al tenis, ayer juego al fútbol y mañana voy a jugué.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "a5",
+     "start": 798.075,
+     "end": 803.557,
+     "cap": "**Señora Ruiz:** **Normalmente juego al tenis, ayer jugué al fútbol y mañana voy a jugar.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "outro",
+     "start": 803.857,
+     "end": 809.319,
+     "cap": "**Señora Ruiz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Los cuatro tiempos drills.",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "sting1",
+     "start": 809.619,
+     "end": 826.387,
+     "cap": "**Lucas:** Essay Version 2.0! **Nosotros podemos y jugamos al tenis. Ayer hablé, saqué fotos, jugué, fui a España y mi hermano hizo paella. Mañana voy a viajar y vamos a comer. El año que viene tendré tiempo, haré deporte y hablaremos!**",
+     "who": "lucas"
+    },
+    {
+     "id": "sting2",
+     "start": 826.687,
+     "end": 834.047,
+     "cap": "**Señora Ruiz:** **¡Magnífico, Lucas!** All four tenses locked, spotless accents, and zero traps — top band earned! **¡Vaya lío resuelto!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  }
+ ],
+ "total": 835.247
+}

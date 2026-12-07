@@ -33,3 +33,5 @@ next-env.d.ts
 /lib/generated/
 /components/widgets/registry.ts
 .env*
+
+*.pyc

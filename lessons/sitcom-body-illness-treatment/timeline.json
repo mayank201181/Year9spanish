@@ -1,0 +1,507 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Body Parts, Illness & Treatment",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 83.519,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.371,
+     "cap": "Room S5, Year 9 Spanish Club, Singapore. Before the Madrid rugby tour, Lucas limps in waving Draft 1 of his Emergency Doctor Card.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 10.671,
+     "end": 27.439,
+     "cap": "**Lucas:** Ready! **Me duele mi cabeza, me duele los pies y me duele el mano! Soy enfermo, estoy fiebre, estoy constipado y me he rompido el brazo! Me dolió la garganta desde hace tres días! Ayer me cai, fuí al hospital y el médico me dió pastillas!**",
+     "who": "lucas"
+    },
+    {
+     "id": "acento",
+     "start": 27.739,
+     "end": 37.253,
+     "cap": "**Acento:** ¡Socorro! Never use **mi** with **doler**, **la mano** is feminine, **me caí** needs an accent on **í**, and **fui** and **dio** NEVER take accents!",
+     "who": "acento9"
+    },
+    {
+     "id": "tense",
+     "start": 37.553,
+     "end": 46.919,
+     "cap": "**Tense:** Grammar alarm! Plural **los pies** needs **duelen**, **romper** uses irregular **roto**, and **desde hace** MUST stay in the **present tense**!",
+     "who": "tense9"
+    },
+    {
+     "id": "plaza",
+     "start": 47.219,
+     "end": 54.728,
+     "cap": "**Plaza:** Plus say **estoy enfermo** and **tengo fiebre** — and **estoy constipado** is a false friend meaning a head cold, NOT constipated!",
+     "who": "plaza"
+    },
+    {
+     "id": "ruiz",
+     "start": 55.028,
+     "end": 65.78,
+     "cap": "**Señora Ruiz:** Breathe, Lucas! Four crisp health toolkits fix every trap: **body parts and doler**, **tener, estar and injuries**, **pharmacy and desde hace**, and **consultations plus past accidents**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "roadmap",
+     "start": 66.08,
+     "end": 75.488,
+     "cap": "**Lucas:** Five scenes to save my Madrid card: **me duele / duelen**, symptoms, the pharmacy, a clinic role-play, and a three-tense accident story!",
+     "who": "lucas"
+    },
+    {
+     "id": "title",
+     "start": 75.788,
+     "end": 81.719,
+     "cap": "**¡VAYA LÍO!** — Episode 5: Body Parts, Illness & Treatment (El cuerpo y la salud).",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "doler",
+   "title": "Body parts & me duele / duelen",
+   "short": "Body & Doler",
+   "card": true,
+   "start": 83.519,
+   "end": 197.587,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 85.319,
+     "end": 96.945,
+     "cap": "**Señora Ruiz:** Compare: **Me duele la cabeza** (My head hurts) vs **Me duelen los pies** (My feet hurt). Stem-changing **doler** (o → ue) works backwards like **gustar** — literally 'to me, the head hurts'!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "formula",
+     "start": 97.245,
+     "end": 118.472,
+     "cap": "**Tense:** Four pieces: 1) pronoun **me / te / le / nos / os / les**; 2) **duele** (1 part) or **duelen** (2+); 3) definite article **el / la / los / las** — NEVER **mi**; 4) the body part! Naming someone: **A Sofía le duele la garganta**; **A mis hermanos les duelen las rodillas**!",
+     "who": "tense9"
+    },
+    {
+     "id": "bodymap1",
+     "start": 118.772,
+     "end": 133.492,
+     "cap": "**Plaza:** Head, face, and torso with exact articles: **la cabeza, la cara, los ojos, los oídos, la nariz, la boca, los dientes, las muelas** (back teeth), **la garganta, el cuello, el pecho, el estómago, la barriga, la espalda**, and **el hombro**!",
+     "who": "plaza"
+    },
+    {
+     "id": "bodymap2",
+     "start": 133.792,
+     "end": 149.536,
+     "cap": "**Lucas:** Arms, legs, and gender traps: **el brazo, el codo, la muñeca** (wrist), **la mano** (feminine despite -o!), **el dedo, la pierna, la rodilla, el tobillo** (ankle), masculine **el pie / los pies**, and **el dedo del pie** (toe)!",
+     "who": "lucas"
+    },
+    {
+     "id": "eartrap",
+     "start": 149.836,
+     "end": 162.615,
+     "cap": "**Acento:** Ear and accent traps! Always use **el oído / los oídos** (inner ear, accent on **í**!) for earache — NOT **la oreja** (outer ear)! And NEVER drop the accent on **el estómago**!",
+     "who": "acento9"
+    },
+    {
+     "id": "intensifiers",
+     "start": 162.915,
+     "end": 180.323,
+     "cap": "**Tense:** Add **mucho, muchísimo**, or **un poco** — NEVER **muy**! Two singular parts take plural **duelen**: **Me duelen la cabeza y la garganta**. Past aches use Preterite **me dolió / me dolieron** (**Ayer me dolió el estómago**)!",
+     "who": "tense9"
+    },
+    {
+     "id": "worked",
+     "start": 180.623,
+     "end": 196.687,
+     "cap": "**Señora Ruiz:** Practice! **Me duelen mucho los dientes.** **A Marcos le duele el estómago.** **Me duelen los oídos.** And fixing **mi mano** plus **de el**: **Me duele la mano y tengo dolor del estómago**!",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "symptoms",
+   "title": "Tener, estar & recent injuries",
+   "short": "Symptoms",
+   "card": true,
+   "start": 197.587,
+   "end": 299.408,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 199.387,
+     "end": 218.224,
+     "cap": "**Señora Ruiz:** Three symptom buckets: **tener** + fixed **nouns** (**tengo fiebre, tos, gripe**); **estar** + agreeing **adjectives** (**estoy resfriado, mareada, cansado**); and **me he + participle** for recent injuries (**me he roto la pierna, me he torcido el tobillo**)!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "tener",
+     "start": 218.524,
+     "end": 237.511,
+     "cap": "**Tense:** **TENER takes Things (nouns)** — drop **un / una** for core illnesses: **tengo fiebre, tos, catarro / gripe, náuseas, escalofríos, dolor de cabeza / de garganta / de muelas**, and **alergia al polen / a los frutos secos**. Keep **un / una** for **una quemadura, una herida, una insolación, un moratón**!",
+     "who": "tense9"
+    },
+    {
+     "id": "estar",
+     "start": 237.811,
+     "end": 256.243,
+     "cap": "**Acento:** **ESTAR takes States (adjectives)** — temporary conditions use **estar** (PLACE, never **ser**!) and agree (**-o / -a / -os / -as**): **estoy resfriado/a, cansado/a, mareado/a, enfermo/a, pálido/a, agotado/a**! Only adverbs stay fixed: **estoy mal, fatal, mejor**.",
+     "who": "acento9"
+    },
+    {
+     "id": "constipado",
+     "start": 256.543,
+     "end": 264.927,
+     "cap": "**Plaza:** Comedy false-friend alert! In Madrid, **estoy constipado / constipada** means 'I have a sniffly head cold' — NEVER 'constipated' (that's **estreñido**)!",
+     "who": "plaza"
+    },
+    {
+     "id": "injuries",
+     "start": 265.227,
+     "end": 283.232,
+     "cap": "**Tense:** Announce recent injuries with **me he + participle + el / la + body part**: **me he roto la pierna / el brazo**, **me he torcido el tobillo / la muñeca**, **me he cortado el dedo**, **me he quemado la mano**, and **me he hecho daño en la rodilla**. Lock in irregulars **ROTO** & **HECHO**!",
+     "who": "tense9"
+    },
+    {
+     "id": "worked",
+     "start": 283.532,
+     "end": 298.508,
+     "cap": "**Señora Ruiz:** Practice! Lucía says: **Tengo fiebre, estoy mareada y me he torcido el tobillo** (feminine **-a**!). 'I have broken my leg' → **Me he roto la pierna.** Fixing **Soy enfermo y estoy fiebre** → **Estoy enfermo y tengo fiebre!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "pharmacy",
+   "title": "Pharmacy, remedies & desde hace",
+   "short": "Pharmacy",
+   "card": true,
+   "start": 299.408,
+   "end": 408.461,
+   "lines": [
+    {
+     "id": "culture",
+     "start": 301.208,
+     "end": 316.525,
+     "cap": "**Plaza:** Real Spain! A glowing green cross marks **la farmacia** (one **farmacia de guardia** stays open 24h!). Visit **el centro de salud** for a GP, **urgencias** for A&E, and dial **112** for EU emergencies!",
+     "who": "plaza"
+    },
+    {
+     "id": "desdehace",
+     "start": 316.825,
+     "end": 337.903,
+     "cap": "**Tense:** Ongoing pain STILL hurts now, so use **PRESENT TENSE + desde hace + time**: **Me duele la garganta desde hace tres días.** **Tengo tos desde hace una semana.** **Estoy mareado desde hace dos horas.** **Me duelen los oídos desde hace cuatro días.** NEVER **he tenido** or **me dolió**!",
+     "who": "tense9"
+    },
+    {
+     "id": "howlong",
+     "start": 338.203,
+     "end": 351.024,
+     "cap": "**Acento:** Asking 'How long?': **¿Desde cuándo te duele la cabeza?** or **¿Cuánto tiempo hace que tienes fiebre?** Or put time first: **Hace dos días que tengo fiebre** — keep the accent on **días**!",
+     "who": "acento9"
+    },
+    {
+     "id": "remedies",
+     "start": 351.324,
+     "end": 370.503,
+     "cap": "**Plaza:** Spain's pharmacy shelf: **las pastillas** (pills), **el jarabe** (syrup), **la crema / la pomada**, **una tirita** (plaster, vs Latin America's **curita**!), **una venda** (bandage), **las gotas** (drops), **la receta** (prescription / recipe!), **el antibiótico**, **la escayola** (cast). Dosage: **dos veces al día, cada ocho horas, antes / después de comer**!",
+     "who": "plaza"
+    },
+    {
+     "id": "advice",
+     "start": 370.803,
+     "end": 390.493,
+     "cap": "**Señora Ruiz:** Medical advice = **Tienes que** (tú), **Tiene que** (polite usted), **Debes / Deberías, Hay que**, or **Es importante** + **infinitive**: **descansar en cama, beber mucha agua, tomar estas pastillas, evitar el sol, no hacer deporte**, and reflexive **ponerte esta crema** (or **te tienes que poner**)!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked",
+     "start": 390.793,
+     "end": 407.561,
+     "cap": "**Señora Ruiz:** Practice! **Me duele la cabeza desde hace dos días y necesito unas pastillas.** Cough: **Tengo tos desde hace cuatro días.** Pharmacist to **tú**: **Tienes que tomar este jarabe dos veces al día y descansar en cama!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  },
+  {
+   "id": "dialogue",
+   "title": "Doctor & pharmacy consultation",
+   "short": "Consultation",
+   "card": true,
+   "start": 408.461,
+   "end": 471.903,
+   "lines": [
+    {
+     "id": "opener",
+     "start": 410.261,
+     "end": 423.296,
+     "cap": "**Señora Ruiz:** Clinic role-play! Doctor: **«Buenos días. ¿Qué te pasa?»** Patient: **«No me encuentro bien. Me duele mucho el estómago desde hace dos días y tengo náuseas.»**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "checkup",
+     "start": 423.596,
+     "end": 434.305,
+     "cap": "**Lucas:** Doctor: **«¿Tienes fiebre o tos?»** Patient blends **tener** + **estar**: **«Sí, tengo un poco de fiebre y estoy muy cansado.»** (A girl says **cansada**!)",
+     "who": "lucas"
+    },
+    {
+     "id": "prescribe",
+     "start": 434.605,
+     "end": 445.443,
+     "cap": "**Señora Ruiz:** Doctor diagnoses with **Debes + infinitives**: **«A ver… Tienes un virus. Debes descansar en cama, beber mucha agua y tomar estas pastillas cada ocho horas.»**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "closing",
+     "start": 445.743,
+     "end": 457.796,
+     "cap": "**Lucas:** Patient: **«¿Necesito una receta? ¿Cuánto cuesta todo?»** Doctor: **«Sí, aquí tienes la receta. Si no mejoras en tres días, vuelve a la consulta.»**",
+     "who": "lucas"
+    },
+    {
+     "id": "paying",
+     "start": 458.096,
+     "end": 471.003,
+     "cap": "**Acento:** Counter checks! Pay with **¿Cuánto cuesta?** (singular) vs **¿Cuánto cuestan?** (plural)! Keep **¿ … ?** plus accents on **¿Qué…? ¿Cuánto…? médico, estómago**, and **días**!",
+     "who": "acento9"
+    }
+   ]
+  },
+  {
+   "id": "accident",
+   "title": "Past accidents & 3-tense arc",
+   "short": "Past Injury",
+   "card": true,
+   "start": 471.903,
+   "end": 571.505,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 473.703,
+     "end": 487.548,
+     "cap": "**Señora Ruiz:** Football diary: «El sábado pasado **me caí** jugando al fútbol y **me torcí** el tobillo. **Fui** al hospital y el médico me **dio** una venda. Ahora **estoy** mejor, así que la semana que viene **descansaré** en casa.» Three tenses!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "verbs",
+     "start": 487.848,
+     "end": 508.008,
+     "cap": "**Tense:** Preterite accident verbs: **me caí / se cayó** (unstressed **i** between vowels → **y**!), **me rompí, me torcí, me corté, jugué al rugby** (-gar → -gué!), **fui a urgencias, examinó, me hizo una radiografía, me dio pastillas, me puso una escayola, tuve que quedarme en cama**, **estuve**!",
+     "who": "tense9"
+    },
+    {
+     "id": "accentsplit",
+     "start": 508.308,
+     "end": 526.804,
+     "cap": "**Acento:** **Preterite Accent Split**! Regular verbs + **caerse** NEED accents: **me caí, me rompí, me torcí, me corté, examinó, compré**. Irregulars take **ZERO accent**: **fui, dio, hizo, puso, tuve, estuve** — NEVER **fuí** or **dió**!",
+     "who": "acento9"
+    },
+    {
+     "id": "threetense",
+     "start": 527.104,
+     "end": 540.992,
+     "cap": "**Plaza:** Top-band **3-Tense Health Arc**! 1) **Preterite** (accident + treatment); 2) **Present** (**Ahora me encuentro mucho mejor, pero todavía me duele un poco el tobillo**); 3) **Future** (**Mañana voy a descansar y no voy a hacer deporte**, or **La semana que viene volveré al médico y seguiré sus consejos**)!",
+     "who": "plaza"
+    },
+    {
+     "id": "worked1",
+     "start": 541.292,
+     "end": 557.377,
+     "cap": "**Señora Ruiz:** Practice 1! **Ayer me caí de la bicicleta, fui al hospital y el médico me dio pastillas** (**a + el = al**!). Pharmacy: **Ayer fui a la farmacia y compré jarabe para la tos!**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "worked2",
+     "start": 557.677,
+     "end": 570.605,
+     "cap": "**Lucas:** Practice 2 — future recovery! **El médico me puso una venda, así que esta semana descansaré en casa y no jugaré al fútbol!** (**jugar + al** + accent on **fútbol**!)",
+     "who": "lucas"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 571.505,
+   "end": 647.516,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 573.305,
+     "end": 578.468,
+     "cap": "**Señora Ruiz:** Before the bell — three memory hooks and six Year 9 health exam traps to lock in easy marks!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "hooks",
+     "start": 578.768,
+     "end": 589.371,
+     "cap": "**Plaza:** Three hooks! 1) **1 = DUELE, 2+ = DUELEN, ZERO 'MI'!** 2) **TENER takes Things; ESTAR takes States!** 3) **ROTO & HECHO!**",
+     "who": "plaza"
+    },
+    {
+     "id": "t1",
+     "start": 589.671,
+     "end": 600.06,
+     "cap": "**Tense:** Trap 1: NEVER **me duele mi cabeza** or **el mano** — use definite articles (**la cabeza, la mano**) and plural **me duelen los pies / ojos / dientes**!",
+     "who": "tense9"
+    },
+    {
+     "id": "t2",
+     "start": 600.36,
+     "end": 608.424,
+     "cap": "**Acento:** Trap 2: Use **mucho**, NEVER **muy**, with **doler**, and **el oído / los oídos** (inner ear) for earache — NOT **la oreja**!",
+     "who": "acento9"
+    },
+    {
+     "id": "t3",
+     "start": 608.724,
+     "end": 617.492,
+     "cap": "**Plaza:** Trap 3: Say **estoy enfermo/a** (agree feminine **-a**!) and **tengo fiebre** — and **estoy constipado/a** means a blocked-up cold, NOT constipated!",
+     "who": "plaza"
+    },
+    {
+     "id": "t4",
+     "start": 617.792,
+     "end": 625.152,
+     "cap": "**Tense:** Trap 4: NEVER **me he rompido** or **hacido** — lock in irregular **me he roto** and **me he hecho daño**!",
+     "who": "tense9"
+    },
+    {
+     "id": "t5",
+     "start": 625.452,
+     "end": 635.457,
+     "cap": "**Señora Ruiz:** Trap 5: Ongoing symptoms with **desde hace** ALWAYS use the **Present tense** (**me duele la garganta desde hace tres días**) — NEVER **he tenido** or **me dolió**!",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "t6",
+     "start": 635.757,
+     "end": 646.616,
+     "cap": "**Acento:** Trap 6: Keep accents on **estómago, oídos, me caí, me corté, días, médico** — and NEVER put false accents on **fui** or **dio**!",
+     "who": "acento9"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 647.516,
+   "end": 792.496,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 649.316,
+     "end": 656.527,
+     "cap": "**Lucas:** Five quick-fire body, illness, and clinic questions! Say each Spanish answer out loud before the ring runs out.",
+     "who": "lucas"
+    },
+    {
+     "id": "q1",
+     "start": 656.827,
+     "end": 666.405,
+     "cap": "**Tense:** Question 1: Fix all three errors: **Me duele mi mano, me duele los pies y me duele la oreja** (inner earache).",
+     "who": "tense9"
+    },
+    {
+     "id": "a1",
+     "start": 670.705,
+     "end": 680.945,
+     "cap": "**Tense:** **Me duele la mano, me duelen los pies y me duele el oído.** (Definite articles, plural **duelen**, inner ear **el oído**!)",
+     "who": "tense9"
+    },
+    {
+     "id": "q2",
+     "start": 681.245,
+     "end": 687.987,
+     "cap": "**Plaza:** Question 2: Lucía says 'I have a fever and I feel dizzy.' Translate it — and what does **estoy constipada** mean?",
+     "who": "plaza"
+    },
+    {
+     "id": "a2",
+     "start": 692.287,
+     "end": 698.985,
+     "cap": "**Plaza:** **Tengo fiebre y estoy mareada** (feminine **-a**!). And **estoy constipada** means 'I have a blocked-up cold'!",
+     "who": "plaza"
+    },
+    {
+     "id": "q3",
+     "start": 699.285,
+     "end": 705.6,
+     "cap": "**Acento:** Question 3: Translate 'I have broken my leg and I have sprained my ankle' in the reflexive perfect.",
+     "who": "acento9"
+    },
+    {
+     "id": "a3",
+     "start": 709.9,
+     "end": 717.132,
+     "cap": "**Acento:** **Me he roto la pierna y me he torcido el tobillo.** (Irregular **roto**, plus **la / el**!)",
+     "who": "acento9"
+    },
+    {
+     "id": "q4",
+     "start": 717.432,
+     "end": 723.853,
+     "cap": "**Señora Ruiz:** Question 4: Translate 'My throat has hurt for three days' and advise: 'You must take cough syrup and rest in bed.'",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "a4",
+     "start": 728.153,
+     "end": 736.452,
+     "cap": "**Señora Ruiz:** **Me duele la garganta desde hace tres días.** Advice: **Debes / Tienes que tomar jarabe para la tos y descansar en cama.**",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "q5",
+     "start": 736.752,
+     "end": 745.499,
+     "cap": "**Señora Ruiz:** Question 5: Translate with exact accents: 'Yesterday I fell off my bike, went to the hospital, the doctor gave me pills, and tomorrow I will rest.'",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "a5",
+     "start": 749.799,
+     "end": 759.1,
+     "cap": "**Señora Ruiz:** **Ayer me caí de la bicicleta, fui al hospital, el médico me dio pastillas y mañana descansaré.** (**caí, médico, descansaré** accented; **fui, dio** NO accent!)",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "outro",
+     "start": 759.4,
+     "end": 763.709,
+     "cap": "**Señora Ruiz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and El cuerpo y la salud drills.",
+     "who": "sra_ruiz"
+    },
+    {
+     "id": "sting1",
+     "start": 764.009,
+     "end": 781.375,
+     "cap": "**Lucas:** Version 2.0 Madrid Card! **Me duele la cabeza, me duelen los pies y me duele la mano. Estoy enfermo, tengo fiebre y me he roto el brazo. Me duele la garganta desde hace tres días. Ayer me caí, fui al hospital y el médico me dio pastillas — ¡mañana descansaré!**",
+     "who": "lucas"
+    },
+    {
+     "id": "sting2",
+     "start": 781.675,
+     "end": 791.296,
+     "cap": "**Señora Ruiz:** **¡Excepcional, Lucas!** Spotless **doler**, crisp **desde hace**, and zero false accents — just please don't break anything in Madrid! **¡Vaya lío resuelto!**",
+     "who": "sra_ruiz"
+    }
+   ]
+  }
+ ],
+ "total": 792.496
+}
