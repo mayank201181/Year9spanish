@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Holidays: Destinations & Activities",
     "dek": "Lucas brings a disaster-packed holiday blog post into Room S5, so Señora Ruiz, Acento, Tense, and Plaza rebuild destinations and transport, regular and irregular preterites, immediate and simple future plans, three-tense weather, and balanced holiday narratives — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "qMmE5rwNAsE"
   },
   "hotels-places-reviews": {
     "href": "/lessons/sitcom-hotels-places-reviews.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Places of Interest, Hotels & Reviews",
     "dek": "Lucas brings a trap-filled one-star hotel review into Room S5, so Señora Ruiz, Acento, Tense, and Plaza rebuild sightseeing with hay, había, and se puede, accommodation and reflexive alojarse, polite booking and complaints with ser versus estar, and balanced TripAdvisor-style reviews — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "TG5PrQoEzUo"
   },
   "food-market-restaurant": {
     "href": "/lessons/sitcom-food-market-restaurant.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Food, Market Quantities & Restaurant",
     "dek": "Lucas films a disaster-packed Spanish food vlog in Room S5, so Señora Ruiz, Acento, Tense, and Plaza rebuild meal verbs and opinions, exact market weights and prices, menú del día ordering, polite complaints with estar and faltar, and three-tense Hispanic cuisine narratives — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "GC-vHM5LzBM"
   },
   "healthy-living-diet": {
     "href": "/lessons/sitcom-healthy-living-diet.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Healthy Living, Diet & Advice",
     "dek": "Lucas records a disaster-packed Spanish health-coach podcast in Room S5, so Señora Ruiz, Acento, Tense, and Plaza rebuild balanced diet habits and quantifiers, advice structures with infinitives and reflexives, sport, sleep, and mental wellbeing, and Immediate plus Simple Future health resolutions — seven scenes.",
     "minutes": 13,
-    "chapters": 7
+    "chapters": 7,
+    "youtubeId": "jSdNiiNRarM"
   },
   "body-illness-treatment": {
     "href": "/lessons/sitcom-body-illness-treatment.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Body Parts, Illness & Treatment",
     "dek": "Lucas limps into Room S5 with a trap-packed Spanish Emergency Doctor Card before the Madrid rugby tour, so Señora Ruiz, Acento, Tense, and Plaza rebuild body parts with me duele and me duelen, tener versus estar symptoms and recent injuries, pharmacy remedies with desde hace, clinic consultations, and three-tense accident stories — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "pAQ4G2P2s2g"
   },
   "clothes-uniform-shopping": {
     "href": "/lessons/sitcom-clothes-uniform-shopping.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Clothes, School Uniform & Shopping",
     "dek": "Lucas films a disaster-packed Spanish fashion and shopping vlog in Room S5, so Señora Ruiz, Acento, Tense, and Plaza rebuild clothing and colour agreement, balanced school uniform debates, este versus ese demonstratives, fitting-room shopping with quedar and costar, and four-tense fashion stories — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "d4fGNxH0X08"
   },
   "social-plans-films": {
     "href": "/lessons/sitcom-social-plans-films.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Social Meetings, Films & Reviews",
     "dek": "Lucas fires off a disaster-packed Spanish cinema group chat and film review in Room S5, so Señora Ruiz, Acento, Tense, and Plaza rebuild ¿Quedamos? plans and clock times, polite excuses with modal plus infinitive, film genres and agreement, and three-tense film reviews — seven scenes.",
     "minutes": 13,
-    "chapters": 7
+    "chapters": 7,
+    "youtubeId": "D7cL9RK3kfA"
   },
   "four-tenses-grammar": {
     "href": "/lessons/sitcom-four-tenses-grammar.html",
@@ -73,6 +81,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Four-Tense Grammar Mastery",
     "dek": "Lucas marches into Room S5 with a disaster-packed four-tense grammar essay, so Señora Ruiz, Acento, Tense, and Plaza rebuild the present boot and yo-go verbs, regular and irregular preterites, immediate versus simple future, ten irregular future stems, and top-band four-tense exam paragraphs — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "u9v9J3j_caw"
   }
 };
